@@ -18,9 +18,9 @@ export async function render(el) {
       <p>${esc(t('welcomeLead'))}</p>
       <button class="btn gold" id="skip-top" style="margin-top:8px">${esc(t('skipNow'))}</button>
       <svg class="arcs" viewBox="0 0 260 200" aria-hidden="true" fill="none" stroke-linecap="round">
-        <path d="M20 200C40 80 220 80 240 200" stroke="#D9A441" stroke-width="10"/>
-        <path d="M60 200C76 120 184 120 200 200" stroke="#B4532A" stroke-width="10"/>
-        <path d="M100 200c8-36 52-36 60 0" stroke="#C2CD8F" stroke-width="10"/>
+        <path d="M20 200C40 80 220 80 240 200" stroke="#C9973F" stroke-width="10"/>
+        <path d="M60 200C76 120 184 120 200 200" stroke="#C0602A" stroke-width="10"/>
+        <path d="M100 200c8-36 52-36 60 0" stroke="#F1D9C2" stroke-width="10"/>
       </svg>
     </div>
     <div class="w-body"><div class="inner">
