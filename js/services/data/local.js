@@ -21,11 +21,14 @@ export const data = {
   getMap: () => get('map/world.json'),
   getCountryIndex: () => get('countries.json'),
 
-  async getCountry(code) {
+  /** بطاقة البلد بلغة المستخدم: countries/ps.json للعربية، وcountries/ps.en.json وps.tr.json للغتين الأخريين. */
+  async getCountry(code, lang = 'ar') {
     const index = await this.getCountryIndex();
     const meta = index.find(c => c.code === code.toUpperCase());
     if (!meta?.ready) return meta || null;
-    return { ...meta, ...(await get(`countries/${meta.code.toLowerCase()}.json`)) };
+    const base = `countries/${meta.code.toLowerCase()}`;
+    const content = lang === 'ar' ? await get(`${base}.json`) : await get(`${base}.${lang}.json`).catch(() => get(`${base}.json`));
+    return { ...meta, ...content };
   },
 
   getMeetings: () => get('meetings.json'),
@@ -43,16 +46,16 @@ export const data = {
   async getAttendeeCount() { return null; },
 
   /** كل كلمات اللهجات: من بطاقات البلدان ومن إضافات المستخدم. */
-  async getWords() {
+  async getWords(lang = 'ar') {
     const index = await this.getCountryIndex();
-    const ready = await Promise.all(index.filter(c => c.ready).map(c => this.getCountry(c.code)));
+    const ready = await Promise.all(index.filter(c => c.ready).map(c => this.getCountry(c.code, lang)));
     const fromCountries = ready.flatMap(c => (c.dialect?.words || []).map(w => ({ ...w, country: c.code })));
     return [...store.get('words', []), ...fromCountries];
   },
 
   async addWord(word, user) {
     const list = store.get('words', []);
-    const entry = { ...word, id: 'u' + Date.now(), by: user?.name || 'ضيف', mine: true, at: new Date().toISOString() };
+    const entry = { ...word, id: 'u' + Date.now(), by: user?.name || '', mine: true, at: new Date().toISOString() };
     list.unshift(entry);
     store.set('words', list);
     return entry;

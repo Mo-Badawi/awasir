@@ -8,7 +8,11 @@ import { geoMercator, geoPath } from 'd3-geo';
 import countries from 'i18n-iso-countries';
 
 const require = createRequire(import.meta.url);
-countries.registerLocale(require('i18n-iso-countries/langs/ar.json'));
+for (const l of ['ar', 'en', 'tr']) countries.registerLocale(require(`i18n-iso-countries/langs/${l}.json`));
+const facts = Object.fromEntries(require('world-countries').map(c => [c.cca2, { a: c.area, r: c.region }]));
+// فلسطين التاريخية: نحو ٢٧ ألف كم²
+facts.PS = { a: 27009, r: 'Asia' };
+facts.XK = facts.XK || { a: 10908, r: 'Europe' };
 const topo = JSON.parse(readFileSync(require.resolve('world-atlas/countries-50m.json')));
 
 // دمج مناطق في دولة واحدة (المفتاح: الرمز الناتج، القيمة: أرقام Natural Earth أو أسماؤه)
@@ -18,7 +22,13 @@ const MERGES = {
   CY: ['196', 'N. Cyprus'],
 };
 const DROP = new Set(['010', 'Siachen Glacier', 'Indian Ocean Ter.']); // القارة القطبية الجنوبية ومناطق صغيرة
-const NAME_OVERRIDES = { PS: 'فلسطين', XK: 'كوسوفو', EH: 'الصحراء الغربية' };
+const NAME_OVERRIDES = {
+  PS: { ar: 'فلسطين', en: 'Palestine', tr: 'Filistin' },
+  XK: { ar: 'كوسوفو', en: 'Kosovo', tr: 'Kosova' },
+  EH: { ar: 'الصحراء الغربية', en: 'Western Sahara', tr: 'Batı Sahra' },
+};
+const names = (code, fallback) => NAME_OVERRIDES[code] || Object.fromEntries(['ar', 'en', 'tr'].map(l => [l, countries.getName(code, l) || fallback]));
+const info = code => ({ ...(facts[code] || {}) });
 
 const W = 2000;
 const SIMPLIFY_Q = 0.08; // كلما صغر الرقم زادت التفاصيل وكبر الملف
@@ -39,7 +49,7 @@ const used = new Set();
 for (const [code, keys] of Object.entries(MERGES)) {
   const parts = geoms.filter(g => keys.includes(keyOf(g)));
   parts.forEach(g => used.add(keyOf(g)));
-  out.push({ id: code, n: NAME_OVERRIDES[code] || countries.getName(code, 'ar'), d: path(merge(simple, parts)) });
+  out.push({ id: code, n: names(code), ...info(code), d: path(merge(simple, parts)) });
 }
 for (const g of geoms) {
   const k = keyOf(g);
@@ -48,7 +58,7 @@ for (const g of geoms) {
   if (!code) { console.warn('skip', k); continue; }
   const d = path(feature(simple, g));
   if (!d) continue;
-  out.push({ id: code, n: NAME_OVERRIDES[code] || countries.getName(code, 'ar') || g.properties.name, d });
+  out.push({ id: code, n: names(code, g.properties.name), ...info(code), d });
 }
 // بعض الجزر الصغيرة تحمل رمز دولتها الأم: ندمج مساراتها في عنصر واحد
 const byCode = new Map();

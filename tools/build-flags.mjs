@@ -37,5 +37,43 @@ const list=[
  {code:'AZ',name:'أذربيجان',accent:'#00B5E2',flag:[...h3('#00B5E2','#EF3340','#509E2F'),c(.47,.5,.12,WHT),c(.5,.5,.1,'#EF3340'),star(.6,.5,.05,WHT)]},
  {code:'BA',name:'البوسنة والهرسك',accent:'#002395',flag:[r(0,0,1,1,'#002395'),p('0.25,0 0.75,0 0.75,1','#FECB00')]},
 ];
+// الأسماء والعواصم بالعربية والإنجليزية والتركية
+const I18N = {
+  PS: ['Palestine', 'Filistin', 'القدس', 'Jerusalem', 'Kudüs'],
+  JO: ['Jordan', 'Ürdün', 'عمّان', 'Amman', 'Amman'],
+  SY: ['Syria', 'Suriye', 'دمشق', 'Damascus', 'Şam'],
+  LB: ['Lebanon', 'Lübnan', 'بيروت', 'Beirut', 'Beyrut'],
+  IQ: ['Iraq', 'Irak', 'بغداد', 'Baghdad', 'Bağdat'],
+  EG: ['Egypt', 'Mısır', 'القاهرة', 'Cairo', 'Kahire'],
+  YE: ['Yemen', 'Yemen', 'صنعاء', "Sana'a", 'Sana'],
+  SD: ['Sudan', 'Sudan', 'الخرطوم', 'Khartoum', 'Hartum'],
+  LY: ['Libya', 'Libya', 'طرابلس', 'Tripoli', 'Trablus'],
+  TN: ['Tunisia', 'Tunus', 'تونس', 'Tunis', 'Tunus'],
+  DZ: ['Algeria', 'Cezayir', 'الجزائر', 'Algiers', 'Cezayir'],
+  MA: ['Morocco', 'Fas', 'الرباط', 'Rabat', 'Rabat'],
+  MR: ['Mauritania', 'Moritanya', 'نواكشوط', 'Nouakchott', 'Nouakchott'],
+  SA: ['Saudi Arabia', 'Suudi Arabistan', 'الرياض', 'Riyadh', 'Riyad'],
+  AE: ['United Arab Emirates', 'Birleşik Arap Emirlikleri', 'أبوظبي', 'Abu Dhabi', 'Abu Dabi'],
+  KW: ['Kuwait', 'Kuveyt', 'مدينة الكويت', 'Kuwait City', 'Kuveyt'],
+  QA: ['Qatar', 'Katar', 'الدوحة', 'Doha', 'Doha'],
+  BH: ['Bahrain', 'Bahreyn', 'المنامة', 'Manama', 'Manama'],
+  OM: ['Oman', 'Umman', 'مسقط', 'Muscat', 'Maskat'],
+  SO: ['Somalia', 'Somali', 'مقديشو', 'Mogadishu', 'Mogadişu'],
+  TR: ['Türkiye', 'Türkiye', 'أنقرة', 'Ankara', 'Ankara'],
+  PK: ['Pakistan', 'Pakistan', 'إسلام آباد', 'Islamabad', 'İslamabad'],
+  ID: ['Indonesia', 'Endonezya', 'جاكرتا', 'Jakarta', 'Cakarta'],
+  MY: ['Malaysia', 'Malezya', 'كوالالمبور', 'Kuala Lumpur', 'Kuala Lumpur'],
+  AZ: ['Azerbaijan', 'Azerbaycan', 'باكو', 'Baku', 'Bakü'],
+  BA: ['Bosnia and Herzegovina', 'Bosna-Hersek', 'سراييفو', 'Sarajevo', 'Saraybosna'],
+};
+const TAGLINES = {
+  PS: { en: 'Land of olives and oranges, and the destination of the Prophet’s ﷺ Night Journey', tr: 'Zeytinin ve portakalın yurdu, Peygamber’in ﷺ İsra yolculuğunun durağı' },
+};
+for (const c of list) {
+  const [en, tr, cap, capEn, capTr] = I18N[c.code];
+  c.name = { ar: c.name, en, tr };
+  c.capital = { ar: cap, en: capEn, tr: capTr };
+  if (c.tagline) c.tagline = { ar: c.tagline, ...TAGLINES[c.code] };
+}
 writeFileSync(new URL('../data/countries.json', import.meta.url), JSON.stringify(list,null,0).replace(/\},\{"code"/g,'},\n{"code"'));
 console.log(list.length);

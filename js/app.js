@@ -1,7 +1,11 @@
-// نقطة انطلاق التطبيق: الموجّه، وحماية الصفحات، وشريط التنقل.
+// نقطة انطلاق التطبيق: الموجّه، وحماية الصفحات، وشريط التنقل، واللغة والمظهر.
 import { auth, backend } from './services/index.js';
 import { route, resolve } from './lib/router.js';
-import { $, $$ } from './lib/dom.js';
+import { $, $$, esc } from './lib/dom.js';
+import { settings, applyTheme } from './lib/settings.js';
+import { applyLang, t } from './lib/i18n.js';
+import { play } from './lib/sound.js';
+import { safePhoto } from './views/shared.js';
 
 route(/^welcome$/, () => import('./views/welcome.js'));
 route(/^home$/, () => import('./views/home.js'));
@@ -17,8 +21,9 @@ const home = () => (auth.current() ? 'home' : 'welcome');
 
 function paintUser(u) {
   const me = $('#me-link');
-  me.textContent = u?.name ? u.name.trim()[0] : '؟';
-  me.title = u?.name || 'ضيف';
+  if (safePhoto(u?.photo)) me.innerHTML = `<img src="${esc(u.photo)}" alt="">`;
+  else me.textContent = u?.name ? u.name.trim()[0] : '?';
+  me.title = u?.name || t('guest');
 }
 
 async function go() {
@@ -32,8 +37,15 @@ async function go() {
   $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.r === top || (top === 'country' && a.dataset.r === 'map')));
 }
 
+applyTheme();
+applyLang();
 $('#mode-badge').hidden = backend !== 'local';
 paintUser(auth.current());
 auth.onChange(paintUser);
+// تغيير اللغة يعيد رسم الصفحة الحالية دون إعادة تحميل
+settings.onChange((now, before) => {
+  if (now.lang !== before.lang) { applyLang(); paintUser(auth.current()); go(); }
+});
+$('#nav').addEventListener('click', e => { if (e.target.closest('a')) play('tap'); });
 addEventListener('hashchange', go);
 go();

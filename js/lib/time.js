@@ -1,15 +1,16 @@
-// تنسيق المواعيد بتوقيت جهاز المستخدم تلقائيًا.
-const L = 'ar-u-nu-arab';
+// تنسيق المواعيد بتوقيت جهاز المستخدم تلقائيًا، وبلغته.
+import { locale, lang } from './i18n.js';
+
 export const userTz = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 export function fmtDate(iso, opts = {}) {
-  return new Intl.DateTimeFormat(L, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', ...opts }).format(new Date(iso));
+  return new Intl.DateTimeFormat(locale(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', ...opts }).format(new Date(iso));
 }
 export function fmtTime(iso, tz) {
-  return new Intl.DateTimeFormat(L, { hour: 'numeric', minute: '2-digit', timeZone: tz }).format(new Date(iso));
+  return new Intl.DateTimeFormat(locale(), { hour: 'numeric', minute: '2-digit', timeZone: tz }).format(new Date(iso));
 }
 export function tzName(iso) {
-  const parts = new Intl.DateTimeFormat('ar', { timeZoneName: 'long' }).formatToParts(new Date(iso));
+  const parts = new Intl.DateTimeFormat(lang(), { timeZoneName: 'long' }).formatToParts(new Date(iso));
   return parts.find(p => p.type === 'timeZoneName')?.value || userTz();
 }
 export function until(iso) {

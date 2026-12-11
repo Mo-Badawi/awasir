@@ -1,24 +1,27 @@
 // الخريطة التفاعلية: سحب وتكبير باللمس والفأرة، والضغط على بلد يضيئه بألوان علمه ويفتح بطاقته.
 import { data } from '../services/index.js';
-import { esc, $, $$ } from '../lib/dom.js';
+import { esc, $, $$, num } from '../lib/dom.js';
 import { flagHtml, flagPattern } from '../lib/flag.js';
+import { t, pick, lang } from '../lib/i18n.js';
+import { play } from '../lib/sound.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const INERT = new Set(['EH']); // مناطق لا تُفتح لها بطاقة
 const MIN_W = 4;
 
 export async function render(el, [param]) {
-  el.innerHTML = '<p class="loading">جارٍ تحميل الخريطة…</p>';
+  el.innerHTML = `<p class="loading">${esc(t('loadingMap'))}</p>`;
   const [map, index] = await Promise.all([data.getMap(), data.getCountryIndex()]);
+  const L = lang();
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
   const byId = Object.fromEntries(map.countries.map(c => [c.id, c]));
 
   const chips = [...index].sort((a, b) => (b.ready ? 1 : 0) - (a.ready ? 1 : 0))
-    .map(c => `<button class="chip" data-id="${esc(c.code)}">${flagHtml(c.flag)}${esc(c.name)}</button>`).join('');
+    .map(c => `<button class="chip" data-id="${esc(c.code)}">${flagHtml(c.flag)}${esc(pick(c.name))}</button>`).join('');
 
   el.innerHTML = `
   <div class="mapview" id="mv">
-    <svg class="map" id="svg" role="img" aria-label="خريطة العالم: اضغط على بلد لعرض بطاقته">
+    <svg class="map" id="svg" role="img" aria-label="${esc(t('mapLabel'))}">
       <defs id="defs">
         <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
           <feDropShadow id="glowfx" dx="0" dy="0" stdDeviation="1" style="flood-color:var(--c)" flood-opacity=".9"/>
@@ -26,11 +29,11 @@ export async function render(el, [param]) {
       </defs>
       <g id="lands"></g><g id="marks"></g>
     </svg>
-    <div class="maphint" id="hint">اضغط على أي بلد لتكتشفه، وكبّر بإصبعين.</div>
+    <div class="maphint" id="hint">${esc(t('mapHint'))}</div>
     <div class="mapctl">
-      <button id="zin" aria-label="تكبير">+</button>
-      <button id="zout" aria-label="تصغير">−</button>
-      <button id="zreset" aria-label="العودة إلى العرض الأول">⟲</button>
+      <button id="zin" aria-label="${esc(t('zoomIn'))}">+</button>
+      <button id="zout" aria-label="${esc(t('zoomOut'))}">−</button>
+      <button id="zreset" aria-label="${esc(t('zoomReset'))}">⟲</button>
     </div>
     <div class="mapchips"><div class="chips" id="chips">${chips}</div></div>
     <aside class="sheet" id="sheet" aria-live="polite"></aside>
@@ -47,9 +50,9 @@ export async function render(el, [param]) {
     p.dataset.id = c.id;
     if (meta[c.id]?.ready) p.classList.add('has');
     if (INERT.has(c.id)) p.classList.add('inert');
-    const t = document.createElementNS(NS, 'title');
-    t.textContent = c.n;
-    p.append(t);
+    const tt = document.createElementNS(NS, 'title');
+    tt.textContent = pick(c.n);
+    p.append(tt);
     lands.append(p);
     paths[c.id] = p;
   }
@@ -65,7 +68,7 @@ export async function render(el, [param]) {
     pin.setAttribute('cy', b.y + b.height / 2);
     const txt = document.createElementNS(NS, 'text');
     txt.setAttribute('class', 'lbl');
-    txt.textContent = c.name;
+    txt.textContent = pick(c.name);
     marks.append(pin, txt);
     labels.push({ pin, txt, b });
   }
@@ -197,39 +200,49 @@ export async function render(el, [param]) {
     const b = p.getBBox();
     const pad = Math.max(b.width, b.height) * 0.9 + 6;
     const wide = innerWidth >= 900;
-    const t = fitAspect({ x: b.x - pad, y: b.y - pad, w: b.width + pad * 2, h: b.height + pad * 2 });
-    if (wide) t.x -= t.w * 0.22; else t.y += t.h * 0.22;
-    flyTo(t);
+    const tgt = fitAspect({ x: b.x - pad, y: b.y - pad, w: b.width + pad * 2, h: b.height + pad * 2 });
+    // البطاقة على يسار الشاشة في العربية وعلى يمينها في غيرها
+    if (wide) tgt.x += (L === 'ar' ? -1 : 1) * tgt.w * 0.22; else tgt.y += tgt.h * 0.22;
+    play('select');
+    flyTo(tgt);
     await openSheet(c, m);
   }
 
   async function openSheet(c, m) {
+    const name = pick(c.n);
+    const basics = [
+      m?.capital && [t('capital'), pick(m.capital)],
+      c.a && [t('area'), t('areaValue', { n: num(Math.round(c.a)) })],
+      c.r && [t('continent'), t('region' + c.r)],
+    ].filter(Boolean);
     const head = `
       <div class="grab"></div>
-      <button class="x" id="sx" aria-label="إغلاق">×</button>
-      <div class="sh-head">${m?.flag ? flagHtml(m.flag, 'lg') : ''}<div><h2>${esc(c.n)}</h2>
-      ${m?.tagline ? `<span class="muted small">${esc(m.tagline)}</span>` : ''}</div></div>`;
+      <button class="x" id="sx" aria-label="${esc(t('close'))}">×</button>
+      <div class="sh-head">${m?.flag ? flagHtml(m.flag, 'lg') : ''}<div><h2>${esc(name)}</h2>
+      ${m?.tagline ? `<span class="muted small">${esc(pick(m.tagline))}</span>` : ''}</div></div>
+      <div class="facts" style="margin-top:14px">${basics.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>`;
+    play('open');
     if (m?.ready) {
       sheet.innerHTML = head + '<p class="loading">…</p>';
       sheet.classList.add('open');
-      const full = await data.getCountry(c.id);
+      const full = await data.getCountry(c.id, L);
       if (selected !== c.id) return;
       const word = full.dialect?.words?.[0];
       sheet.innerHTML = head + `
         <div class="quick">
-          <div><span>طبق مشهور</span><b>${esc(full.food?.[0]?.name || '')}</b></div>
-          <div><span>كلمة من لهجتها</span><b>${esc(word?.w || '')}</b></div>
-          <div><span>مكان لا يفوتك</span><b>${esc(full.places?.[0]?.name || '')}</b></div>
+          <div><span>${esc(t('famousDish'))}</span><b>${esc(full.food?.[0]?.name || '')}</b></div>
+          <div><span>${esc(t('dialectWord'))}</span><b lang="ar">${esc(word?.w || '')}</b></div>
+          <div><span>${esc(t('mustSee'))}</span><b>${esc(full.places?.[0]?.name || '')}</b></div>
         </div>
         <p>${esc(full.intro?.[0] || '')}</p>
-        <a class="btn block" href="#country-${esc(c.id.toLowerCase())}">ادخل إلى ${esc(c.n)}</a>`;
+        <a class="btn block" href="#country-${esc(c.id.toLowerCase())}">${esc(t('enterCountry', { name }))}</a>`;
     } else {
       sheet.innerHTML = head + `
-        <p style="margin-top:14px">لم نُضف بطاقة ${esc(c.n)} بعد.</p>
-        <p class="muted">إن كنت من ${esc(c.n)} فأنت أفضل من يعرّفنا بها: أكلها وعاداتها وكلماتها الغريبة. أخبر المنظمين في المجموعة.</p>`;
+        <p style="margin-top:14px">${esc(t('cardMissing', { name }))}</p>
+        <p class="muted">${esc(t('cardMissingHelp', { name }))}</p>`;
     }
     sheet.classList.add('open');
-    $('#sx', sheet).onclick = closeSheet;
+    $('#sx', sheet).onclick = () => { play('close'); closeSheet(); };
   }
 
   function closeSheet() {
