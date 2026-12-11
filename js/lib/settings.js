@@ -28,6 +28,6 @@ export function applyTheme() {
   if (state.theme === 'system') root.removeAttribute('data-theme');
   else root.setAttribute('data-theme', state.theme);
   const dark = state.theme === 'dark' || (state.theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#161311' : '#FAF6F0');
+  document.querySelector('meta[name=theme-color]')?.setAttribute('content', dark ? '#162024' : '#FFFFFF');
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', applyTheme);
