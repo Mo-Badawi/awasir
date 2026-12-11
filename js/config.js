@@ -4,12 +4,12 @@ export const BACKEND = 'local'; // 'local' | 'firebase'
 // من إعدادات مشروع Firebase ← تطبيق الويب. هذه القيم ليست أسرارًا: تظهر في أي موقع يستخدم Firebase،
 // والحماية الحقيقية في قواعد Firestore (firestore.rules) ونطاقات الدخول المسموحة.
 export const FIREBASE_CONFIG = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
+  apiKey: 'AIzaSyAjcqxXAB9zDlAL-IjqTTYwUq425qUoEjg',
+  authDomain: 'awasir-416fc.firebaseapp.com',
+  projectId: 'awasir-416fc',
+  storageBucket: 'awasir-416fc.firebasestorage.app',
+  messagingSenderId: '1096842599524',
+  appId: '1:1096842599524:web:3b7dbe9960544f1882d371',
 };
 // نسخة مكتبة Firebase من شبكة Google
 export const FIREBASE_SDK = 'https://www.gstatic.com/firebasejs/13.5.0';
