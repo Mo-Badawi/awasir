@@ -2,28 +2,25 @@
 :root{
   color-scheme:light dark;
   /* ألوان الأرض: زيتون وتراب وقمح وطين */
-  /* لوحة الخريف: خشب الماهوغني، النحاس، الكهرمان، الرَّق */
-  --bg:light-dark(#F8F1E5,#15100C);
-  --soft:light-dark(#F0E2CC,#221813);
-  --card:light-dark(#FFFBF4,#1D1511);
-  --ink:light-dark(#2D1D14,#F2E6D4);
-  --muted:light-dark(#77604D,#B9A189);
-  --line:light-dark(#E6D2B6,#3A2A20);
-  --brand:light-dark(#6B2418,#4A1C13);      /* ماهوغني */
-  --brand-2:light-dark(#8E3B1E,#66281A);    /* نحاس محروق */
-  --brand-deep:light-dark(#4E190F,#2E110B);
-  --brand-ink:light-dark(#8A3220,#E9A57A);
-  --on-brand:#FFF8EE;
-  --on-brand-soft:light-dark(#F1D9C2,#E3C8AE);
-  --gold:#C9973F;                            /* كهرمان */
-  --gold-soft:light-dark(#F3E3C3,#3A2C17);
-  --accent:#C0602A;                          /* قرع */
-  --sea:light-dark(#E8D7BD,#0F0B08);
-  --land:light-dark(#FBF5EB,#2A1E16);
-  --land-has:light-dark(#EBC79A,#55331F);
-  --border:light-dark(#C7A37E,#5C4030);
-  --c:#C0602A;
-  --ornament:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23C9973F' stroke-width='1'%3E%3Cpath d='M28 8l6 14 14 6-14 6-6 14-6-14-14-6 14-6z'/%3E%3Cpath d='M14 14h28v28H14z' transform='rotate(45 28 28)' /%3E%3Ccircle cx='28' cy='28' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  /* لوحة هادئة بلا تدرّجات: طين دافئ وزعفران على أرضية كريمية */
+  --bg:light-dark(#FAF6F0,#161311);
+  --soft:light-dark(#F2EAE0,#221D1A);
+  --card:light-dark(#FFFFFF,#1D1916);
+  --ink:light-dark(#2B2420,#EFE7DE);
+  --muted:light-dark(#7A6D63,#A99B8F);
+  --line:light-dark(#EAE0D4,#332C27);
+  --brand:light-dark(#B4573A,#D97B5C);      /* طين */
+  --brand-ink:light-dark(#9A4529,#EE9A7E);
+  --brand-soft:light-dark(#F7E6DC,#2E211C);
+  --on-brand:light-dark(#FFFFFF,#1A120F);
+  --gold:#D9A23E;                            /* زعفران */
+  --gold-soft:light-dark(#FBEFD6,#33291A);
+  --accent:#C2452D;
+  --sea:light-dark(#EDE5DA,#100E0C);
+  --land:light-dark(#FFFDF9,#28221E);
+  --land-has:light-dark(#F1CDB8,#4E3429);
+  --border:light-dark(#D3C2B0,#4A3F37);
+  --c:#B4572A;
   --r:16px;
   --nav-h:64px;
   --font:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,"Segoe UI",Tahoma,sans-serif;
@@ -52,10 +49,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* الترويسة */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;
   padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top));
-  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));color:var(--on-brand);
-  box-shadow:inset 0 -2px 0 var(--gold),0 4px 14px rgba(60,20,10,.18)}
-.brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:700 21px var(--display)}
-.brand svg{width:30px;height:30px;color:var(--brand-deep)}
+  background:var(--card);color:var(--ink);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;color:var(--brand-ink);text-decoration:none;font:700 21px var(--display)}
+.brand svg{width:30px;height:30px;color:var(--brand)}
 .mode{font-size:12px;background:rgba(255,255,255,.14);padding:2px 10px;border-radius:99px}
 .me{margin-inline-start:auto;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#2D1D14;overflow:hidden;
   display:grid;place-items:center;font-weight:700;text-decoration:none;border:2px solid rgba(255,255,255,.5)}
@@ -73,9 +69,9 @@ body.bare .top,body.bare .tabs{display:none}
 
 /* أزرار وحقول */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;
-  border-radius:12px;border:0;background:linear-gradient(180deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 2px 8px rgba(90,30,15,.22);font-weight:600;text-decoration:none;cursor:pointer}
+  border-radius:12px;border:0;background:var(--brand);color:var(--on-brand);font-weight:600;text-decoration:none;cursor:pointer}
 .btn.alt{background:var(--soft);color:var(--ink)}
-.btn.gold{background:linear-gradient(180deg,#D9AC55,var(--gold));color:#2D1D14}
+.btn.gold{background:var(--gold);color:#2B2420}
 .btn.line{background:transparent;border:1.5px solid currentColor;color:var(--brand-ink)}
 .btn.block{width:100%}
 .btn[disabled]{opacity:.55;cursor:default}
@@ -87,7 +83,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
 .hint{font-size:14px;color:var(--muted);margin-top:6px}
 .note{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
 
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 2px 10px rgba(90,40,15,.06)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:0 1px 3px rgba(80,50,30,.05)}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
@@ -105,9 +101,9 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
 
 /* شاشة الترحيب */
 .welcome{min-height:100svh;display:grid;grid-template-rows:auto 1fr}
-.w-hero{background:var(--brand);color:var(--on-brand);padding:calc(40px + env(safe-area-inset-top)) 20px 64px;position:relative;overflow:hidden}
-.w-hero h1{color:#fff;margin-bottom:8px}
-.w-hero p{color:var(--on-brand-soft);max-width:32em;font-size:17px}
+.w-hero{background:var(--brand-soft);color:var(--ink);padding:calc(40px + env(safe-area-inset-top)) 20px 64px;position:relative;overflow:hidden}
+.w-hero h1{color:var(--brand-ink);margin-bottom:8px}
+.w-hero p{color:var(--muted);max-width:32em;font-size:17px}
 .w-hero .arcs{position:absolute;inset-inline-end:-30px;top:-10px;width:220px;opacity:.35;pointer-events:none}
 .w-hero>*{position:relative;max-width:440px;margin-inline:auto}
 .w-body{background:var(--bg);border-radius:24px 24px 0 0;margin-top:-28px;position:relative;padding:20px 16px 32px}
@@ -121,11 +117,11 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
 .msg:empty{display:none}
 
 /* الرئيسية */
-.hello{background:var(--brand);color:var(--on-brand);padding:20px 0 64px}
-.hello h1{color:#fff;font-size:clamp(26px,6vw,38px)}
-.hello p{color:var(--on-brand-soft);margin:0}
+.hello{background:var(--brand-soft);color:var(--ink);padding:20px 0 64px}
+.hello h1{color:var(--brand-ink);font-size:clamp(26px,6vw,38px)}
+.hello p{color:var(--muted);margin:0}
 .next{margin-top:-48px;position:relative}
-.next .card{box-shadow:0 10px 30px rgba(90,40,15,.18);padding:20px}
+.next .card{box-shadow:0 10px 30px rgba(80,50,30,.10);padding:20px}
 .count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0;text-align:center}
 .count div{background:var(--soft);border-radius:12px;padding:10px 4px}
 .count b{display:block;font:700 clamp(24px,7vw,34px)/1.1 var(--display);color:var(--brand-ink)}
@@ -240,7 +236,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
 
 /* نافذة منبثقة */
 dialog{border:0;border-radius:22px;padding:0;width:min(640px,100% - 24px);max-height:88svh;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgba(30,15,8,.62)}
+dialog::backdrop{background:rgba(30,22,18,.55)}
 dialog .d-head{position:sticky;top:0;background:var(--card);padding:16px 16px 8px;display:flex;gap:10px;align-items:start;border-bottom:1px solid var(--line)}
 dialog .d-head h2{flex:1;margin:0}
 dialog .d-body{padding:16px}
@@ -248,8 +244,8 @@ dialog .close{width:44px;height:44px;border:0;background:var(--soft);border-radi
 
 /* اللقاءات */
 .agenda{display:flex;gap:3px;border-radius:12px;overflow:hidden;margin:12px 0}
-.agenda div{background:var(--brand);color:#fff;padding:8px 6px;font-size:12px;text-align:center;line-height:1.3}
-.agenda div:nth-child(even){background:var(--brand-2)}
+.agenda div{background:var(--brand);color:var(--on-brand);padding:8px 6px;font-size:12px;text-align:center;line-height:1.3}
+.agenda div:nth-child(even){background:var(--brand-ink);color:#fff}
 .agenda div.hl{background:var(--gold);color:#2D1D14}
 .agenda b{display:block;font-size:14px}
 .program{display:grid;gap:10px}
@@ -267,10 +263,7 @@ dialog .close{width:44px;height:44px;border:0;background:var(--soft);border-radi
 .hero .stripes .flag,.feature .flag{width:100%;height:100%}
 
 /* تراب: نقش خفيف في الترويسات */
-.hello,.w-hero{background-color:var(--brand);background-image:radial-gradient(circle at 12% 120%,rgba(201,151,63,.34),transparent 45%),radial-gradient(circle at 95% -20%,rgba(192,96,42,.38),transparent 42%),var(--ornament),linear-gradient(135deg,var(--brand-deep),var(--brand) 50%,var(--brand-2));
-  background-size:auto,auto,56px 56px,auto;background-blend-mode:normal,normal,soft-light,normal}
-.hello::after,.w-hero::after{content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.hello{position:relative}
+
 .tabs a{font-size:12px}
 
 /* الحساب والإعدادات */
@@ -299,15 +292,14 @@ input[type=range]{padding:0;min-height:32px;border:0;background:transparent;acce
 .lat{display:block;font:500 14px var(--font);color:var(--muted);direction:ltr;text-align:start}
 [dir=ltr] .word .w,[dir=ltr] .variants .say,[dir=ltr] .phrase .a,[dir=ltr] .phrase .b,[dir=ltr] .proverb p,[dir=ltr] .quiz .ar{font-family:var(--display)}
 .ar{unicode-bidi:isolate}
-.langs{display:inline-flex;margin-bottom:16px;background:rgba(255,255,255,.16)}
-.langs button{color:#fff}
-.langs button.on{color:var(--ink)}
+.langs{display:inline-flex;margin-bottom:16px;background:var(--card)}
+.langs button.on{background:var(--brand);color:var(--on-brand)}
 .word .lat{grid-column:1/-1;margin-top:-4px}
 
-/* لمسات الخريف */
+/* لمسات */
 .section h2,.card h2{color:var(--brand-ink)}
 .tabs a.on{position:relative}
-.tabs a.on::before{content:"";position:absolute;top:0;inset-inline:28%;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
-.mode{border:1px solid rgba(201,151,63,.55);color:#F3DDB4}
-.me{border-color:var(--gold)}
+.tabs a.on::before{content:"";position:absolute;top:0;inset-inline:30%;height:3px;border-radius:0 0 3px 3px;background:var(--brand)}
+.mode{background:var(--brand-soft);color:var(--brand-ink)}
+.me{border-color:var(--line)}
 ::selection{background:var(--gold-soft)}
