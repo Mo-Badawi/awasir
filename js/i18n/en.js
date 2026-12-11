@@ -210,4 +210,6 @@ export default {
   adminUnlock: 'Unlock',
   adminWelcome: 'Welcome, admin. Meeting tools are ready.',
   badAdminCode: 'Wrong code.',
+  idrisi: 'South is up and we are at the centre, like al-Idrisi’s map.',
+  northShort: 'N',
 };

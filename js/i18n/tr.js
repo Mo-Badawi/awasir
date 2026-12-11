@@ -210,4 +210,6 @@ export default {
   adminUnlock: 'Etkinleştir',
   adminWelcome: 'Hoş geldin yönetici. Buluşma araçları hazır.',
   badAdminCode: 'Kod yanlış.',
+  idrisi: 'Güney yukarıda, biz merkezdeyiz: İdrîsî’nin haritası gibi.',
+  northShort: 'K',
 };

@@ -210,4 +210,6 @@ export default {
   adminUnlock: 'تفعيل',
   adminWelcome: 'أهلًا بك مشرفًا. أدوات اللقاءات جاهزة.',
   badAdminCode: 'الرمز غير صحيح.',
+  idrisi: 'الجنوب في الأعلى ونحن في المركز، على طريقة خريطة الإدريسي.',
+  northShort: 'ش',
 };

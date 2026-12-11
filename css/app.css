@@ -377,3 +377,10 @@ dialog.wide{width:min(720px,100% - 24px)}
 .mform label.sub input,.mform label.sub textarea{margin-top:4px;color:var(--ink)}
 .mform details summary{cursor:pointer;font-weight:700;margin-top:14px}
 .mform .segs{display:inline-flex}
+.compass{width:44px;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);padding:4px 0;font-size:11px;line-height:1}
+.compass svg{width:20px;height:20px}
+.compass path{fill:var(--line)}
+.compass path.n{fill:var(--coral)}
+.compass b{color:var(--coral-ink);margin-top:-2px}
+.maphint .idr{display:block;margin-top:2px;color:var(--brand-ink);font-weight:600}

@@ -33,11 +33,12 @@ export async function render(el, [param]) {
       <g id="lands"></g><g id="dots"></g><g id="names"></g><g id="marks"></g>
     </svg>
     <div class="mapsearch">${pickerHtml(items, { placeholder: t('searchCountry'), label: t('searchCountry') })}
-      <div class="maphint" id="hint">${esc(t('mapHint'))}</div></div>
+      <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}</div></div>
     <div class="mapctl">
       <button id="zin" aria-label="${esc(t('zoomIn'))}">+</button>
       <button id="zout" aria-label="${esc(t('zoomOut'))}">−</button>
       <button id="zreset" aria-label="${esc(t('zoomReset'))}">⟲</button>
+      ${map.south ? `<div class="compass" role="img" aria-label="${esc(t('idrisi'))}" title="${esc(t('idrisi'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 8 11h8z" class="n"/><path d="M12 3l4 8H8z"/></svg><b>${esc(t('northShort'))}</b></div>` : ''}
     </div>
     <div class="mapchips"><div class="chips" id="chips">${chips}</div></div>
     <aside class="sheet" id="sheet" aria-live="polite"></aside>
@@ -66,7 +67,8 @@ export async function render(el, [param]) {
     paths[c.id] = p;
   }
   for (const c of map.countries) {
-    const b = boxes[c.id] = paths[c.id].getBBox();
+    // مربع الجزء الأكبر من البلد إن وُجد، وإلا مربع شكله كله
+    const b = boxes[c.id] = c.f ? { x: c.f[0], y: c.f[1], width: c.f[2], height: c.f[3] } : paths[c.id].getBBox();
     const [lx, ly] = c.l || [b.x + b.width / 2, b.y + b.height / 2];
     // البلدان الصغيرة جدًا (مثل البحرين) تُرسم لها نقطة يسهل الضغط عليها
     if (c.s) {
@@ -247,7 +249,7 @@ export async function render(el, [param]) {
     history.replaceState(null, '', '#map-' + id.toLowerCase());
 
     // نقرّب البلد ونتركه ظاهرًا فوق البطاقة
-    const pad = Math.max(Math.max(b.width, b.height) * 0.9, 30);
+    const pad = Math.max(Math.max(b.width, b.height) * 0.75, 10);
     const wide = innerWidth >= 900;
     const tgt = fitAspect({ x: b.x - pad, y: b.y - pad, w: b.width + pad * 2, h: b.height + pad * 2 });
     // البطاقة على يسار الشاشة في العربية وعلى يمينها في غيرها
