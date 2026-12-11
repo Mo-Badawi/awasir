@@ -5,6 +5,7 @@ import { fmtDate, fmtTime, tzName, until, weekNo, userTz } from '../lib/time.js'
 import { flagHtml } from '../lib/flag.js';
 import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
+import { tourOnce } from '../lib/tour.js';
 import { REFERENCE_TZ } from '../config.js';
 
 export async function render(el) {
@@ -60,6 +61,7 @@ export async function render(el) {
   tick();
   const timer = setInterval(tick, 1000);
 
+  tourOnce('member');
   const btn = $('#rsvp', el);
   let going = await data.getRsvp(next.id, user?.uid);
   const paint = () => {

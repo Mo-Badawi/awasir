@@ -8,6 +8,7 @@ import { createRequire } from 'node:module';
 import { feature, merge, mesh, neighbors } from 'topojson-client';
 import { topology } from 'topojson-server';
 import pc from 'polygon-clipping';
+import { RIVERS } from './rivers.mjs';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
 import * as d3geo from 'd3-geo';
 const { geoNaturalEarth1, geoPath, geoGraticule10 } = d3geo;
@@ -163,6 +164,54 @@ for (const [gi, list] of nb.entries()) {
 }
 out.forEach(c => delete c.i);
 
+// المسطحات المائية: البحيرات (تُرسم بلون الماء) والأنهار المنتقاة وأسماء البحار والمحيطات.
+// z لكل اسم: مستوى التكبير الذي يظهر عنده، بمقياس مستويات خرائط الويب (انظر js/views/map.js).
+const ws = JSON.parse(readFileSync(new URL('./water-src.json', import.meta.url)));
+const wtopo = topology({
+  lakes: { type: 'FeatureCollection', features: ws.lakes.map((l, i) => ({ type: 'Feature', id: i, geometry: l.g })) },
+  rivers: { type: 'FeatureCollection', features: ws.rivers.map(r => ({ type: 'Feature', id: r.id, geometry: r.g })) },
+}, 1e6);
+const wpre = presimplify(wtopo);
+const wsim = simplify(wpre, quantile(wpre, 0.12));
+const rnd = v => +v.toFixed(1);
+const water = { lakes: [], rivers: [], labels: [] };
+wsim.objects.lakes.geometries.forEach((g, i) => {
+  const f = feature(wsim, g);
+  const d = path(f);
+  if (!d || path.area(f) < 0.15) return;
+  water.lakes.push(d);
+  const l = ws.lakes[i];
+  if (l.n) {
+    const main = largestRing(f.geometry);
+    if (main) water.labels.push({ n: l.n, k: 'lake', z: Math.max(l.z, 3.6), p: polylabel([main], 0.3).map(rnd) });
+  }
+});
+const PT_FIX = { 'Arctic Ocean': [60, 84], 'Southern Ocean': [40, -64] };
+for (const m of ws.marine) {
+  const pt = projection(PT_FIX[m.n.en] || m.p);
+  if (pt) water.labels.push({ n: m.n, k: m.k === 'ocean' ? 'ocean' : 'sea', z: m.z, p: pt.map(rnd) });
+}
+for (const g of wsim.objects.rivers.geometries) {
+  const f = feature(wsim, g);
+  const d = path(f);
+  if (!d) continue;
+  const r = RIVERS.find(x => x.id === g.id);
+  // الاسم في منتصف أطول جزء من النهر بعد الإسقاط
+  const segs = [];
+  let seg;
+  d3geo.geoStream(f.geometry, projection.stream({
+    point(x, y) { seg.push([x, y]); }, lineStart() { seg = []; }, lineEnd() { segs.push(seg); },
+    polygonStart() {}, polygonEnd() {}, sphere() {},
+  }));
+  const len = s => s.reduce((t, p, i) => t + (i ? Math.hypot(p[0] - s[i - 1][0], p[1] - s[i - 1][1]) : 0), 0);
+  const main = segs.sort((x, y) => len(y) - len(x))[0];
+  let acc = 0, half = len(main) / 2, at = main[0];
+  for (let i = 1; i < main.length; i++) { acc += Math.hypot(main[i][0] - main[i - 1][0], main[i][1] - main[i - 1][1]); if (acc >= half) { at = main[i]; break; } }
+  water.rivers.push(d);
+  water.labels.push({ n: r.n, k: 'river', z: r.z, p: (r.at ? projection(r.at) : at).map(rnd) });
+}
+water.labels.sort((a, b) => a.z - b.z);
+
 // العرض الابتدائي: العالم العربي وما حوله
 const [ax, ay] = projection([-20, 44]);
 const [bx, by] = projection([64, -4]);
@@ -179,10 +228,12 @@ const data = {
   inert,
   countries: out,
   borders,
+  water,
 };
 mkdirSync(new URL('../data/map/', import.meta.url), { recursive: true });
 const file = new URL('../data/map/world.json', import.meta.url);
 writeFileSync(file, JSON.stringify(data));
 const missing = wc.filter(c => c.unMember && !out.some(o => o.id === c.cca2)).map(c => c.cca2);
+console.log('water labels:', water.labels.length, 'lakes:', water.lakes.length, 'rivers:', water.rivers.length);
 console.log('borders:', borders.length, 'countries:', out.length, 'dots:', out.filter(c => c.s).map(c => c.id).join(' '), 'missing UN:', missing.join(' ') || 'none',
   'bytes:', JSON.stringify(data).length);

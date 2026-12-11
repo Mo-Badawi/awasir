@@ -50,3 +50,5 @@ docs/architecture.md  البنية وطريقة ربط الخادم
 ```bash
 cd tools && npm install && npm run build:map && npm run build:index
 ```
+
+أسماء الماء: `tools/water-src.json` مستخرج مسبقًا. لتحديثه نزّل ملفات Natural Earth (ne_10m_geography_marine_polys، ne_10m_rivers_lake_centerlines، ne_50m_lakes) ثم `node prep-water.mjs <المجلد>`. ولإضافة نهر عدّل `tools/rivers.mjs`.

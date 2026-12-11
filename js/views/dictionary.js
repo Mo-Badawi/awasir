@@ -57,7 +57,7 @@ export async function render(el) {
         ${w.lat ? `<span class="lat">${esc(w.lat)}</span>` : ''}
         <span class="m">${esc(w.m)}</span>
         ${w.mine ? `<button class="chip" data-del="${esc(w.id)}" style="min-height:32px">${esc(t('delete'))}</button>` : ''}
-        ${w.ex ? `<span class="ex"><q lang="ar">${esc(w.ex)}</q></span>` : ''}
+        ${w.ex ? `<span class="ex"><q lang="ar" dir="rtl">${esc(w.ex)}</q></span>` : ''}
         ${w.mine ? `<span class="ex small">${esc(t('addedBy', { name: w.by || t('guest') }))}</span>` : ''}
       </div>`).join('') : `<p class="empty">${esc(t('noWordResults'))}</p>`;
     $$('[data-del]', el).forEach(b => b.onclick = async () => {

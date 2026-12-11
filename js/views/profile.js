@@ -4,6 +4,7 @@ import { esc, $, $$, toast } from '../lib/dom.js';
 import { t, LANGS } from '../lib/i18n.js';
 import { settings } from '../lib/settings.js';
 import { play } from '../lib/sound.js';
+import { startTour, tourSeen } from '../lib/tour.js';
 import { avatarHtml } from './shared.js';
 import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
 
@@ -53,7 +54,7 @@ export async function render(el) {
     </div>
 
     ${auth.isAdmin?.() ? `
-    <div class="set">
+    <div class="set" id="adminbox">
       <h2>${esc(t('adminArea'))} <span class="badge">${esc(t('adminBadge'))}</span></h2>
       <div class="srow"><span class="lbl">${esc(t('manageMeetings'))}<span class="sub">${esc(t('manageMeetingsSub'))}</span></span>
         <a class="btn" href="#meetings">${esc(t('open'))}</a></div>
@@ -72,6 +73,11 @@ export async function render(el) {
       </form>
     </details>`}
 
+    <div class="set" id="helpbox">
+      <h2>${esc(t('helpTitle'))}</h2>
+      <a class="srow linkrow" href="#help"><span class="lbl">${esc(t('helpRow'))}<span class="sub">${esc(t('helpRowSub'))}</span></span><span aria-hidden="true">‹</span></a>
+      <button class="srow linkrow" id="replay"><span class="lbl">${esc(t('tourMember'))}<span class="sub">${esc(t('tourMemberSub'))}</span></span><span aria-hidden="true">▶</span></button>
+    </div>
     ${backend === 'local' ? `<p class="note" style="margin-top:16px">${esc(t('betaNote'))}</p>` : ''}
     ${u.guest ? `<a class="btn line block" style="margin-top:12px" href="#welcome">${esc(t('createAccount'))}</a>` : ''}
     <button class="btn alt block" id="out" style="margin-top:12px">${esc(t('signOut'))}</button>
@@ -124,9 +130,11 @@ export async function render(el) {
     e.preventDefault();
     try {
       await auth.unlockAdmin($('#admc', el).value);
-      play('success'); toast(t('adminWelcome')); render(el);
+      play('success'); toast(t('adminWelcome')); await render(el);
+      if (!tourSeen('admin')) setTimeout(() => startTour('admin'), 900);
     } catch { play('error'); toast(t('badAdminCode')); }
   });
+  $('#replay', el).onclick = () => startTour('member');
   $('#dropadm', el)?.addEventListener('click', async () => { await auth.dropAdmin(); play('close'); render(el); });
   $('#out', el).onclick = async () => { await auth.signOut(); play('close'); location.hash = 'welcome'; };
 }

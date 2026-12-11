@@ -24,6 +24,8 @@ export const data = {
 
   getMap: () => get('map/world.json'),
   getCountryIndex: () => get('countries.json'),
+  /** الأسئلة الشائعة (وهي مع نصوص الجولات مادة المساعد الذكي لاحقًا). */
+  getHelp: () => get('help.json'),
 
   /** بطاقة البلد بلغة المستخدم: countries/ps.json للعربية، وcountries/ps.en.json وps.tr.json للغتين الأخريين. */
   async getCountry(code, lang = 'ar') {
@@ -41,7 +43,9 @@ export const data = {
     const edits = store.get('meetingEdits', { saved: {}, deleted: [] });
     const list = base.meetings.filter(m => !edits.deleted.includes(m.id) && !edits.saved[m.id]);
     const meetings = [...list, ...Object.values(edits.saved)].sort(byWhen);
-    return { agenda: base.agenda, meetings, edited: Object.keys(edits.saved).length + edits.deleted.length > 0 };
+    // سير اللقاء الافتراضي: من الملف، أو كما عدّله المشرف
+    const agenda = edits.agenda || base.agenda;
+    return { agenda, meetings, edited: Object.keys(edits.saved).length + edits.deleted.length > 0 || !!edits.agenda };
   },
 
   /** للمشرف: إضافة لقاء أو تعديله. */
@@ -52,6 +56,13 @@ export const data = {
     edits.deleted = edits.deleted.filter(x => x !== id);
     store.set('meetingEdits', edits);
     return edits.saved[id];
+  },
+
+  /** للمشرف: سير اللقاء الافتراضي (الفقرات وأوقاتها). */
+  async saveAgenda(list) {
+    const edits = store.get('meetingEdits', { saved: {}, deleted: [] });
+    edits.agenda = list;
+    store.set('meetingEdits', edits);
   },
 
   /** للمشرف: حذف لقاء. */

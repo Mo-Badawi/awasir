@@ -21,6 +21,11 @@ export function oriented(map, south) {
     inert: (map.inert || []).map(d),
     countries: map.countries.map(c => ({ ...c, d: d(c.d), l: c.l && pt(c.l), f: c.f && rect(c.f) })),
     borders: (map.borders || []).map(([a, b, p]) => [a, b, d(p)]),
+    water: map.water && {
+      lakes: map.water.lakes.map(d),
+      rivers: map.water.rivers.map(d),
+      labels: map.water.labels.map(w => ({ ...w, p: pt(w.p) })),
+    },
   };
   memo.set(map, out);
   return out;

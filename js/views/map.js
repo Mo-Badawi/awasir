@@ -10,6 +10,9 @@ import { oriented, flipView } from '../lib/orient.js';
 import { unions, goneBorders } from '../lib/union.js';
 
 const NS = 'http://www.w3.org/2000/svg';
+// حجم خط أسماء الماء على الشاشة بالبكسل، وإزاحة مستوى التكبير ليناسب شاشة الجوال
+const WFS = { ocean: 15, sea: 12.5, river: 11, lake: 10.5 };
+const Z_OFF = 0.6;
 const MIN_W = 3;
 
 export async function render(el, [param] = [], opts = {}) {
@@ -40,7 +43,7 @@ export async function render(el, [param] = [], opts = {}) {
       </defs>
       <path class="sphere" d="${esc(map.sphere)}"/>
       <path class="grid" d="${esc(map.grid)}"/>
-      <g id="lands"></g><g id="seams"></g><g id="dots"></g><g id="names"></g><g id="marks"></g>
+      <g id="lands"></g><g id="water"></g><g id="seams"></g><g id="dots"></g><g id="wnames"></g><g id="names"></g><g id="marks"></g>
     </svg>
     <div class="mapsearch">${pickerHtml(items, { placeholder: t('searchCountry'), label: t('searchCountry') })}
       <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}${gone.length ? `<span class="uni-note">${esc(t('bordersGone', { n: num(gone.length), c: num(united.size) }))}</span>` : ''}</div></div>
@@ -77,6 +80,21 @@ export async function render(el, [param] = [], opts = {}) {
     lands.append(p);
     paths[c.id] = p;
   }
+  // المسطحات المائية: البحيرات بلون البحر والأنهار خطوطًا رفيعة، وأسماؤها تظهر مع التكبير
+  const waterG = $('#water', el), wnames = $('#wnames', el);
+  const W = map.water || { lakes: [], rivers: [], labels: [] };
+  for (const d of W.lakes) { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', 'lake'); waterG.append(p); }
+  for (const d of W.rivers) { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('class', 'river'); waterG.append(p); }
+  const wlabels = W.labels.map(w => {
+    const txt = document.createElementNS(NS, 'text');
+    txt.setAttribute('class', 'wname ' + w.k);
+    txt.setAttribute('x', w.p[0]); txt.setAttribute('y', w.p[1]);
+    txt.textContent = pick(w.n);
+    txt.style.display = 'none';
+    wnames.append(txt);
+    return { txt, x: w.p[0], y: w.p[1], z: w.z, len: txt.textContent.length, fs: WFS[w.k], shown: false };
+  });
+
   // الحدود الزائلة: خط بلون الكيان فوق الحد القديم يمحوه
   const seams = $('#seams', el);
   for (const [a, b, d] of gone) {
@@ -107,7 +125,7 @@ export async function render(el, [param] = [], opts = {}) {
     txt.setAttribute('x', lx); txt.setAttribute('y', ly);
     txt.textContent = pick(c.n);
     namesG.append(txt);
-    names.push({ txt, b, len: txt.textContent.length, small: !!c.s });
+    names.push({ txt, b, x: lx, y: ly, len: txt.textContent.length, small: !!c.s, area: b.width * b.height });
   }
 
   // علامة واسم فوق البلدان الجاهزة لتسهيل اكتشافها
@@ -149,13 +167,9 @@ export async function render(el, [param] = [], opts = {}) {
     const px = v.w / (svg.clientWidth || 1); // وحدات الخريطة لكل بكسل
     svg.style.setProperty('--k', px);
     $('#glowfx', el).setAttribute('stdDeviation', px * 5);
+    layoutNames(px); // مع كل تحريك، لأن ما يدخل الشاشة يتغير
     if (px !== lastPx) {
       lastPx = px;
-      // نُظهر اسم البلد حين يتسع له شكله على الشاشة
-      for (const n of names) {
-        const w = n.b.width / px, h = n.b.height / px;
-        n.txt.style.display = (n.small ? w > 30 : w > n.len * 6.5 + 8 && h > 14) ? '' : 'none';
-      }
       for (const [id, d] of Object.entries(dots)) {
         const b = boxes[id];
         d.style.display = Math.max(b.width, b.height) / px > 16 ? 'none' : '';
@@ -173,6 +187,39 @@ export async function render(el, [param] = [], opts = {}) {
       l.txt.style.strokeWidth = px * 4 + 'px';
     }
   }
+  // الأسماء: اسم البلد حين يتسع له شكله، واسم الماء حين يبلغ التكبير مستواه،
+  // ولا يُكتب اسم فوق آخر: الأهم أولًا (المحيطات ثم البلدان ثم البحار ثم الأنهار والبحيرات).
+  const sorted = [...names].sort((a, b) => b.area - a.area);
+  function layoutNames(px) {
+    const zoom = Math.log2(box.w / px / 256) + Z_OFF;
+    const sw = svg.clientWidth, sh = svg.clientHeight, taken = [];
+    const fits = (x, y, w, h) => {
+      const sx = (x - v.x) / px, sy = (y - v.y) / px;
+      if (sx - w / 2 < 0 || sy - h / 2 < 0 || sx + w / 2 > sw || sy + h / 2 > sh) return false; // كاملًا داخل الشاشة
+      const r = [sx - w / 2 - 3, sy - h / 2 - 2, sx + w / 2 + 3, sy + h / 2 + 2];
+      if (taken.some(t => r[0] < t[2] && r[2] > t[0] && r[1] < t[3] && r[3] > t[1])) return false;
+      taken.push(r);
+      return true;
+    };
+    const show = (o, on) => { if (o.shown !== on) { o.shown = on; o.txt.style.display = on ? '' : 'none'; } };
+    const water = k => wlabels.filter(w => w.fs === WFS[k] || (k === 'small' && w.fs <= WFS.river));
+    const done = new Set();
+    const tryWater = list => list.forEach(w => {
+      if (done.has(w)) return;
+      done.add(w);
+      show(w, zoom >= w.z && fits(w.x, w.y, w.len * w.fs * 0.62, w.fs * 1.3));
+    });
+    tryWater(water('ocean'));
+    tryWater(wlabels.filter(w => w.z < 3 && w.fs <= WFS.river)); // أنهار حضارتنا: النيل ودجلة والفرات
+    for (const n of sorted) {
+      const w = n.b.width / px, h = n.b.height / px;
+      const room = n.small ? w > 30 : w > n.len * 6.5 + 8 && h > 14;
+      show(n, room && fits(n.x, n.y, n.len * 6.2, 13));
+    }
+    tryWater(water('sea'));
+    tryWater(water('small'));
+  }
+
   function flyTo(target, ms = 650) {
     cancelAnimationFrame(anim);
     const from = { ...v }, to = clamp(fitAspect(target));

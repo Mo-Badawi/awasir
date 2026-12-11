@@ -15,6 +15,7 @@ route(/^country-([a-z]{2})$/, () => import('./views/country.js'));
 route(/^dictionary$/, () => import('./views/dictionary.js'));
 route(/^meetings$/, () => import('./views/meetings.js'));
 route(/^profile$/, () => import('./views/profile.js'));
+route(/^help$/, () => import('./views/help.js'));
 
 const outlet = $('#view');
 const home = () => (auth.current() ? 'home' : 'welcome');
@@ -22,14 +23,16 @@ const home = () => (auth.current() ? 'home' : 'welcome');
 function paintUser(u) {
   const me = $('#me-link');
   if (safePhoto(u?.photo)) me.innerHTML = `<img src="${esc(u.photo)}" alt="">`;
-  else me.textContent = u?.name ? u.name.trim()[0] : '?';
+  else if (u?.name?.trim()) me.textContent = u.name.trim()[0];
+  // الضيف بلا اسم: أيقونة شخص (لا علامة استفهام، كي لا تشبه زر المساعدة)
+  else me.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21c1-4.5 4.2-6.5 8-6.5s7 2 8 6.5" fill="currentColor"/></svg>';
   me.title = u?.name || t('guest');
 }
 
 async function go() {
   // من لم يدخل بعد يُوجَّه إلى الترحيب، إلا إن فتح رابطًا مباشرًا لبلد أو للخريطة
   const h = location.hash.slice(1);
-  const open = /^(country-|map)/.test(h);
+  const open = /^(country-|map|help)/.test(h);
   if (!auth.current() && h && h !== 'welcome' && !open) { location.hash = 'welcome'; return; }
   const name = await resolve(outlet, home);
   document.body.classList.toggle('bare', name === 'welcome');

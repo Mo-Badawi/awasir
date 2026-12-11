@@ -7,6 +7,7 @@ import { t, pick, LANGS } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
 import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
 import { meetingEnded } from '../lib/union.js';
+import { agendaHtml, agendaEditor, totalMin } from './agenda.js';
 
 /** عنوان الشهر: من «ym» إن وُجد، وإلا من الحقل المترجم القديم. */
 export const monthOf = m => (m.ym ? fmtMonth(m.ym) : pick(m.month));
@@ -17,7 +18,6 @@ export async function render(el) {
   const admin = auth.isAdmin?.();
   const names = Object.fromEntries(map.countries.map(c => [c.id, pick(c.n)]));
   const now = Date.now();
-  const total = agenda.reduce((s, a) => s + a.min, 0);
   const past = meetings.filter(m => m.start && meetingEnded(m, now)).reverse();
   const upcoming = meetings.filter(m => !past.includes(m));
   const weekly = [['weekly1', 'weekly1d'], ['weekly2', 'weekly2d'], ['weekly3', 'weekly3d'], ['weekly4', 'weekly4d']];
@@ -56,6 +56,7 @@ export async function render(el) {
           ${m.start ? `<div class="small">${esc(t('dateAtTime', { date: fmtDate(m.start), time: fmtTime(m.start) }))} <span class="muted">(${esc(tzName(m.start))})</span> ${m.status === 'proposed' ? `<span class="status">${esc(t('proposed'))}</span>` : `<span class="status ok">${esc(t('confirmed'))}</span>`}</div>` : `<div class="small muted">${esc(t('dateLater'))}</div>`}
           ${m.desc ? `<div class="small muted">${esc(pick(m.desc))}</div>` : ''}
           ${countriesLine(m)}${joinedLine(m)}
+          ${m.agenda?.length ? `<details class="m-agenda"><summary>${esc(t('thisAgenda', { n: num(totalMin(m.agenda)) }))}</summary>${agendaHtml(m.agenda)}</details>` : ''}
           ${safeLink(m.link) ? `<a class="small" href="${esc(safeLink(m.link))}" target="_blank" rel="noopener">${esc(t('joinLink'))} ↗</a>` : ''}
           ${tools(m)}
         </div>
@@ -65,10 +66,10 @@ export async function render(el) {
     ${past.length ? `<div class="list">${past.map(m => `<div class="item"><h3>${esc(pick(m.title))}</h3><div class="meta">${esc(fmtDate(m.start))}</div><p style="margin:0">${esc(pick(m.summary) || t('noSummary'))}</p>${countriesLine(m)}${joinedLine(m)}${tools(m)}</div>`).join('')}</div>`
       : `<p class="note">${esc(t('archiveEmpty'))}</p>`}
 
-    <h2 style="margin-top:32px">${esc(t('howItGoes'))}</h2>
-    <p class="muted">${esc(t('minutesSplit', { n: num(total) }))}</p>
-    <div class="agenda">${agenda.map(a => `<div class="${a.hl ? 'hl' : ''}" style="flex:${a.min}" title="${esc(pick(a.name))}"><b>${num(a.min)}</b>${a.min >= 10 ? esc(pick(a.short)) : ''}</div>`).join('')}</div>
-    <div class="list small" style="gap:4px">${agenda.map(a => `<div><b>${esc(pick(a.name))}</b> · ${esc(t('minutesN', { n: num(a.min) }))}${a.desc ? ` — <span class="muted">${esc(pick(a.desc))}</span>` : ''}</div>`).join('')}</div>
+    <div class="h-row" style="margin-top:32px"><h2>${esc(t('howItGoes'))}</h2>
+      ${admin ? `<button class="chip" id="editAgenda">${esc(t('editAgenda'))}</button>` : ''}</div>
+    <p class="small muted" style="margin-top:0">${esc(t('agendaDefaultNote'))}</p>
+    ${agendaHtml(agenda)}
 
     <h2 style="margin-top:32px">${esc(t('weeklyTitle'))}</h2>
     <div class="grid">${weekly.map(([h, d]) => `<div class="item"><h3>${esc(t(h))}</h3><p style="margin:0">${esc(t(d))}</p></div>`).join('')}</div>
@@ -77,8 +78,22 @@ export async function render(el) {
   if (!admin) return;
   const again = () => render(el);
   const byId = Object.fromEntries(meetings.map(m => [m.id, m]));
-  $('#new', el).onclick = () => editor(null, map, again);
-  $$('[data-edit]', el).forEach(b => b.onclick = () => editor(byId[b.dataset.edit], map, again));
+  $('#new', el).onclick = () => editor(null, map, agenda, again);
+  $$('[data-edit]', el).forEach(b => b.onclick = () => editor(byId[b.dataset.edit], map, agenda, again));
+  $('#editAgenda', el).onclick = () => {
+    const d = openDialog(t('editAgenda'), `<p class="hint">${esc(t('agendaDefaultHelp'))}</p><div id="ag"></div>
+      <p class="msg" id="agmsg" role="alert"></p>
+      <div class="adm-actions" style="margin-top:12px"><button class="btn" id="agsave">${esc(t('save'))}</button><button class="btn alt" id="agx">${esc(t('cancel'))}</button></div>`);
+    d.classList.add('wide');
+    const ed = agendaEditor($('#ag', d), agenda);
+    $('#agx', d).onclick = () => d.close();
+    $('#agsave', d).onclick = async () => {
+      const r = ed.get();
+      if (r.error) { play('error'); $('#agmsg', d).textContent = r.error; return; }
+      await data.saveAgenda(r.list);
+      play('success'); toast(t('agendaSaved')); d.close(); again();
+    };
+  };
   $$('[data-del]', el).forEach(b => b.onclick = () => confirmDelete(byId[b.dataset.del], again));
   const ex = $('#export', el);
   if (ex) ex.onclick = async () => {
@@ -106,7 +121,7 @@ function confirmDelete(m, done) {
 }
 
 /** نموذج إضافة لقاء أو تعديله. */
-function editor(m, map, done) {
+function editor(m, map, baseAgenda, done) {
   const items = countryItems(map);
   const v = m || { durationMin: 90, status: 'proposed', countries: [] };
   const tr3 = (field, label, area, required) => `
@@ -141,6 +156,11 @@ function editor(m, map, done) {
       <div class="jrow" id="jbox">${pickerHtml(items, { placeholder: t('addCountry') })}
         ${m?.id ? `<button type="button" class="btn line" id="fromrsvp">${esc(t('fromAttendees'))}</button>` : ''}</div>
       ${tr3('desc', t('meetingDesc'), true)}
+      <label>${esc(t('agendaOfMeeting'))}</label>
+      <div class="segs" role="radiogroup" id="agmode">
+        ${['default', 'custom'].map(s => `<button type="button" role="radio" data-v="${s}" class="${(m?.agenda ? 'custom' : 'default') === s ? 'on' : ''}" aria-checked="${(m?.agenda ? 'custom' : 'default') === s}">${esc(t(s === 'default' ? 'agendaUseDefault' : 'agendaCustom'))}</button>`).join('')}
+      </div>
+      <div id="agbox" class="agbox"${m?.agenda ? '' : ' hidden'}></div>
       <details${v.summary ? ' open' : ''}><summary>${esc(t('meetingSummary'))}</summary>${tr3('summary', t('meetingSummaryHint'), true)}</details>
       <p class="msg" id="mmsg" role="alert"></p>
       <div class="adm-actions" style="margin-top:12px"><button class="btn">${esc(t('save'))}</button><button type="button" class="btn alt" id="cx">${esc(t('cancel'))}</button></div>
@@ -163,6 +183,19 @@ function editor(m, map, done) {
     addJoined(list); play('success');
   };
   bindPickers(d, items);
+  // سير هذا اللقاء: الافتراضي، أو نسخة منه يعدّلها المشرف (مثلًا بلا فقرة تعارف)
+  let agMode = m?.agenda ? 'custom' : 'default', agEd = null;
+  const agBox = $('#agbox', d);
+  const showAg = () => {
+    agBox.hidden = agMode !== 'custom';
+    if (agMode === 'custom' && !agEd) agEd = agendaEditor(agBox, m?.agenda || baseAgenda);
+  };
+  showAg();
+  $$('#agmode button', d).forEach(b => b.onclick = () => {
+    agMode = b.dataset.v;
+    $$('#agmode button', d).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+    play('toggle'); showAg();
+  });
   let status = v.status || 'proposed';
   $$('#st button', d).forEach(b => b.onclick = () => {
     status = b.dataset.v;
@@ -185,6 +218,12 @@ function editor(m, map, done) {
     if (!title?.ar) { play('error'); msg.textContent = t('needTitle'); return; }
     if (!f.ym && !f.start) { play('error'); msg.textContent = t('needMonth'); return; }
     if (f.link && !safeLink(f.link.trim())) { play('error'); msg.textContent = t('badLink'); return; }
+    let agendaList;
+    if (agMode === 'custom') {
+      const r = agEd.get();
+      if (r.error) { play('error'); msg.textContent = r.error; return; }
+      agendaList = r.list;
+    }
     const start = fromLocalInput(f.start);
     const out = {
       ...(m?.id ? { id: m.id } : {}),
@@ -195,6 +234,7 @@ function editor(m, map, done) {
       status, link: f.link?.trim() || undefined,
       countries: [f.c1, f.c2].filter(Boolean),
       joined: joined.length ? joined : undefined,
+      agenda: agendaList,
     };
     for (const k of Object.keys(out)) if (out[k] === undefined) delete out[k];
     await data.saveMeeting(out);

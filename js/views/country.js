@@ -135,7 +135,7 @@ const BIND = {
           <span class="w" lang="ar">${esc(w.w)}</span><span class="tag">${esc(w.tag ? t('tag_' + w.tag) : '')}</span>
           ${lat(w.lat)}
           <span class="m">${esc(w.m)}</span>
-          ${w.ex ? `<span class="ex"><q lang="ar">${esc(w.ex)}</q>${w.note ? ` · ${esc(w.note)}` : ''}</span>` : ''}
+          ${w.ex ? `<span class="ex"><q lang="ar" dir="rtl">${esc(w.ex)}</q>${w.note ? ` · ${esc(w.note)}` : ''}</span>` : ''}
         </div>`).join('') : `<p class="empty">${esc(t('noResults'))}</p>`;
     };
     $('#wq', pane).oninput = e => { q = e.target.value; draw(); };
