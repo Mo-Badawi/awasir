@@ -4,7 +4,8 @@ import { esc, $, $$, toast } from '../lib/dom.js';
 import { t, LANGS } from '../lib/i18n.js';
 import { settings } from '../lib/settings.js';
 import { play } from '../lib/sound.js';
-import { countryOptions, avatarHtml } from './shared.js';
+import { avatarHtml } from './shared.js';
+import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
 
 const MAX_SIDE = 256; // نصغّر الصورة لتبقى خفيفة (نحو ٢٠ ك.ب) وتصلح للحفظ في قاعدة البيانات لاحقًا
 
@@ -12,6 +13,7 @@ export async function render(el) {
   const u = auth.current() || {};
   const s = settings.all();
   const map = await data.getMap();
+  const items = countryItems(map);
   const seg = (name, value, opts) => `<div class="segs" role="radiogroup" data-set="${name}">${opts.map(([v, label]) =>
     `<button type="button" role="radio" data-v="${esc(v)}" class="${v === value ? 'on' : ''}" aria-checked="${v === value}">${esc(label)}</button>`).join('')}</div>`;
 
@@ -36,7 +38,7 @@ export async function render(el) {
     <form id="pf" class="set" novalidate>
       <h2>${esc(t('profileInfo'))}</h2>
       <label for="pn">${esc(t('yourName'))}</label><input id="pn" name="name" value="${esc(u.name || '')}" autocomplete="name">
-      <label for="pc">${esc(t('yourCountry'))}</label><select id="pc" name="country"><option value="">${esc(t('chooseCountry'))}</option>${countryOptions(map, u.country)}</select>
+      <label for="pc">${esc(t('yourCountry'))}</label>${pickerHtml(items, { id: 'pc', name: 'country', value: u.country, placeholder: t('searchCountry') })}
       <button class="btn block" style="margin:14px 0">${esc(t('save'))}</button>
     </form>
 
@@ -50,11 +52,32 @@ export async function render(el) {
         <input type="range" id="vol" min="0" max="1" step="0.05" value="${s.volume}"></div>
     </div>
 
+    ${auth.isAdmin?.() ? `
+    <div class="set">
+      <h2>${esc(t('adminArea'))} <span class="badge">${esc(t('adminBadge'))}</span></h2>
+      <div class="srow"><span class="lbl">${esc(t('manageMeetings'))}<span class="sub">${esc(t('manageMeetingsSub'))}</span></span>
+        <a class="btn" href="#meetings">${esc(t('open'))}</a></div>
+      <div class="srow"><span class="lbl">${esc(t('membersRoles'))}<span class="sub">${esc(t('membersRolesSub'))}</span></span>
+        <span class="tag">${esc(t('afterServer'))}</span></div>
+      <div class="srow"><span class="lbl">${esc(t('dropAdmin'))}<span class="sub">${esc(t('dropAdminSub'))}</span></span>
+        <button class="btn alt" id="dropadm">${esc(t('dropAdminBtn'))}</button></div>
+    </div>` : `
+    <details class="set adm-login">
+      <summary>${esc(t('adminLogin'))}</summary>
+      <form id="admf" novalidate style="padding-bottom:14px">
+        <p class="small muted" style="margin:6px 0 0">${esc(t('adminLoginSub'))}</p>
+        <label for="admc">${esc(t('adminCode'))}</label>
+        <input id="admc" name="code" type="password" autocomplete="off" dir="ltr" required>
+        <button class="btn block" style="margin-top:10px">${esc(t('adminUnlock'))}</button>
+      </form>
+    </details>`}
+
     ${backend === 'local' ? `<p class="note" style="margin-top:16px">${esc(t('betaNote'))}</p>` : ''}
     ${u.guest ? `<a class="btn line block" style="margin-top:12px" href="#welcome">${esc(t('createAccount'))}</a>` : ''}
     <button class="btn alt block" id="out" style="margin-top:12px">${esc(t('signOut'))}</button>
   </div>`;
 
+  bindPickers(el, items);
   // الإعدادات تُطبّق فورًا
   $$('[data-set]', el).forEach(g => $$('button', g).forEach(b => b.onclick = () => {
     $$('button', g).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
@@ -97,6 +120,14 @@ export async function render(el) {
     play('close');
     render(el);
   });
+  $('#admf', el)?.addEventListener('submit', async e => {
+    e.preventDefault();
+    try {
+      await auth.unlockAdmin($('#admc', el).value);
+      play('success'); toast(t('adminWelcome')); render(el);
+    } catch { play('error'); toast(t('badAdminCode')); }
+  });
+  $('#dropadm', el)?.addEventListener('click', async () => { await auth.dropAdmin(); play('close'); render(el); });
   $('#out', el).onclick = async () => { await auth.signOut(); play('close'); location.hash = 'welcome'; };
 }
 

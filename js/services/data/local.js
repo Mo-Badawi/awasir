@@ -3,16 +3,20 @@
 import { store } from '../../lib/storage.js';
 
 const base = new URL('../../../data/', import.meta.url);
+const ver = new URL(import.meta.url).search; // رقم الإصدار من خريطة الاستيراد، كي لا تُعرض بيانات قديمة
 const cache = new Map();
 async function get(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(new URL(path, base)).then(r => {
+    cache.set(path, fetch(new URL(path + ver, base)).then(r => {
       if (!r.ok) throw new Error(`تعذّر تحميل ${path}`);
       return r.json();
     }).catch(e => { cache.delete(path); throw e; }));
   }
   return cache.get(path);
 }
+
+// الترتيب: بالموعد إن وُجد، وإلا بالشهر
+const byWhen = (a, b) => (a.start || a.ym || '').localeCompare(b.start || b.ym || '');
 
 export const data = {
   /** هل تُشارك البيانات بين الأعضاء؟ */
@@ -31,7 +35,41 @@ export const data = {
     return { ...meta, ...content };
   },
 
-  getMeetings: () => get('meetings.json'),
+  /** اللقاءات: الملف الثابت مع تعديلات المشرف المحفوظة على جهازه. */
+  async getMeetings() {
+    const base = await get('meetings.json');
+    const edits = store.get('meetingEdits', { saved: {}, deleted: [] });
+    const list = base.meetings.filter(m => !edits.deleted.includes(m.id) && !edits.saved[m.id]);
+    const meetings = [...list, ...Object.values(edits.saved)].sort(byWhen);
+    return { agenda: base.agenda, meetings, edited: Object.keys(edits.saved).length + edits.deleted.length > 0 };
+  },
+
+  /** للمشرف: إضافة لقاء أو تعديله. */
+  async saveMeeting(m) {
+    const edits = store.get('meetingEdits', { saved: {}, deleted: [] });
+    const id = m.id || `${m.ym || 'm'}-${Date.now().toString(36)}`;
+    edits.saved[id] = { ...m, id };
+    edits.deleted = edits.deleted.filter(x => x !== id);
+    store.set('meetingEdits', edits);
+    return edits.saved[id];
+  },
+
+  /** للمشرف: حذف لقاء. */
+  async deleteMeeting(id) {
+    const edits = store.get('meetingEdits', { saved: {}, deleted: [] });
+    delete edits.saved[id];
+    if (!edits.deleted.includes(id)) edits.deleted.push(id);
+    store.set('meetingEdits', edits);
+  },
+
+  /** للمشرف: التراجع عن كل التعديلات المحلية. */
+  async resetMeetings() { store.remove('meetingEdits'); },
+
+  /** للمشرف: ملف اللقاءات كاملًا بعد التعديل، ليُرفع إلى data/meetings.json فيظهر للجميع. */
+  async exportMeetings() {
+    const { agenda, meetings } = await this.getMeetings();
+    return JSON.stringify({ agenda, meetings }, null, 2) + '\n';
+  },
 
   async getNextMeeting() {
     const { meetings } = await this.getMeetings();

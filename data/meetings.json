@@ -1,18 +1,99 @@
 {
   "agenda": [
-    { "name": { "ar": "افتتاح", "en": "Opening", "tr": "Açılış" }, "short": { "ar": "افتتاح", "en": "Opening", "tr": "Açılış" }, "min": 5 },
-    { "name": { "ar": "كسر الجليد", "en": "Icebreaker", "tr": "Buz kırıcı" }, "short": { "ar": "كسر الجليد", "en": "Icebreaker", "tr": "Buz kırıcı" }, "min": 10 },
-    { "name": { "ar": "فقرة «بلدي»", "en": "“My Country” segment", "tr": "“Benim Ülkem” bölümü" }, "short": { "ar": "بلدي", "en": "My country", "tr": "Ülkem" }, "min": 30, "hl": true,
-      "desc": { "ar": "عرضان من بلدين", "en": "Two presentations from two countries", "tr": "İki ülkeden iki sunum" } },
-    { "name": { "ar": "ركن اللهجات", "en": "Dialect corner", "tr": "Lehçe köşesi" }, "short": { "ar": "لهجات", "en": "Dialects", "tr": "Lehçeler" }, "min": 15 },
-    { "name": { "ar": "نقاش في غرف جانبية", "en": "Breakout room discussions", "tr": "Küçük odalarda sohbet" }, "short": { "ar": "غرف", "en": "Rooms", "tr": "Odalar" }, "min": 20 },
-    { "name": { "ar": "ختام وإعلان اللقاء القادم", "en": "Closing and next meeting", "tr": "Kapanış ve sonraki buluşma" }, "short": { "ar": "ختام", "en": "Closing", "tr": "Kapanış" }, "min": 10 }
+    {
+      "name": {
+        "ar": "افتتاح",
+        "en": "Opening",
+        "tr": "Açılış"
+      },
+      "short": {
+        "ar": "افتتاح",
+        "en": "Opening",
+        "tr": "Açılış"
+      },
+      "min": 5
+    },
+    {
+      "name": {
+        "ar": "كسر الجليد",
+        "en": "Icebreaker",
+        "tr": "Buz kırıcı"
+      },
+      "short": {
+        "ar": "كسر الجليد",
+        "en": "Icebreaker",
+        "tr": "Buz kırıcı"
+      },
+      "min": 10
+    },
+    {
+      "name": {
+        "ar": "فقرة «بلدي»",
+        "en": "“My Country” segment",
+        "tr": "“Benim Ülkem” bölümü"
+      },
+      "short": {
+        "ar": "بلدي",
+        "en": "My country",
+        "tr": "Ülkem"
+      },
+      "min": 30,
+      "hl": true,
+      "desc": {
+        "ar": "عرضان من بلدين",
+        "en": "Two presentations from two countries",
+        "tr": "İki ülkeden iki sunum"
+      }
+    },
+    {
+      "name": {
+        "ar": "ركن اللهجات",
+        "en": "Dialect corner",
+        "tr": "Lehçe köşesi"
+      },
+      "short": {
+        "ar": "لهجات",
+        "en": "Dialects",
+        "tr": "Lehçeler"
+      },
+      "min": 15
+    },
+    {
+      "name": {
+        "ar": "نقاش في غرف جانبية",
+        "en": "Breakout room discussions",
+        "tr": "Küçük odalarda sohbet"
+      },
+      "short": {
+        "ar": "غرف",
+        "en": "Rooms",
+        "tr": "Odalar"
+      },
+      "min": 20
+    },
+    {
+      "name": {
+        "ar": "ختام وإعلان اللقاء القادم",
+        "en": "Closing and next meeting",
+        "tr": "Kapanış ve sonraki buluşma"
+      },
+      "short": {
+        "ar": "ختام",
+        "en": "Closing",
+        "tr": "Kapanış"
+      },
+      "min": 10
+    }
   ],
   "meetings": [
     {
       "id": "2026-12-intro",
-      "month": { "ar": "ديسمبر", "en": "December", "tr": "Aralık" },
-      "title": { "ar": "أمة واحدة… لهجات كثيرة: لقاء التعارف", "en": "One Ummah, many dialects: getting to know each other", "tr": "Tek ümmet, nice lehçe: tanışma buluşması" },
+      "ym": "2026-12",
+      "title": {
+        "ar": "أمة واحدة… لهجات كثيرة: لقاء التعارف",
+        "en": "One Ummah, many dialects: getting to know each other",
+        "tr": "Tek ümmet, nice lehçe: tanışma buluşması"
+      },
       "desc": {
         "ar": "يقدّم كل مشارك نفسه في دقيقة: الاسم، والبلد والمدينة، وكلمة من لهجته، وأجمل موقف من المخيم.",
         "en": "Everyone introduces themselves in one minute: name, country and city, a word from their dialect, and their best moment from the camp.",
@@ -23,13 +104,93 @@
       "status": "proposed",
       "countries": []
     },
-    { "id": "2027-01", "month": { "ar": "يناير", "en": "January", "tr": "Ocak" }, "title": { "ar": "كلمة واحدة ومعانٍ مختلفة: طرائف اللهجات", "en": "One word, different meanings: dialect mix-ups", "tr": "Tek kelime, farklı anlamlar: lehçe şakaları" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-02", "month": { "ar": "فبراير", "en": "February", "tr": "Şubat" }, "title": { "ar": "رمضان في بلادنا", "en": "Ramadan in our countries", "tr": "Ülkelerimizde Ramazan" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-03", "month": { "ar": "مارس", "en": "March", "tr": "Mart" }, "title": { "ar": "العيد في بلادنا", "en": "Eid in our countries", "tr": "Ülkelerimizde bayram" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-04", "month": { "ar": "أبريل", "en": "April", "tr": "Nisan" }, "title": { "ar": "الأعراس والمناسبات الاجتماعية", "en": "Weddings and social occasions", "tr": "Düğünler ve toplumsal günler" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-05", "month": { "ar": "مايو", "en": "May", "tr": "Mayıs" }, "title": { "ar": "الأمثال الشعبية", "en": "Folk proverbs", "tr": "Atasözleri" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-06", "month": { "ar": "يونيو", "en": "June", "tr": "Haziran" }, "title": { "ar": "أماكن في بلدي أنصحكم بزيارتها", "en": "Places in my country you should visit", "tr": "Ülkemde görmenizi önerdiğim yerler" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-07", "month": { "ar": "يوليو", "en": "July", "tr": "Temmuz" }, "title": { "ar": "الألعاب والأزياء الشعبية", "en": "Traditional games and dress", "tr": "Geleneksel oyunlar ve kıyafetler" }, "durationMin": 90, "countries": [] },
-    { "id": "2027-08", "month": { "ar": "أغسطس", "en": "August", "tr": "Ağustos" }, "title": { "ar": "تاريخنا المشترك وأعلامه", "en": "Our shared history and its figures", "tr": "Ortak tarihimiz ve önemli şahsiyetleri" }, "durationMin": 90, "countries": [] }
+    {
+      "id": "2027-01",
+      "ym": "2027-01",
+      "title": {
+        "ar": "كلمة واحدة ومعانٍ مختلفة: طرائف اللهجات",
+        "en": "One word, different meanings: dialect mix-ups",
+        "tr": "Tek kelime, farklı anlamlar: lehçe şakaları"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-02",
+      "ym": "2027-02",
+      "title": {
+        "ar": "رمضان في بلادنا",
+        "en": "Ramadan in our countries",
+        "tr": "Ülkelerimizde Ramazan"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-03",
+      "ym": "2027-03",
+      "title": {
+        "ar": "العيد في بلادنا",
+        "en": "Eid in our countries",
+        "tr": "Ülkelerimizde bayram"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-04",
+      "ym": "2027-04",
+      "title": {
+        "ar": "الأعراس والمناسبات الاجتماعية",
+        "en": "Weddings and social occasions",
+        "tr": "Düğünler ve toplumsal günler"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-05",
+      "ym": "2027-05",
+      "title": {
+        "ar": "الأمثال الشعبية",
+        "en": "Folk proverbs",
+        "tr": "Atasözleri"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-06",
+      "ym": "2027-06",
+      "title": {
+        "ar": "أماكن في بلدي أنصحكم بزيارتها",
+        "en": "Places in my country you should visit",
+        "tr": "Ülkemde görmenizi önerdiğim yerler"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-07",
+      "ym": "2027-07",
+      "title": {
+        "ar": "الألعاب والأزياء الشعبية",
+        "en": "Traditional games and dress",
+        "tr": "Geleneksel oyunlar ve kıyafetler"
+      },
+      "durationMin": 90,
+      "countries": []
+    },
+    {
+      "id": "2027-08",
+      "ym": "2027-08",
+      "title": {
+        "ar": "تاريخنا المشترك وأعلامه",
+        "en": "Our shared history and its figures",
+        "tr": "Ortak tarihimiz ve önemli şahsiyetleri"
+      },
+      "durationMin": 90,
+      "countries": []
+    }
   ]
 }

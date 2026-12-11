@@ -4,10 +4,11 @@ import { esc, $, $$ } from '../lib/dom.js';
 import { t, lang, LANGS } from '../lib/i18n.js';
 import { settings } from '../lib/settings.js';
 import { play } from '../lib/sound.js';
-import { countryOptions } from './shared.js';
+import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
 
 export async function render(el) {
   const map = await data.getMap().catch(() => ({ countries: [] }));
+  const items = countryItems(map);
   el.innerHTML = `
   <section class="welcome">
     <div class="w-hero">
@@ -33,7 +34,7 @@ export async function render(el) {
         <label for="su-name">${esc(t('yourName'))}</label>
         <input id="su-name" name="name" autocomplete="name" required placeholder="${esc(t('namePlaceholder'))}">
         <label for="su-country">${esc(t('yourCountry'))}</label>
-        <select id="su-country" name="country"><option value="">${esc(t('chooseCountry'))}</option>${countryOptions(map)}</select>
+        ${pickerHtml(items, { id: 'su-country', name: 'country', placeholder: t('searchCountry') })}
         <label for="su-email">${esc(t('email'))}</label>
         <input id="su-email" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" placeholder="name@example.com">
         <label for="su-pass">${esc(t('password'))}</label>
@@ -57,6 +58,7 @@ export async function render(el) {
     </div></div>
   </section>`;
 
+  bindPickers(el, items);
   const msg = $('#w-msg', el);
   $$('.langs [data-l]', el).forEach(b => b.onclick = () => { play('toggle'); settings.set({ lang: b.dataset.l }); });
   $$('.seg button', el).forEach(b => b.onclick = () => {

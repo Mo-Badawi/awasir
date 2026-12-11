@@ -19,7 +19,7 @@ export async function render(el, [code]) {
 
   el.innerHTML = `
   <section class="hero" style="--c:${esc(c.accent)}">
-    <div class="stripes">${flagHtml(c.flag)}</div>
+    <div class="stripes">${flagHtml(c.code)}</div>
     <div class="shade"></div>
     <a class="back" href="#map-${esc(c.code.toLowerCase())}">${esc(t('backArrowMap'))}</a>
     <div class="wrap">

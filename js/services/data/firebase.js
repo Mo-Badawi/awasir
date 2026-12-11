@@ -1,7 +1,7 @@
 // مزوّد البيانات عبر Firestore — هيكل جاهز للتنفيذ لاحقًا.
 // المجموعات المقترحة:
 //   countries/{code}            بطاقة البلد (نفس شكل data/countries/ps.json)
-//   meetings/{id}               { title, start, durationMin, status, summary, countries[] }
+//   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[] }
 //   meetings/{id}/rsvps/{uid}   { going, at }  ← العدد عبر استعلام تجميعي count()
 //   words/{id}                  { w, m, ex, country, by, uid, at }
 //   users/{uid}                 { name, country, role }
@@ -16,6 +16,8 @@ export const data = {
   getCountry: todo('getCountry'),
   getMeetings: todo('getMeetings'),
   getNextMeeting: todo('getNextMeeting'),
+  saveMeeting: todo('saveMeeting'),         // للمشرف فقط: setDoc(meetings/{id})
+  deleteMeeting: todo('deleteMeeting'),     // للمشرف فقط: deleteDoc(meetings/{id})
   getRsvp: todo('getRsvp'),
   setRsvp: todo('setRsvp'),
   getAttendeeCount: todo('getAttendeeCount'),

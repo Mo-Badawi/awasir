@@ -1,6 +1,7 @@
 // مزوّد الهوية المحلي: يعمل قبل ربط الخادم.
 // يحفظ الملف الشخصي على جهاز المستخدم فقط، ولا يحفظ كلمات المرور أبدًا.
 import { store } from '../../lib/storage.js';
+import { ADMIN_CODE_HASH } from '../../config.js';
 
 const KEY = 'session';
 const listeners = new Set();
@@ -15,8 +16,26 @@ export const auth = {
   /** هل يدعم هذا المزوّد الحسابات الحقيقية؟ */
   supportsAccounts: false,
 
-  /** @returns {{uid:string,name:string,country:string,email:string,guest:boolean}|null} */
+  /** @returns {{uid:string,name:string,country:string,email:string,guest:boolean,role?:'admin'|'member'}|null} */
   current() { return store.get(KEY); },
+
+  /** هل المستخدم الحالي مشرف؟ */
+  isAdmin() { return this.current()?.role === 'admin'; },
+
+  /** يفعّل صلاحية المشرف على هذا الجهاز إذا طابق الرمز. */
+  async unlockAdmin(code) {
+    const bytes = new TextEncoder().encode(String(code || '').trim());
+    const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map(b => b.toString(16).padStart(2, '0')).join('');
+    if (hash !== ADMIN_CODE_HASH) throw new AuthError('bad-admin-code', 'الرمز غير صحيح.');
+    const s = { ...(this.current() || { uid: uid(), name: '', country: '', email: '', guest: true }), role: 'admin' };
+    store.set(KEY, s); emit(); return s;
+  },
+
+  /** يلغي صلاحية المشرف على هذا الجهاز. */
+  async dropAdmin() {
+    const s = { ...this.current(), role: 'member' };
+    store.set(KEY, s); emit(); return s;
+  },
 
   onChange(fn) { listeners.add(fn); return () => listeners.delete(fn); },
 

@@ -28,7 +28,7 @@ export async function render(el) {
   <section class="section"><div class="wrap grid">
     ${featured ? `
     <a class="feature" href="#country-${esc(featured.code.toLowerCase())}">
-      <span class="strip">${flagHtml(featured.flag)}</span>
+      <span class="strip">${flagHtml(featured.code)}</span>
       <span class="t"><span class="tag">${esc(t('countryOfMonth'))}</span>
         <h2 style="margin:6px 0 2px">${esc(pick(featured.name))}</h2>
         <span class="muted small">${esc(pick(featured.tagline))}</span></span>
@@ -93,6 +93,7 @@ function meetingCard(m) {
     <p class="muted small" style="margin:0">${esc(t('yourTime', { tz: tzName(m.start) }))}${sameTz ? '' : ` · ${esc(t('refTime', { time: fmtTime(m.start, REFERENCE_TZ.zone), city: t('istanbul') }))}`}</p>
     <div class="count" id="count" aria-live="off"></div>
     <button class="btn gold block" id="rsvp" aria-pressed="false">${esc(t('attending'))}</button>
+    ${/^https:\/\/[^\s"'<>]+$/i.test(m.link || '') ? `<a class="btn line block" style="margin-top:8px" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(t('joinLink'))} ↗</a>` : ''}
     <p class="hint" id="attendees" style="text-align:center"></p>
     <a href="#meetings" class="small">${esc(t('programLink'))}</a>
   </div>`;

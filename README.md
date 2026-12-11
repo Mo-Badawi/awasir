@@ -15,6 +15,11 @@ python3 -m http.server 8080
 ## النشر على GitHub Pages
 من إعدادات المستودع: **Settings ← Pages ← Deploy from a branch ← main / (root)**.
 
+قبل كل نشر: `node tools/release.mjs` ليرفع رقم الإصدار، فلا تعرض المتصفحات نسخة قديمة.
+
+## تعديل اللقاءات
+من «حسابي ← دخول المشرفين» برمز الإشراف، ثم صفحة «اللقاءات». قبل ربط الخادم تبقى التعديلات على جهاز المشرف: نزّل الملف بزر «تصدير ملف اللقاءات» وضعه مكان `data/meetings.json` ثم انشر.
+
 ## هيكل المشروع
 ```
 index.html            الهيكل العام وشريط التنقل
@@ -23,13 +28,14 @@ js/app.js             الموجّه وحماية الصفحات
 js/config.js          اختيار مزوّد البيانات (محلي أو Firebase)
 js/services/          طبقة الخدمات: auth و data بمزوّدَين
 js/views/             الشاشات: welcome, home, map, country, dictionary, meetings, profile
-js/lib/               أدوات: الأعلام، والوقت، والتخزين، والموجّه، واللغات، والإعدادات، والأصوات
+js/lib/               أدوات: الأعلام، والوقت، والتخزين، والموجّه، واللغات، والإعدادات، والأصوات، والبحث في البلدان
 js/i18n/              نصوص الواجهة: ar.js و en.js و tr.js
-data/countries.json   فهرس البلدان وأعلامها
+data/countries.json   فهرس البلدان (الاسم والعاصمة واللون المميز)
+assets/flags/         أعلام البلدان (SVG من flag-icons، رخصة MIT)
 data/countries/ps.json  بطاقة فلسطين بالعربية (نموذج لبقية البلدان)، ومعها ps.en.json و ps.tr.json
 data/meetings.json    هيكل اللقاء والبرنامج الشهري
 data/map/world.json   مسارات الخريطة (مولّدة)
-tools/                سكربتات توليد الخريطة والأعلام (Node، للتطوير فقط)
+tools/                سكربتات توليد الخريطة والفهرس والأعلام، ورفع رقم الإصدار (Node، للتطوير فقط)
 docs/architecture.md  البنية وطريقة ربط الخادم
 ```
 
@@ -40,5 +46,5 @@ docs/architecture.md  البنية وطريقة ربط الخادم
 
 ## إعادة توليد الخريطة
 ```bash
-cd tools && npm install && npm run build:map
+cd tools && npm install && npm run build:map && npm run build:index
 ```

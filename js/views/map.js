@@ -2,22 +2,23 @@
 import { data } from '../services/index.js';
 import { esc, $, $$, num } from '../lib/dom.js';
 import { flagHtml, flagPattern } from '../lib/flag.js';
+import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
 import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
 
 const NS = 'http://www.w3.org/2000/svg';
-const INERT = new Set(['EH']); // مناطق لا تُفتح لها بطاقة
-const MIN_W = 4;
+const MIN_W = 3;
 
 export async function render(el, [param]) {
   el.innerHTML = `<p class="loading">${esc(t('loadingMap'))}</p>`;
   const [map, index] = await Promise.all([data.getMap(), data.getCountryIndex()]);
   const L = lang();
+  const items = countryItems(map);
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
   const byId = Object.fromEntries(map.countries.map(c => [c.id, c]));
 
   const chips = [...index].sort((a, b) => (b.ready ? 1 : 0) - (a.ready ? 1 : 0))
-    .map(c => `<button class="chip" data-id="${esc(c.code)}">${flagHtml(c.flag)}${esc(pick(c.name))}</button>`).join('');
+    .map(c => `<button class="chip" data-id="${esc(c.code)}">${flagHtml(c.code)}${esc(pick(c.name))}</button>`).join('');
 
   el.innerHTML = `
   <div class="mapview" id="mv">
@@ -27,9 +28,12 @@ export async function render(el, [param]) {
           <feDropShadow id="glowfx" dx="0" dy="0" stdDeviation="1" style="flood-color:var(--c)" flood-opacity=".9"/>
         </filter>
       </defs>
-      <g id="lands"></g><g id="marks"></g>
+      <path class="sphere" d="${esc(map.sphere)}"/>
+      <path class="grid" d="${esc(map.grid)}"/>
+      <g id="lands"></g><g id="dots"></g><g id="names"></g><g id="marks"></g>
     </svg>
-    <div class="maphint" id="hint">${esc(t('mapHint'))}</div>
+    <div class="mapsearch">${pickerHtml(items, { placeholder: t('searchCountry'), label: t('searchCountry') })}
+      <div class="maphint" id="hint">${esc(t('mapHint'))}</div></div>
     <div class="mapctl">
       <button id="zin" aria-label="${esc(t('zoomIn'))}">+</button>
       <button id="zout" aria-label="${esc(t('zoomOut'))}">−</button>
@@ -40,28 +44,55 @@ export async function render(el, [param]) {
   </div>`;
 
   const mv = $('#mv', el), svg = $('#svg', el), lands = $('#lands', el), marks = $('#marks', el);
+  const dotsG = $('#dots', el), namesG = $('#names', el);
   const defs = $('#defs', el), sheet = $('#sheet', el);
 
   // رسم البلدان
-  const paths = {};
+  const paths = {}, boxes = {}, dots = {}, names = [];
+  for (const d of map.inert || []) {
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', d); p.setAttribute('class', 'inert');
+    lands.append(p);
+  }
   for (const c of map.countries) {
     const p = document.createElementNS(NS, 'path');
     p.setAttribute('d', c.d);
     p.dataset.id = c.id;
     if (meta[c.id]?.ready) p.classList.add('has');
-    if (INERT.has(c.id)) p.classList.add('inert');
     const tt = document.createElementNS(NS, 'title');
     tt.textContent = pick(c.n);
     p.append(tt);
     lands.append(p);
     paths[c.id] = p;
   }
-  for (const c of index) if (c.flag) defs.append(flagPattern('flag-' + c.code, c.flag));
+  for (const c of map.countries) {
+    const b = boxes[c.id] = paths[c.id].getBBox();
+    const [lx, ly] = c.l || [b.x + b.width / 2, b.y + b.height / 2];
+    // البلدان الصغيرة جدًا (مثل البحرين) تُرسم لها نقطة يسهل الضغط عليها
+    if (c.s) {
+      const dot = document.createElementNS(NS, 'circle');
+      dot.setAttribute('class', 'dot' + (meta[c.id]?.ready ? ' has' : ''));
+      dot.setAttribute('cx', lx); dot.setAttribute('cy', ly);
+      dot.dataset.id = c.id;
+      const tt = document.createElementNS(NS, 'title');
+      tt.textContent = pick(c.n);
+      dot.append(tt);
+      dotsG.append(dot);
+      dots[c.id] = dot;
+    }
+    if (meta[c.id]?.ready) continue; // لهذه علامة خاصة أدناه
+    const txt = document.createElementNS(NS, 'text');
+    txt.setAttribute('class', 'cname');
+    txt.setAttribute('x', lx); txt.setAttribute('y', ly);
+    txt.textContent = pick(c.n);
+    namesG.append(txt);
+    names.push({ txt, b, len: txt.textContent.length, small: !!c.s });
+  }
 
   // علامة واسم فوق البلدان الجاهزة لتسهيل اكتشافها
   const labels = [];
   for (const c of index.filter(c => c.ready && paths[c.code])) {
-    const b = paths[c.code].getBBox();
+    const b = boxes[c.code];
     const pin = document.createElementNS(NS, 'circle');
     pin.setAttribute('class', 'pin');
     pin.setAttribute('cx', b.x + b.width / 2);
@@ -76,7 +107,7 @@ export async function render(el, [param]) {
   // حالة العرض
   const box = { x: map.box[0], y: map.box[1], w: map.box[2], h: map.box[3] };
   let v = fitAspect({ x: map.start[0], y: map.start[1], w: map.start[2], h: map.start[3] });
-  let anim = 0;
+  let anim = 0, lastPx = 0;
 
   function aspect() { const r = svg.getBoundingClientRect(); return r.height / (r.width || 1); }
   function fitAspect(t) {
@@ -95,7 +126,21 @@ export async function render(el, [param]) {
     v = clamp(v);
     svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`);
     const px = v.w / (svg.clientWidth || 1); // وحدات الخريطة لكل بكسل
+    svg.style.setProperty('--k', px);
     $('#glowfx', el).setAttribute('stdDeviation', px * 5);
+    if (px !== lastPx) {
+      lastPx = px;
+      // نُظهر اسم البلد حين يتسع له شكله على الشاشة
+      for (const n of names) {
+        const w = n.b.width / px, h = n.b.height / px;
+        n.txt.style.display = (n.small ? w > 30 : w > n.len * 6.5 + 8 && h > 14) ? '' : 'none';
+      }
+      for (const [id, d] of Object.entries(dots)) {
+        const b = boxes[id];
+        d.style.display = Math.max(b.width, b.height) / px > 16 ? 'none' : '';
+        d.setAttribute('r', px * 4.5);
+      }
+    }
     for (const l of labels) {
       const r = px * 5, fs = px * 14;
       const big = l.b.width / px > 40; // البلد ظاهر بما يكفي فنخفي العلامة
@@ -167,7 +212,7 @@ export async function render(el, [param]) {
     if (pts.size < 2) pinch = null;
     if (pts.size) return;
     svg.classList.remove('drag');
-    const id = downTarget?.dataset?.id;
+    const id = downTarget?.closest?.('[data-id]')?.dataset?.id;
     if (e.type === 'pointerup' && travel < 8 && id) select(id);
     downTarget = null;
   };
@@ -183,22 +228,26 @@ export async function render(el, [param]) {
   let selected = null;
   async function select(id) {
     const c = byId[id];
-    if (!c || INERT.has(id)) return;
+    if (!c) return;
     $('#hint', el).hidden = true;
-    if (selected) { const p = paths[selected]; p.classList.remove('sel', 'pulse'); p.style.fill = ''; }
+    unselect();
     selected = id;
     const m = meta[id];
     const p = paths[id];
-    mv.style.setProperty('--c', m?.accent || 'var(--accent)');
-    p.style.fill = m?.flag ? `url(#flag-${id})` : 'var(--accent)';
+    const b = boxes[id];
+    mv.style.setProperty('--c', m?.accent || 'var(--coral)');
+    $('#flagfill', el)?.remove();
+    defs.append(flagPattern('flagfill', id, b));
+    p.style.fill = 'url(#flagfill)';
     p.classList.add('sel', 'pulse');
+    dots[id]?.classList.add('sel');
+    setPicker($('.mapsearch .picker', el), id);
     lands.append(p); // إلى الواجهة
     $$('#chips .chip', el).forEach(b => b.classList.toggle('on', b.dataset.id === id));
     history.replaceState(null, '', '#map-' + id.toLowerCase());
 
     // نقرّب البلد ونتركه ظاهرًا فوق البطاقة
-    const b = p.getBBox();
-    const pad = Math.max(b.width, b.height) * 0.9 + 6;
+    const pad = Math.max(Math.max(b.width, b.height) * 0.9, 30);
     const wide = innerWidth >= 900;
     const tgt = fitAspect({ x: b.x - pad, y: b.y - pad, w: b.width + pad * 2, h: b.height + pad * 2 });
     // البطاقة على يسار الشاشة في العربية وعلى يمينها في غيرها
@@ -218,7 +267,7 @@ export async function render(el, [param]) {
     const head = `
       <div class="grab"></div>
       <button class="x" id="sx" aria-label="${esc(t('close'))}">×</button>
-      <div class="sh-head">${m?.flag ? flagHtml(m.flag, 'lg') : ''}<div><h2>${esc(name)}</h2>
+      <div class="sh-head">${flagHtml(c.id, 'lg')}<div><h2>${esc(name)}</h2>
       ${m?.tagline ? `<span class="muted small">${esc(pick(m.tagline))}</span>` : ''}</div></div>
       <div class="facts" style="margin-top:14px">${basics.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>`;
     play('open');
@@ -245,10 +294,19 @@ export async function render(el, [param]) {
     $('#sx', sheet).onclick = () => { play('close'); closeSheet(); };
   }
 
+  function unselect() {
+    if (!selected) return;
+    const p = paths[selected];
+    p.classList.remove('sel', 'pulse'); p.style.fill = '';
+    dots[selected]?.classList.remove('sel');
+    selected = null;
+  }
+  bindPickers(el, items, id => select(id));
+
   function closeSheet() {
     sheet.classList.remove('open');
-    if (selected) { const p = paths[selected]; p.classList.remove('sel', 'pulse'); p.style.fill = ''; }
-    selected = null;
+    unselect();
+    setPicker($('.mapsearch .picker', el), '');
     $$('#chips .chip', el).forEach(b => b.classList.remove('on'));
     history.replaceState(null, '', '#map');
   }

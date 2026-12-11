@@ -4,15 +4,16 @@ import { esc, $, $$, toast } from '../lib/dom.js';
 import { flagHtml } from '../lib/flag.js';
 import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
-import { countryOptions } from './shared.js';
+import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
+import { norm } from '../lib/text.js';
 
-const norm = s => String(s || '').toLowerCase().replace(/[ًٌٍَُِّْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
 
 export async function render(el) {
   const [index, map] = await Promise.all([data.getCountryIndex(), data.getMap()]);
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
   const nameOf = code => pick(meta[code]?.name) || pick(map.countries.find(c => c.id === code)?.n);
   const me = auth.current();
+  const items = countryItems(map);
 
   el.innerHTML = `
   <section class="hello" style="padding-bottom:24px"><div class="wrap">
@@ -28,7 +29,7 @@ export async function render(el) {
       <form id="f" novalidate>
         <label for="aw">${esc(t('word'))}</label><input id="aw" name="w" required maxlength="40" lang="ar" dir="auto">
         <label for="am">${esc(t('meaning'))}</label><input id="am" name="m" required maxlength="80" dir="auto">
-        <label for="ac">${esc(t('country'))}</label><select id="ac" name="country" required><option value="">${esc(t('chooseCountry'))}</option>${countryOptions(map, me?.country)}</select>
+        <label for="ac">${esc(t('country'))}</label>${pickerHtml(items, { id: 'ac', name: 'country', value: me?.country, placeholder: t('searchCountry') })}
         <label for="ae">${esc(t('exampleOptional'))}</label><input id="ae" name="ex" maxlength="140" lang="ar" dir="auto">
         <p class="hint">${esc(t(data.shared ? 'wordShared' : 'wordLocal'))}</p>
         <button class="btn" style="margin-top:8px">${esc(t('addWord'))}</button>
@@ -43,7 +44,7 @@ export async function render(el) {
   const drawFilters = () => {
     const codes = [...new Set(words.map(w => w.country))];
     $('#cf', el).innerHTML = `<button class="chip${cf ? '' : ' on'}" data-c="">${esc(t('allCountries'))}</button>` +
-      codes.map(c => `<button class="chip${cf === c ? ' on' : ''}" data-c="${esc(c)}">${meta[c]?.flag ? flagHtml(meta[c].flag) : ''}${esc(nameOf(c))}</button>`).join('');
+      codes.map(c => `<button class="chip${cf === c ? ' on' : ''}" data-c="${esc(c)}">${flagHtml(c)}${esc(nameOf(c))}</button>`).join('');
     $$('#cf .chip', el).forEach(b => b.onclick = () => { play('tap'); cf = b.dataset.c; drawFilters(); draw(); });
   };
   const draw = () => {
@@ -52,7 +53,7 @@ export async function render(el) {
     $('#list', el).innerHTML = hits.length ? hits.map(w => `
       <div class="word${w.tag === 'tricky' ? ' warn' : ''}">
         <span class="w" lang="ar">${esc(w.w)}</span>
-        <span class="tag">${meta[w.country]?.flag ? flagHtml(meta[w.country].flag) + ' ' : ''}${esc(nameOf(w.country))}</span>
+        <span class="tag">${flagHtml(w.country)} ${esc(nameOf(w.country))}</span>
         ${w.lat ? `<span class="lat">${esc(w.lat)}</span>` : ''}
         <span class="m">${esc(w.m)}</span>
         ${w.mine ? `<button class="chip" data-del="${esc(w.id)}" style="min-height:32px">${esc(t('delete'))}</button>` : ''}
@@ -74,11 +75,12 @@ export async function render(el) {
     if (!f.w || !f.m || !f.country) { play('error'); toast(t('wordIncomplete')); return; }
     await data.addWord(f, auth.current());
     e.target.reset();
-    if (me?.country) $('#ac', el).value = me.country;
+    setPicker($('#f .picker', el), me?.country);
     $('#add', el).open = false;
     words = await data.getWords(lang()); drawFilters(); draw();
     play('success');
     toast(t('wordAdded'));
   };
+  bindPickers(el, items);
   drawFilters(); draw();
 }

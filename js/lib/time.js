@@ -25,3 +25,17 @@ export function weekNo(date = new Date()) {
   const start = new Date(date.getFullYear(), 0, 1);
   return Math.floor((date - start) / 6048e5);
 }
+/** اسم الشهر من «YYYY-MM» بلغة المستخدم، مثل «يناير ٢٠٢٧». */
+export function fmtMonth(ym, opts = { month: 'long' }) {
+  const [y, m] = String(ym || '').split('-').map(Number);
+  if (!y || !m) return '';
+  return new Intl.DateTimeFormat(locale(), { ...opts, timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 15)));
+}
+/** يحوّل موعدًا بتوقيت الجهاز إلى قيمة حقل «datetime-local» والعكس. */
+export function toLocalInput(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const p = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+export const fromLocalInput = v => (v ? new Date(v).toISOString() : '');
