@@ -50,6 +50,14 @@ for (const g of geoms) {
   if (!d) continue;
   out.push({ id: code, n: NAME_OVERRIDES[code] || countries.getName(code, 'ar') || g.properties.name, d });
 }
+// بعض الجزر الصغيرة تحمل رمز دولتها الأم: ندمج مساراتها في عنصر واحد
+const byCode = new Map();
+for (const c of out) {
+  const prev = byCode.get(c.id);
+  if (prev) prev.d += c.d; else byCode.set(c.id, c);
+}
+out.length = 0;
+out.push(...byCode.values());
 out.sort((a, b) => a.id.localeCompare(b.id));
 
 // العرض الابتدائي: العالم العربي وما حوله

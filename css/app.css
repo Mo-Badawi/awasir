@@ -98,7 +98,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
 .w-hero{background:var(--brand);color:#fff;padding:calc(40px + env(safe-area-inset-top)) 20px 64px;position:relative;overflow:hidden}
 .w-hero h1{color:#fff;margin-bottom:8px}
 .w-hero p{color:#CFE3E7;max-width:32em;font-size:17px}
-.w-hero .arcs{position:absolute;inset-inline-start:-40px;bottom:-60px;width:260px;opacity:.9}
+.w-hero .arcs{position:absolute;inset-inline-end:-30px;top:-10px;width:220px;opacity:.35;pointer-events:none}
+.w-hero>*{position:relative;max-width:440px;margin-inline:auto}
 .w-body{background:var(--bg);border-radius:24px 24px 0 0;margin-top:-28px;position:relative;padding:20px 16px 32px}
 .w-body .inner{max-width:440px;margin:0 auto}
 .seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:12px;padding:4px;margin-bottom:8px}
@@ -168,6 +169,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand-ink);outline:no
   [dir=rtl] .sheet{transform:translateX(-120%)}
   .sheet.open{transform:none}
   .sheet .grab{display:none}
+  .mapctl{inset-inline-end:auto;inset-inline-start:12px;top:64px}
 }
 
 /* صفحة البلد */

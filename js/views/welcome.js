@@ -11,6 +11,7 @@ export async function render(el) {
     <div class="w-hero">
       <h1>أهلًا بك في أواصر</h1>
       <p>أمة واحدة ولهجات كثيرة. هنا نلتقي كل شهر، ونتعرف على بلاد بعضنا: أكلها وعاداتها وكلماتها الغريبة.</p>
+      <button class="btn gold" id="skip-top" style="margin-top:8px">تخطَّ الآن وادخل ←</button>
       <svg class="arcs" viewBox="0 0 260 200" aria-hidden="true" fill="none" stroke-linecap="round">
         <path d="M20 200C40 80 220 80 240 200" stroke="#F4B860" stroke-width="10"/>
         <path d="M60 200C76 120 184 120 200 200" stroke="#E4572E" stroke-width="10"/>
@@ -71,5 +72,7 @@ export async function render(el) {
     e.preventDefault();
     try { await auth.signIn(Object.fromEntries(new FormData(e.target))); enter(); } catch (err) { fail(err); }
   };
-  $('#skip', el).onclick = async () => { await auth.continueAsGuest(); enter(); };
+  const skip = async () => { await auth.continueAsGuest(); enter(); };
+  $('#skip', el).onclick = skip;
+  $('#skip-top', el).onclick = skip;
 }
