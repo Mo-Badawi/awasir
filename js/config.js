@@ -1,5 +1,5 @@
 // إعدادات التطبيق. لتفعيل الخادم: غيّر BACKEND إلى 'firebase' واملأ FIREBASE_CONFIG.
-export const BACKEND = 'local'; // 'local' | 'firebase'
+export const BACKEND = 'firebase'; // 'local' | 'firebase'
 
 // من إعدادات مشروع Firebase ← تطبيق الويب. هذه القيم ليست أسرارًا: تظهر في أي موقع يستخدم Firebase،
 // والحماية الحقيقية في قواعد Firestore (firestore.rules) ونطاقات الدخول المسموحة.

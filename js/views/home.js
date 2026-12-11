@@ -80,7 +80,8 @@ export async function render(el) {
   // عدد الحضور (مع الخادم)، ويُحدَّث بعد كل ضغطة
   const refreshCount = async () => {
     const count = await data.getAttendeeCount(next.id).catch(() => null);
-    if (count != null) $('#attendees', el).textContent = t('attendeesCount', { n: num(count) });
+    const box = $('#attendees', el); // قد يكون المستخدم انتقل إلى صفحة أخرى قبل وصول العدد
+    if (count != null && box) box.textContent = t('attendeesCount', { n: num(count) });
   };
   await refreshCount();
 

@@ -6,8 +6,8 @@
 
 | المزوّد | الحالة | أين تُحفظ البيانات |
 |---|---|---|
-| `local` | مفعّل الآن | المحتوى من `data/`، ومساهمات المستخدم في `localStorage` على جهازه |
-| `firebase` | جاهز ومختبر على المحاكي | Firestore و Firebase Authentication |
+| `local` | للتطوير ودون خادم | المحتوى من `data/`، ومساهمات المستخدم في `localStorage` على جهازه |
+| `firebase` | مفعّل الآن (المشروع awasir-416fc) | Firestore و Firebase Authentication |
 
 المزوّدان بالواجهة نفسها، فلا تتغير أي شاشة. خطوات تشغيل الخادم في `docs/firebase-setup.md`.
 مكتبة Firebase تُحمَّل من gstatic عند الحاجة فقط (`js/services/firebase/sdk.js`)، فلا يدفع الوضع المحلي ثمنها.
