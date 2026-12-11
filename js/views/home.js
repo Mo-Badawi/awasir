@@ -71,13 +71,18 @@ export async function render(el) {
   };
   paint();
   btn.onclick = async () => {
-    going = await data.setRsvp(next.id, user?.uid, !going, user?.country || '');
+    going = await data.setRsvp(next.id, user?.uid, !going, auth.current()?.country || '');
+    refreshCount();
     paint();
     play(going ? 'success' : 'close');
     toast(t(going ? 'rsvpSaved' : 'rsvpCancelled'));
   };
-  const count = await data.getAttendeeCount(next.id);
-  if (count != null) $('#attendees', el).textContent = t('attendeesCount', { n: num(count) });
+  // عدد الحضور (مع الخادم)، ويُحدَّث بعد كل ضغطة
+  const refreshCount = async () => {
+    const count = await data.getAttendeeCount(next.id).catch(() => null);
+    if (count != null) $('#attendees', el).textContent = t('attendeesCount', { n: num(count) });
+  };
+  await refreshCount();
 
   return () => clearInterval(timer);
 }

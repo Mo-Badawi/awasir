@@ -16,6 +16,7 @@ route(/^dictionary$/, () => import('./views/dictionary.js'));
 route(/^meetings$/, () => import('./views/meetings.js'));
 route(/^profile$/, () => import('./views/profile.js'));
 route(/^help$/, () => import('./views/help.js'));
+route(/^members$/, () => import('./views/members.js'));
 
 const outlet = $('#view');
 const home = () => (auth.current() ? 'home' : 'welcome');

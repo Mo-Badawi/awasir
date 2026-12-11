@@ -1,32 +1,122 @@
-// مزوّد البيانات عبر Firestore — هيكل جاهز للتنفيذ لاحقًا.
-// المجموعات المقترحة:
-//   countries/{code}            بطاقة البلد (نفس شكل data/countries/ps.json)
+// مزوّد البيانات عبر Firestore: البيانات المشتركة بين كل الأعضاء.
+// المجموعات (وقواعد حمايتها في firestore.rules):
 //   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[], joined[], agenda?[] }
-//   config/agenda               { list[] }  ← سير اللقاء الافتراضي، ولكل لقاء أن يحمل سيره الخاص في agenda
-//   meetings/{id}/rsvps/{uid}   { going, country, at }  ← العدد عبر استعلام تجميعي count()
-//                               والبلدان المشاركة: البلدان المختلفة لمن going=true (getAttendeeCountries)
-//   words/{id}                  { w, m, ex, country, by, uid, at }
-//   users/{uid}                 { name, country, role }
-// المحتوى الثابت (الخريطة) يبقى ملفًا في data/map ولا يحتاج قاعدة بيانات.
+//   meetings/{id}/rsvps/{uid}   { going, country, at }  ← العدد بتجميع count()، والبلدان المشاركة من going=true
+//   config/agenda               { list[] }  ← سير اللقاء المعتاد
+//   words/{id}                  { w, m, ex, lat, country, by, uid, at }
+//   users/{uid}                 { name, country, photo, role, guest, at }
+// المحتوى الثابت (الخريطة وبطاقات البلدان والمساعدة) يبقى ملفات في data/ كما في المزوّد المحلي.
 import { data as local } from './local.js';
-const todo = name => async () => { throw new Error(`data.${name}: لم يُنفَّذ بعد في مزوّد Firebase`); };
+import { fauth, db, F } from '../firebase/sdk.js';
+
+const me = () => fauth.currentUser?.uid || null;
+const byWhen = (a, b) => (a.start || a.ym || '').localeCompare(b.start || b.ym || '');
+// Firestore يرفض القيم undefined: نحذفها قبل الحفظ
+const clean = o => JSON.parse(JSON.stringify(o));
+const rsvpRef = (meetingId, uid) => F.doc(db, 'meetings', meetingId, 'rsvps', uid);
+const going = meetingId => F.query(F.collection(db, 'meetings', meetingId, 'rsvps'), F.where('going', '==', true));
 
 export const data = {
   shared: true,
   getMap: local.getMap,
+  getCountryIndex: local.getCountryIndex,
+  getCountry: local.getCountry,
   getHelp: local.getHelp,
-  getCountryIndex: todo('getCountryIndex'),
-  getCountry: todo('getCountry'),
-  getMeetings: todo('getMeetings'),
-  getNextMeeting: todo('getNextMeeting'),
-  saveMeeting: todo('saveMeeting'),         // للمشرف فقط: setDoc(meetings/{id})
-  deleteMeeting: todo('deleteMeeting'),     // للمشرف فقط: deleteDoc(meetings/{id})
-  saveAgenda: todo('saveAgenda'),           // للمشرف فقط: setDoc(config/agenda, { list })
-  getRsvp: todo('getRsvp'),
-  setRsvp: todo('setRsvp'),
-  getAttendeeCount: todo('getAttendeeCount'),
-  getAttendeeCountries: todo('getAttendeeCountries'), // getDocs(where('going','==',true)) ثم البلدان بلا تكرار
-  getWords: todo('getWords'),
-  addWord: todo('addWord'),
-  removeWord: todo('removeWord'),
+
+  /**
+   * اللقاءات وسير اللقاء من الخادم. وقبل أن ينقل المشرف البرنامج إليه أول مرة
+   * نعرض ملف data/meetings.json، مع seeded=false ليظهر للمشرف زر النقل.
+   */
+  async getMeetings() {
+    const [snap, ag] = await Promise.all([
+      F.getDocs(F.collection(db, 'meetings')),
+      F.getDoc(F.doc(db, 'config', 'agenda')),
+    ]);
+    if (snap.empty) {
+      const file = await local.getMeetings();
+      return { ...file, edited: false, seeded: false };
+    }
+    const meetings = snap.docs.map(d => ({ ...d.data(), id: d.id })).sort(byWhen);
+    const agenda = ag.exists() ? ag.data().list : (await local.getMeetings()).agenda;
+    return { agenda, meetings, edited: false, seeded: true };
+  },
+
+  /** للمشرف: ينقل برنامج data/meetings.json وسير اللقاء إلى الخادم (مرة واحدة). */
+  async seedMeetings() {
+    const file = await local.getMeetings();
+    const batch = F.writeBatch(db);
+    for (const m of file.meetings) batch.set(F.doc(db, 'meetings', m.id), clean(m));
+    batch.set(F.doc(db, 'config', 'agenda'), { list: clean(file.agenda) });
+    await batch.commit();
+  },
+
+  async getNextMeeting() {
+    const { meetings } = await this.getMeetings();
+    const now = Date.now();
+    return meetings.filter(m => m.start && new Date(m.start).getTime() + (m.durationMin || 90) * 6e4 > now)
+      .sort((a, b) => new Date(a.start) - new Date(b.start))[0] || null;
+  },
+
+  /** للمشرف فقط (تفرضه القواعد). */
+  async saveMeeting(m) {
+    const id = m.id || `${m.ym || 'm'}-${Date.now().toString(36)}`;
+    const out = clean({ ...m, id });
+    await F.setDoc(F.doc(db, 'meetings', id), out);
+    return out;
+  },
+  async deleteMeeting(id) { await F.deleteDoc(F.doc(db, 'meetings', id)); },
+  async saveAgenda(list) { await F.setDoc(F.doc(db, 'config', 'agenda'), { list: clean(list) }); },
+
+  async getRsvp(meetingId, uid = me()) {
+    if (!uid) return false;
+    const s = await F.getDoc(rsvpRef(meetingId, uid));
+    return !!s.data()?.going;
+  },
+  async setRsvp(meetingId, uid = me(), isGoing, country = '') {
+    await F.setDoc(rsvpRef(meetingId, uid), { going: !!isGoing, country: country || '', at: F.serverTimestamp() });
+    return !!isGoing;
+  },
+  async getAttendeeCount(meetingId) {
+    const s = await F.getCountFromServer(going(meetingId));
+    return s.data().count;
+  },
+  /** البلدان المختلفة لمن سجّلوا «سأحضر». */
+  async getAttendeeCountries(meetingId) {
+    const s = await F.getDocs(going(meetingId));
+    return [...new Set(s.docs.map(d => d.data().country).filter(Boolean))];
+  },
+
+  /** خريطة الأعضاء: عدد الأعضاء من كل بلد. */
+  async getMemberCounts() {
+    const s = await F.getDocs(F.collection(db, 'users'));
+    const out = {};
+    for (const d of s.docs) { const c = d.data().country; if (c) out[c] = (out[c] || 0) + 1; }
+    return out;
+  },
+
+  /** كلمات الأعضاء من الخادم، ثم كلمات بطاقات البلدان. */
+  async getWords(lang = 'ar') {
+    const [snap, fromFiles] = await Promise.all([
+      F.getDocs(F.query(F.collection(db, 'words'), F.orderBy('at', 'desc'), F.limit(500))),
+      local.getWords(lang),
+    ]);
+    const uid = me();
+    const mine = snap.docs.map(d => ({ ...d.data(), id: d.id, mine: d.data().uid === uid, at: d.data().at?.toDate?.().toISOString() || '' }));
+    // كلمات المزوّد المحلي المحفوظة على الجهاز لا تُعرض هنا: نأخذ كلمات البطاقات فقط
+    return [...mine, ...fromFiles.filter(w => !w.mine)];
+  },
+
+  async addWord(word, user) {
+    const entry = clean({
+      w: word.w?.trim(), m: word.m?.trim(), ex: word.ex?.trim() || undefined, lat: word.lat?.trim() || undefined,
+      country: word.country || '', by: user?.name || '', uid: me(),
+    });
+    const ref = await F.addDoc(F.collection(db, 'words'), { ...entry, at: F.serverTimestamp() });
+    return { ...entry, id: ref.id, mine: true };
+  },
+  async removeWord(id) { await F.deleteDoc(F.doc(db, 'words', id)); },
+
+  // التصدير والتراجع خاصان بالمزوّد المحلي
+  exportMeetings: local.exportMeetings,
+  resetMeetings: async () => {},
 };

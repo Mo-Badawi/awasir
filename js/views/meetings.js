@@ -14,7 +14,7 @@ export const monthOf = m => (m.ym ? fmtMonth(m.ym) : pick(m.month));
 const safeLink = u => (/^https:\/\/[^\s"'<>]+$/i.test(u || '') ? u : '');
 
 export async function render(el) {
-  const [{ agenda, meetings, edited }, map] = await Promise.all([data.getMeetings(), data.getMap()]);
+  const [{ agenda, meetings, edited, seeded }, map] = await Promise.all([data.getMeetings(), data.getMap()]);
   const admin = auth.isAdmin?.();
   const names = Object.fromEntries(map.countries.map(c => [c.id, pick(c.n)]));
   const now = Date.now();
@@ -42,6 +42,7 @@ export async function render(el) {
       <div><span class="badge">${esc(t('adminBadge'))}</span>
         <p class="small muted" style="margin:6px 0 0">${esc(t(data.shared ? 'adminShared' : 'adminLocal'))}</p></div>
       <div class="adm-actions">
+        ${seeded === false ? `<button class="btn gold" id="seed">${esc(t('seedMeetings'))}</button>` : ''}
         <button class="btn" id="new">＋ ${esc(t('newMeeting'))}</button>
         ${data.shared ? '' : `<button class="btn alt" id="export">${esc(t('exportMeetings'))}</button>`}
         ${edited && !data.shared ? `<button class="btn line" id="reset">${esc(t('resetMeetings'))}</button>` : ''}
@@ -95,6 +96,10 @@ export async function render(el) {
     };
   };
   $$('[data-del]', el).forEach(b => b.onclick = () => confirmDelete(byId[b.dataset.del], again));
+  const sd = $('#seed', el);
+  if (sd) sd.onclick = () => confirmBox(t('seedConfirm'), t('seedMeetings'), async () => {
+    await data.seedMeetings(); toast(t('seedDone')); again();
+  });
   const ex = $('#export', el);
   if (ex) ex.onclick = async () => {
     const blob = new Blob([await data.exportMeetings()], { type: 'application/json' });

@@ -29,6 +29,8 @@ export async function render(el, [param] = [], opts = {}) {
   const items = countryItems(map);
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
   const byId = Object.fromEntries(map.countries.map(c => [c.id, c]));
+  // خريطة الأعضاء: عددهم من كل بلد (مع الخادم فقط، ولمن دخل)
+  const members = data.getMemberCounts ? await data.getMemberCounts().catch(() => ({})) : {};
 
   const chips = [...index].sort((a, b) => (b.ready ? 1 : 0) - (a.ready ? 1 : 0))
     .map(c => `<button class="chip" data-id="${esc(c.code)}">${flagHtml(c.code)}${esc(pick(c.name))}</button>`).join('');
@@ -341,6 +343,7 @@ export async function render(el, [param] = [], opts = {}) {
       m?.capital && [t('capital'), pick(m.capital)],
       c.a && [t('area'), t('areaValue', { n: num(Math.round(c.a)) })],
       c.r && [t('continent'), t('region' + c.r)],
+      members[c.id] && [t('membersHere'), num(members[c.id])],
     ].filter(Boolean);
     const head = `
       <div class="grab"></div>

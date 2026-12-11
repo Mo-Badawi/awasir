@@ -433,6 +433,17 @@ html[lang=ar] .map .wname{letter-spacing:0} /* تباعد الحروف يقطّ�
 .map path.seam.off{display:none}
 @keyframes seam{from{opacity:0}to{opacity:1}}
 
+/* الحسابات مع الخادم */
+.linkbtn{background:none;border:0;color:var(--brand-ink);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:8px 0;margin-top:6px}
+.ro{margin:4px 0 0;padding:10px 12px;border-radius:12px;background:var(--soft);color:var(--muted)}
+.uidrow{display:flex;gap:8px;align-items:center;padding-bottom:14px}
+.uidrow code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;padding:10px;border-radius:10px;background:var(--soft);font-size:12px}
+.mem{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.mem:last-child{border-bottom:0}
+.mem .who{flex:1;min-width:0}
+.mem .who b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mem .flag{width:28px}
+
 /* المساعدة والجولات */
 .help-link{margin-inline-start:auto;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-ink);
   font-weight:800;font-size:18px;text-decoration:none;flex:none}

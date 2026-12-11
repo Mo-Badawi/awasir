@@ -6,6 +6,13 @@ import { settings } from '../lib/settings.js';
 import { play } from '../lib/sound.js';
 import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
 
+// رموز أخطاء الحسابات ← نصوص الواجهة
+const ERRORS = {
+  'backend-unavailable': 'signInPending', 'name-required': 'nameRequired', 'email-in-use': 'emailInUse',
+  'bad-credentials': 'badCredentials', 'weak-password': 'weakPassword', 'bad-email': 'badEmail',
+  'password-required': 'passwordRequired', network: 'networkError', 'too-many': 'tooMany',
+};
+
 export async function render(el) {
   const map = await data.getMap().catch(() => ({ countries: [] }));
   const items = countryItems(map);
@@ -49,6 +56,7 @@ export async function render(el) {
         <label for="si-pass">${esc(t('password'))}</label>
         <input id="si-pass" name="password" type="password" autocomplete="current-password" dir="ltr">
         <button class="btn block" style="margin-top:14px">${esc(t('signIn'))}</button>
+        ${auth.resetPassword ? `<button type="button" class="linkbtn" id="forgot">${esc(t('forgotPassword'))}</button>` : ''}
       </form>
 
       <p class="msg" id="w-msg" role="alert"></p>
@@ -72,8 +80,11 @@ export async function render(el) {
   const enter = () => { play('success'); location.hash = 'home'; };
   const fail = e => {
     play('error');
-    msg.textContent = t({ 'backend-unavailable': 'signInPending', 'name-required': 'nameRequired' }[e.code] || 'genericError');
+    msg.textContent = t(ERRORS[e.code] || 'genericError');
   };
+  $('#forgot', el)?.addEventListener('click', async () => {
+    try { await auth.resetPassword($('#si-email', el).value); play('success'); msg.textContent = t('resetSent'); } catch (err) { fail(err); }
+  });
 
   $('#f-signup', el).onsubmit = async e => {
     e.preventDefault();

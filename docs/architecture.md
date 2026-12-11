@@ -7,10 +7,11 @@
 | المزوّد | الحالة | أين تُحفظ البيانات |
 |---|---|---|
 | `local` | مفعّل الآن | المحتوى من `data/`، ومساهمات المستخدم في `localStorage` على جهازه |
-| `firebase` | هيكل فقط | Firestore و Firebase Authentication |
+| `firebase` | جاهز ومختبر على المحاكي | Firestore و Firebase Authentication |
 
-لربط الخادم: نفّذ الدوال في `js/services/auth/firebase.js` و`js/services/data/firebase.js`
-بالتوقيع نفسه الموجود في المزوّد المحلي، ثم غيّر `BACKEND` إلى `'firebase'`. لا تتغير أي شاشة.
+المزوّدان بالواجهة نفسها، فلا تتغير أي شاشة. خطوات تشغيل الخادم في `docs/firebase-setup.md`.
+مكتبة Firebase تُحمَّل من gstatic عند الحاجة فقط (`js/services/firebase/sdk.js`)، فلا يدفع الوضع المحلي ثمنها.
+القواعد في `firestore.rules`، واختباراتها في `tools/test/rules.test.mjs` (`npm run test:rules`).
 
 ## واجهة auth
 | الدالة | الوصف |
@@ -105,12 +106,4 @@
 - **قبل الخادم:** يُفعَّل المشرف من «حسابي ← دخول المشرفين» برمز سري. في `js/config.js` بصمته فقط (`ADMIN_CODE_HASH`، SHA-256). تعديلاته تُحفظ على جهازه، وزر «تصدير ملف اللقاءات» ينزّل `meetings.json` كاملًا ليوضع مكان `data/meetings.json` فيظهر للجميع. هذا قفل للواجهة لا حماية حقيقية، وهو كافٍ لأن التعديلات لا تغادر جهاز صاحبها.
 - **لتغيير الرمز:** `printf '%s' 'الرمز-الجديد' | sha256sum` وضع الناتج في `ADMIN_CODE_HASH`.
 - **بعد Firebase:** الدور في `users/{uid}.role`، والمشرف الأول يُعيَّن يدويًا من لوحة Firebase، ثم يعيّن غيره من التطبيق (`setRole`). قواعد Firestore تمنع أي عضو من تعديل دوره أو الكتابة في `meetings`:
-```
-function isAdmin() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'; }
-match /meetings/{id} { allow read: if true; allow write: if isAdmin(); }
-match /users/{uid} {
-  allow read: if request.auth != null;
-  allow create: if request.auth.uid == uid && request.resource.data.role == 'member';
-  allow update: if (request.auth.uid == uid && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role'])) || isAdmin();
-}
-```
+القواعد كاملة في `firestore.rules`.

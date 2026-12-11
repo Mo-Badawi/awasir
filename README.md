@@ -38,7 +38,9 @@ data/countries/ps.json  بطاقة فلسطين بالعربية (نموذج ل�
 data/meetings.json    هيكل اللقاء والبرنامج الشهري
 data/map/world.json   مسارات الخريطة (مولّدة)
 tools/                سكربتات توليد الخريطة والفهرس والأعلام، ورفع رقم الإصدار (Node، للتطوير فقط)
-docs/architecture.md  البنية وطريقة ربط الخادم
+docs/architecture.md  البنية وطبقة الخدمات
+docs/firebase-setup.md  خطوات تشغيل الخادم
+firestore.rules       قواعد حماية البيانات (واختباراتها في tools/test)
 ```
 
 ## إضافة بلد جديد

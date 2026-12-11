@@ -21,7 +21,7 @@ export async function render(el) {
   el.innerHTML = `
   <section class="hello" style="padding-bottom:72px"><div class="wrap">
     <h1>${esc(t('navProfile'))}</h1>
-    <p>${esc(t(u.guest ? 'browsingGuest' : 'savedOnDevice'))}</p>
+    <p>${esc(t(u.guest ? 'browsingGuest' : backend === 'local' ? 'savedOnDevice' : 'savedOnServer'))}</p>
   </div></section>
   <div class="wrap" style="max-width:560px;padding-bottom:32px">
     <div class="profile-head">
@@ -38,6 +38,7 @@ export async function render(el) {
 
     <form id="pf" class="set" novalidate>
       <h2>${esc(t('profileInfo'))}</h2>
+      ${u.email ? `<label>${esc(t('email'))}</label><p class="ro" dir="ltr">${esc(u.email)}</p>` : ''}
       <label for="pn">${esc(t('yourName'))}</label><input id="pn" name="name" value="${esc(u.name || '')}" autocomplete="name">
       <label for="pc">${esc(t('yourCountry'))}</label>${pickerHtml(items, { id: 'pc', name: 'country', value: u.country, placeholder: t('searchCountry') })}
       <button class="btn block" style="margin:14px 0">${esc(t('save'))}</button>
@@ -59,10 +60,15 @@ export async function render(el) {
       <div class="srow"><span class="lbl">${esc(t('manageMeetings'))}<span class="sub">${esc(t('manageMeetingsSub'))}</span></span>
         <a class="btn" href="#meetings">${esc(t('open'))}</a></div>
       <div class="srow"><span class="lbl">${esc(t('membersRoles'))}<span class="sub">${esc(t('membersRolesSub'))}</span></span>
-        <span class="tag">${esc(t('afterServer'))}</span></div>
-      <div class="srow"><span class="lbl">${esc(t('dropAdmin'))}<span class="sub">${esc(t('dropAdminSub'))}</span></span>
-        <button class="btn alt" id="dropadm">${esc(t('dropAdminBtn'))}</button></div>
-    </div>` : `
+        ${auth.listMembers && backend !== 'local' ? `<a class="btn" href="#members">${esc(t('open'))}</a>` : `<span class="tag">${esc(t('afterServer'))}</span>`}</div>
+      ${backend === 'local' ? `<div class="srow"><span class="lbl">${esc(t('dropAdmin'))}<span class="sub">${esc(t('dropAdminSub'))}</span></span>
+        <button class="btn alt" id="dropadm">${esc(t('dropAdminBtn'))}</button></div>` : ''}
+    </div>` : backend !== 'local' ? `
+    <details class="set adm-login">
+      <summary>${esc(t('adminLogin'))}</summary>
+      <p class="small muted" style="margin:6px 0">${esc(t('adminServerSub'))}</p>
+      <div class="uidrow"><code dir="ltr" id="uid">${esc(u.uid || '')}</code><button type="button" class="btn alt" id="copyuid">${esc(t('copy'))}</button></div>
+    </details>` : `
     <details class="set adm-login">
       <summary>${esc(t('adminLogin'))}</summary>
       <form id="admf" novalidate style="padding-bottom:14px">
@@ -135,6 +141,9 @@ export async function render(el) {
     } catch { play('error'); toast(t('badAdminCode')); }
   });
   $('#replay', el).onclick = () => startTour('member');
+  $('#copyuid', el)?.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(u.uid); toast(t('copied')); } catch { getSelection().selectAllChildren($('#uid', el)); }
+  });
   $('#dropadm', el)?.addEventListener('click', async () => { await auth.dropAdmin(); play('close'); render(el); });
   $('#out', el).onclick = async () => { await auth.signOut(); play('close'); location.hash = 'welcome'; };
 }
