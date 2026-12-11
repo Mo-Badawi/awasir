@@ -212,4 +212,13 @@ export default {
   badAdminCode: 'Kod yanlış.',
   idrisi: 'Güney yukarıda, biz merkezdeyiz: İdrîsî’nin haritası gibi.',
   northShort: 'K',
+  bordersGone: "Buluşmalarımızla kalkan sınırlar: {n} · Birleşen ülkeler: {c}",
+  toNorthUp: "Alışılmış yöne geç (kuzey yukarıda)",
+  toIdrisi: "İdrisî haritasına geç (güney yukarıda)",
+  joinedCountries: "Katılan ülkeler",
+  joinedHint: "“Katılacağım”a basan herkesin profilindeki ülkeden alınır. Buluşmadan sonra onaylayın; haritada bu ülkelerle sunum ülkeleri arasındaki sınırlar kalkar.",
+  addCountry: "Katılan ülke ekle",
+  fromAttendees: "Katılım kayıtlarından doldur",
+  noAttendees: "Henüz ülkeli katılım kaydı yok.",
+  remove: "Kaldır",
 };

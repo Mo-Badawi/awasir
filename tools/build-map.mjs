@@ -5,7 +5,9 @@
 // d (مسار SVG)، l (نقطة الاسم داخل أكبر جزء من البلد)، f (مربع ذلك الجزء)، s (١ إذا كان البلد أصغر من أن يُرى فيُرسم له نقطة).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { feature, merge } from 'topojson-client';
+import { feature, merge, mesh, neighbors } from 'topojson-client';
+import { topology } from 'topojson-server';
+import pc from 'polygon-clipping';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
 import * as d3geo from 'd3-geo';
 const { geoNaturalEarth1, geoPath, geoGraticule10 } = d3geo;
@@ -42,15 +44,59 @@ const NAME_OVERRIDES = {
 };
 const names = (code, fallback) => NAME_OVERRIDES[code] || Object.fromEntries(['ar', 'en', 'tr'].map(l => [l, countries.getName(code, l) || fallback]));
 
+// الجولان سوري: نقصّه من فلسطين ونضمّه إلى سوريا. حدّه الغربي من طبقة المناطق المتنازع عليها في Natural Earth
+// (tools/golan.json)، ونمدّ القاطع شرقًا داخل سوريا حتى لا تبقى شظايا على خط وقف إطلاق النار.
+const GOLAN = JSON.parse(readFileSync(new URL('./golan.json', import.meta.url))).coordinates;
+const GOLAN_EAST = [[[35.84, 32.6], [36.3, 32.6], [36.3, 33.45], [35.84, 33.45], [35.84, 32.6]]];
+
 const W = 2000;
 const SIMPLIFY_Q = 0.05;  // نسبة النقاط المُبقاة: كلما كبرت زادت التفاصيل وكبر الملف
 const MIN_RING = 0.6;     // أصغر جزيرة تُرسم (مساحة بوحدات الخريطة المربعة)
 const DOT = 9;            // بلد أكبر بُعديه أقل من هذا يُرسم له نقطة
 
-const pre = presimplify(topo);
-const simple = simplify(pre, quantile(pre, SIMPLIFY_Q));
-const geoms = simple.objects.countries.geometries;
+// ١) نجمع شكل كل بلد بالطول والعرض من البيانات الكاملة
+const full = topo.objects.countries.geometries;
 const keyOf = g => g.id || g.properties.name;
+const groups = new Map();   // الرمز ← أجزاء Natural Earth
+const inertParts = [];
+const used = new Set();
+for (const [code, keys] of Object.entries(MERGES)) {
+  groups.set(code, full.filter(g => keys.includes(keyOf(g))));
+  keys.forEach(k => used.add(k));
+}
+for (const g of full) {
+  const k = keyOf(g);
+  if (used.has(k) || DROP.has(k)) continue;
+  if (INERT.has(k)) { inertParts.push(g); continue; }
+  const code = g.id ? countries.numericToAlpha2(g.id) : (k === 'Kosovo' ? 'XK' : null);
+  if (!code) { console.warn('skip', k); continue; }
+  groups.set(code, [...(groups.get(code) || []), g]);   // جزر تحمل رمز دولتها الأم
+}
+const geo = new Map([...groups].map(([code, parts]) => [code, merge(topo, parts)]));
+const polys = g => g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+// polygon-clipping يدير الحلقة الخارجية عكس عقارب الساعة، وd3 يريدها مع عقارب الساعة على الكرة
+// ونحذف الشظايا الصغيرة جدًا (أقل من كيلومتر مربع) التي يتركها القص
+const d3wind = mp => mp.map(p => p.map(r => r.slice().reverse()))
+  .filter(p => d3geo.geoArea({ type: 'Polygon', coordinates: p }) * 6371 ** 2 > 1);
+// ٢) الجولان: من فلسطين إلى سوريا
+{
+  const cut = pc.union(GOLAN, GOLAN_EAST);
+  const piece = pc.intersection(polys(geo.get('PS')), cut);
+  geo.set('PS', { type: 'MultiPolygon', coordinates: d3wind(pc.difference(polys(geo.get('PS')), cut)) });
+  geo.set('SY', { type: 'MultiPolygon', coordinates: d3wind(pc.union(polys(geo.get('SY')), piece)) });
+  const km2 = g => Math.round(d3geo.geoArea(g) * 6371 ** 2);
+  console.log('Golan km²≈', km2({ type: 'MultiPolygon', coordinates: d3wind(piece) }), 'PS km²≈', km2(geo.get('PS')));
+}
+// ٣) طوبولوجيا جديدة تتشارك فيها البلدان حدودها، ثم تبسيطها
+const fc = {
+  type: 'FeatureCollection',
+  features: [...[...geo].map(([id, geometry]) => ({ type: 'Feature', id, geometry })),
+    ...inertParts.map(g => ({ type: 'Feature', id: '_inert', geometry: feature(topo, g).geometry }))],
+};
+const topo2 = topology({ c: fc }, 1e6);
+const pre = presimplify(topo2);
+const simple = simplify(pre, quantile(pre, SIMPLIFY_Q));
+const geoms = simple.objects.c.geometries;
 
 // على طريقة الإدريسي: الجنوب في الأعلى والشرق على اليسار، ومركز العالم عند مكة المكرمة (خط طول ٤٠° شرقًا).
 // القلب الأفقي والعمودي معًا يساوي تدوير الخريطة نصف دورة، فتبقى الأشكال صحيحة غير معكوسة.
@@ -62,7 +108,9 @@ const path = geoPath(projection).digits(1);
 // نُسقط الشكل ثم نحذف الجزر الصغيرة جدًا، مع الإبقاء دائمًا على أكبر جزء
 function shape(geo) {
   const polys = geo.geometry.type === 'Polygon' ? [geo.geometry.coordinates] : geo.geometry.coordinates;
-  const parts = polys.map(p => ({ p, area: path.area({ type: 'Polygon', coordinates: p }) })).sort((a, b) => b.area - a.area);
+  // جزء انقلب اتجاهه بعد التبسيط يغطي الكرة كلها: نتجاهله
+  const parts = polys.filter(p => d3geo.geoArea({ type: 'Polygon', coordinates: p }) < 2 * Math.PI)
+    .map(p => ({ p, area: path.area({ type: 'Polygon', coordinates: p }) })).sort((a, b) => b.area - a.area);
   const kept = parts.filter((x, i) => i === 0 || x.area >= MIN_RING);
   const g = { type: 'MultiPolygon', coordinates: kept.map(x => x.p) };
   const d = path(g);
@@ -90,33 +138,30 @@ function largestRing(geom) {
 }
 
 const out = [];
-const used = new Set();
-function add(code, geo, extra = {}) {
-  const { d, l, f: fb, small } = shape(geo);
-  if (!d) return;
-  const f = facts[code] || {};
-  out.push({ id: code, n: names(code), a: f.a, r: f.r, d, l, f: fb, ...(small ? { s: 1 } : {}), ...extra });
-}
-for (const [code, keys] of Object.entries(MERGES)) {
-  const parts = geoms.filter(g => keys.includes(keyOf(g)));
-  parts.forEach(g => used.add(keyOf(g)));
-  add(code, { type: 'Feature', geometry: merge(simple, parts) });
-}
 const inert = [];
-const byCode = new Map();
-for (const g of geoms) {
-  const k = keyOf(g);
-  if (used.has(k) || DROP.has(k)) continue;
-  if (INERT.has(k)) { inert.push(path(feature(simple, g))); continue; }
-  const code = g.id ? countries.numericToAlpha2(g.id) : (k === 'Kosovo' ? 'XK' : null);
-  if (!code) { console.warn('skip', k); continue; }
-  // جزر تحمل رمز دولتها الأم: نجمعها في شكل واحد
-  const list = byCode.get(code) || [];
-  list.push(g);
-  byCode.set(code, list);
-}
-for (const [code, list] of byCode) add(code, { type: 'Feature', geometry: merge(simple, list) });
+geoms.forEach((g, i) => {
+  if (g.id === '_inert') { inert.push(path(feature(simple, g))); return; }
+  const { d, l, f: fb, small } = shape(feature(simple, g));
+  if (!d) return;
+  const f = facts[g.id] || {};
+  out.push({ id: g.id, n: names(g.id), a: f.a, r: f.r, d, l, f: fb, ...(small ? { s: 1 } : {}), i });
+});
 out.sort((a, b) => a.id.localeCompare(b.id));
+
+// حدود كل جارين على حدة، لتختفي حين يلتقي البلدان في لقاء (انظر js/lib/union.js)
+const idx = new Map(out.map((c, k) => [c.i, k]));
+const nb = neighbors(geoms);
+const borders = [];
+for (const [gi, list] of nb.entries()) {
+  for (const gj of list) {
+    if (gj <= gi || !idx.has(gi) || !idx.has(gj)) continue;
+    const d = path(mesh(simple, simple.objects.c, (x, y) => (x === geoms[gi] && y === geoms[gj]) || (x === geoms[gj] && y === geoms[gi])));
+    if (!d) continue;
+    const [a, b] = [out[idx.get(gi)].id, out[idx.get(gj)].id].sort();
+    borders.push([a, b, d]);
+  }
+}
+out.forEach(c => delete c.i);
 
 // العرض الابتدائي: العالم العربي وما حوله
 const [ax, ay] = projection([-20, 44]);
@@ -133,10 +178,11 @@ const data = {
   grid: path(geoGraticule10()),
   inert,
   countries: out,
+  borders,
 };
 mkdirSync(new URL('../data/map/', import.meta.url), { recursive: true });
 const file = new URL('../data/map/world.json', import.meta.url);
 writeFileSync(file, JSON.stringify(data));
 const missing = wc.filter(c => c.unMember && !out.some(o => o.id === c.cca2)).map(c => c.cca2);
-console.log('countries:', out.length, 'dots:', out.filter(c => c.s).map(c => c.id).join(' '), 'missing UN:', missing.join(' ') || 'none',
+console.log('borders:', borders.length, 'countries:', out.length, 'dots:', out.filter(c => c.s).map(c => c.id).join(' '), 'missing UN:', missing.join(' ') || 'none',
   'bytes:', JSON.stringify(data).length);

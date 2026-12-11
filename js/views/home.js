@@ -69,7 +69,7 @@ export async function render(el) {
   };
   paint();
   btn.onclick = async () => {
-    going = await data.setRsvp(next.id, user?.uid, !going);
+    going = await data.setRsvp(next.id, user?.uid, !going, user?.country || '');
     paint();
     play(going ? 'success' : 'close');
     toast(t(going ? 'rsvpSaved' : 'rsvpCancelled'));

@@ -212,4 +212,13 @@ export default {
   badAdminCode: 'Wrong code.',
   idrisi: 'South is up and we are at the centre, like al-Idrisi’s map.',
   northShort: 'N',
+  bordersGone: "Borders erased by our meetings: {n} · Countries united: {c}",
+  toNorthUp: "Switch to the usual orientation (north up)",
+  toIdrisi: "Switch to the al-Idrisi map (south up)",
+  joinedCountries: "Participating countries",
+  joinedHint: "Taken from the profile country of everyone who tapped “I’ll attend”. Confirm them after the meeting and the borders between them and the featured countries disappear from the map.",
+  addCountry: "Add a participating country",
+  fromAttendees: "Fill from attendance",
+  noAttendees: "No attendance with countries yet.",
+  remove: "Remove",
 };

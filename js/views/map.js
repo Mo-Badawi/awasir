@@ -5,13 +5,23 @@ import { flagHtml, flagPattern } from '../lib/flag.js';
 import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
 import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
+import { settings } from '../lib/settings.js';
+import { oriented, flipView } from '../lib/orient.js';
+import { unions, goneBorders } from '../lib/union.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const MIN_W = 3;
 
-export async function render(el, [param]) {
-  el.innerHTML = `<p class="loading">${esc(t('loadingMap'))}</p>`;
-  const [map, index] = await Promise.all([data.getMap(), data.getCountryIndex()]);
+export async function render(el, [param] = [], opts = {}) {
+  if (!opts.view) el.innerHTML = `<p class="loading">${esc(t('loadingMap'))}</p>`;
+  const [raw, index, { meetings }] = await Promise.all([data.getMap(), data.getCountryIndex(), data.getMeetings()]);
+  // الإدريسي (الجنوب في الأعلى) هو الأصل، ويبدّله المستخدم بزر البوصلة
+  const south = settings.get('mapSouth') !== false;
+  const map = oriented(raw, south);
+  // البلدان التي جمعتها اللقاءات: تختفي الحدود بينها
+  const groups = unions(meetings);
+  const gone = goneBorders(map.borders || [], groups);
+  const united = new Set(gone.flatMap(([a, b]) => [a, b]));
   const L = lang();
   const items = countryItems(map);
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
@@ -30,15 +40,15 @@ export async function render(el, [param]) {
       </defs>
       <path class="sphere" d="${esc(map.sphere)}"/>
       <path class="grid" d="${esc(map.grid)}"/>
-      <g id="lands"></g><g id="dots"></g><g id="names"></g><g id="marks"></g>
+      <g id="lands"></g><g id="seams"></g><g id="dots"></g><g id="names"></g><g id="marks"></g>
     </svg>
     <div class="mapsearch">${pickerHtml(items, { placeholder: t('searchCountry'), label: t('searchCountry') })}
-      <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}</div></div>
+      <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}${gone.length ? `<span class="uni-note">${esc(t('bordersGone', { n: num(gone.length), c: num(united.size) }))}</span>` : ''}</div></div>
     <div class="mapctl">
       <button id="zin" aria-label="${esc(t('zoomIn'))}">+</button>
       <button id="zout" aria-label="${esc(t('zoomOut'))}">−</button>
       <button id="zreset" aria-label="${esc(t('zoomReset'))}">⟲</button>
-      ${map.south ? `<div class="compass" role="img" aria-label="${esc(t('idrisi'))}" title="${esc(t('idrisi'))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 8 11h8z" class="n"/><path d="M12 3l4 8H8z"/></svg><b>${esc(t('northShort'))}</b></div>` : ''}
+      <button class="compass${map.south ? ' south' : ''}" id="orient" aria-pressed="${!!map.south}" title="${esc(t(map.south ? 'toNorthUp' : 'toIdrisi'))}" aria-label="${esc(t(map.south ? 'toNorthUp' : 'toIdrisi'))}"><svg viewBox="0 0 24 24" aria-hidden="true">${map.south ? '<path d="M12 21 8 11h8z" class="n"/><path d="M12 3l4 8H8z"/>' : '<path d="M12 3l4 8H8z" class="n"/><path d="M12 21 8 11h8z"/>'}</svg><b>${esc(t('northShort'))}</b><span class="swap">⇅</span></button>
     </div>
     <div class="mapchips"><div class="chips" id="chips">${chips}</div></div>
     <aside class="sheet" id="sheet" aria-live="polite"></aside>
@@ -60,11 +70,20 @@ export async function render(el, [param]) {
     p.setAttribute('d', c.d);
     p.dataset.id = c.id;
     if (meta[c.id]?.ready) p.classList.add('has');
+    if (united.has(c.id)) p.classList.add('uni');
     const tt = document.createElementNS(NS, 'title');
     tt.textContent = pick(c.n);
     p.append(tt);
     lands.append(p);
     paths[c.id] = p;
+  }
+  // الحدود الزائلة: خط بلون الكيان فوق الحد القديم يمحوه
+  const seams = $('#seams', el);
+  for (const [a, b, d] of gone) {
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', d); p.setAttribute('class', 'seam');
+    p.dataset.pair = a + b;
+    seams.append(p);
   }
   for (const c of map.countries) {
     // مربع الجزء الأكبر من البلد إن وُجد، وإلا مربع شكله كله
@@ -108,7 +127,7 @@ export async function render(el, [param]) {
 
   // حالة العرض
   const box = { x: map.box[0], y: map.box[1], w: map.box[2], h: map.box[3] };
-  let v = fitAspect({ x: map.start[0], y: map.start[1], w: map.start[2], h: map.start[3] });
+  let v = opts.view || fitAspect({ x: map.start[0], y: map.start[1], w: map.start[2], h: map.start[3] });
   let anim = 0, lastPx = 0;
 
   function aspect() { const r = svg.getBoundingClientRect(); return r.height / (r.width || 1); }
@@ -225,6 +244,15 @@ export async function render(el, [param]) {
   $('#zout', el).onclick = () => zoomAt(...center(), 1.6);
   $('#zreset', el).onclick = () => { closeSheet(); flyTo({ x: map.start[0], y: map.start[1], w: map.start[2], h: map.start[3] }); };
   $$('#chips .chip', el).forEach(b => b.onclick = () => select(b.dataset.id));
+  // تبديل الاتجاه: نعيد رسم الخريطة ونقلب مربع العرض ليبقى المكان نفسه أمام المستخدم
+  $('#orient', el).onclick = () => {
+    play('toggle');
+    const keep = selected, open = sheet.classList.contains('open');
+    const view = flipView(map, v);
+    settings.set({ mapSouth: !south });
+    el._mapDispose?.();
+    render(el, open && keep ? [keep.toLowerCase()] : [], { view });
+  };
 
   // اختيار بلد
   let selected = null;
@@ -245,6 +273,7 @@ export async function render(el, [param]) {
     dots[id]?.classList.add('sel');
     setPicker($('.mapsearch .picker', el), id);
     lands.append(p); // إلى الواجهة
+    $$('.seam', el).forEach(s => s.classList.toggle('off', s.dataset.pair.includes(id)));
     $$('#chips .chip', el).forEach(b => b.classList.toggle('on', b.dataset.id === id));
     history.replaceState(null, '', '#map-' + id.toLowerCase());
 
@@ -301,6 +330,7 @@ export async function render(el, [param]) {
     const p = paths[selected];
     p.classList.remove('sel', 'pulse'); p.style.fill = '';
     dots[selected]?.classList.remove('sel');
+    $$('.seam.off', el).forEach(s => s.classList.remove('off'));
     selected = null;
   }
   bindPickers(el, items, id => select(id));
@@ -318,5 +348,6 @@ export async function render(el, [param]) {
   apply();
   if (param) setTimeout(() => select(param.toUpperCase()), 150);
 
-  return () => { ro.disconnect(); cancelAnimationFrame(anim); };
+  el._mapDispose = () => { ro.disconnect(); cancelAnimationFrame(anim); };
+  return () => el._mapDispose?.();
 }

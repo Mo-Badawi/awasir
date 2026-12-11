@@ -5,7 +5,8 @@ import { fmtDate, fmtTime, fmtMonth, tzName, userTz, toLocalInput, fromLocalInpu
 import { flagHtml } from '../lib/flag.js';
 import { t, pick, LANGS } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
-import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
+import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
+import { meetingEnded } from '../lib/union.js';
 
 /** عنوان الشهر: من «ym» إن وُجد، وإلا من الحقل المترجم القديم. */
 export const monthOf = m => (m.ym ? fmtMonth(m.ym) : pick(m.month));
@@ -17,7 +18,7 @@ export async function render(el) {
   const names = Object.fromEntries(map.countries.map(c => [c.id, pick(c.n)]));
   const now = Date.now();
   const total = agenda.reduce((s, a) => s + a.min, 0);
-  const past = meetings.filter(m => m.start && new Date(m.start).getTime() + (m.durationMin || 90) * 6e4 < now).reverse();
+  const past = meetings.filter(m => m.start && meetingEnded(m, now)).reverse();
   const upcoming = meetings.filter(m => !past.includes(m));
   const weekly = [['weekly1', 'weekly1d'], ['weekly2', 'weekly2d'], ['weekly3', 'weekly3d'], ['weekly4', 'weekly4d']];
 
@@ -26,6 +27,9 @@ export async function render(el) {
       <button class="chip danger" data-del="${esc(m.id)}">${esc(t('delete'))}</button></div>` : '';
   const countriesLine = m => (m.countries || []).filter(c => names[c]).length
     ? `<div class="small">${esc(t('myCountrySegment'))}: ${m.countries.filter(c => names[c]).map(c => `${flagHtml(c)} ${esc(names[c])}`).join(' · ')}</div>` : '';
+  // البلدان المشاركة: أعلام فقط، مع أسمائها عند التمرير
+  const joinedLine = m => (m.joined || []).filter(c => names[c]).length
+    ? `<div class="small joined">${esc(t('joinedCountries'))}: ${m.joined.filter(c => names[c]).map(c => `<span title="${esc(names[c])}">${flagHtml(c)}</span>`).join('')}</div>` : '';
 
   el.innerHTML = `
   <section class="hello" style="padding-bottom:24px"><div class="wrap">
@@ -51,14 +55,14 @@ export async function render(el) {
         <div><b>${esc(pick(m.title))}</b>
           ${m.start ? `<div class="small">${esc(t('dateAtTime', { date: fmtDate(m.start), time: fmtTime(m.start) }))} <span class="muted">(${esc(tzName(m.start))})</span> ${m.status === 'proposed' ? `<span class="status">${esc(t('proposed'))}</span>` : `<span class="status ok">${esc(t('confirmed'))}</span>`}</div>` : `<div class="small muted">${esc(t('dateLater'))}</div>`}
           ${m.desc ? `<div class="small muted">${esc(pick(m.desc))}</div>` : ''}
-          ${countriesLine(m)}
+          ${countriesLine(m)}${joinedLine(m)}
           ${safeLink(m.link) ? `<a class="small" href="${esc(safeLink(m.link))}" target="_blank" rel="noopener">${esc(t('joinLink'))} ↗</a>` : ''}
           ${tools(m)}
         </div>
       </div>`).join('') : `<p class="note">${esc(t('noMeeting'))}</p>`}</div>
 
     <h2 style="margin-top:32px">${esc(t('archive'))}</h2>
-    ${past.length ? `<div class="list">${past.map(m => `<div class="item"><h3>${esc(pick(m.title))}</h3><div class="meta">${esc(fmtDate(m.start))}</div><p style="margin:0">${esc(pick(m.summary) || t('noSummary'))}</p>${countriesLine(m)}${tools(m)}</div>`).join('')}</div>`
+    ${past.length ? `<div class="list">${past.map(m => `<div class="item"><h3>${esc(pick(m.title))}</h3><div class="meta">${esc(fmtDate(m.start))}</div><p style="margin:0">${esc(pick(m.summary) || t('noSummary'))}</p>${countriesLine(m)}${joinedLine(m)}${tools(m)}</div>`).join('')}</div>`
       : `<p class="note">${esc(t('archiveEmpty'))}</p>`}
 
     <h2 style="margin-top:32px">${esc(t('howItGoes'))}</h2>
@@ -131,12 +135,33 @@ function editor(m, map, done) {
         ${pickerHtml(items, { name: 'c1', value: v.countries?.[0], placeholder: t('firstCountry') })}
         ${pickerHtml(items, { name: 'c2', value: v.countries?.[1], placeholder: t('secondCountry') })}
       </div>
+      <label>${esc(t('joinedCountries'))}</label>
+      <p class="hint">${esc(t('joinedHint'))}</p>
+      <div class="chips joined-edit" id="jl"></div>
+      <div class="jrow" id="jbox">${pickerHtml(items, { placeholder: t('addCountry') })}
+        ${m?.id ? `<button type="button" class="btn line" id="fromrsvp">${esc(t('fromAttendees'))}</button>` : ''}</div>
       ${tr3('desc', t('meetingDesc'), true)}
       <details${v.summary ? ' open' : ''}><summary>${esc(t('meetingSummary'))}</summary>${tr3('summary', t('meetingSummaryHint'), true)}</details>
       <p class="msg" id="mmsg" role="alert"></p>
       <div class="adm-actions" style="margin-top:12px"><button class="btn">${esc(t('save'))}</button><button type="button" class="btn alt" id="cx">${esc(t('cancel'))}</button></div>
     </form>`);
   d.classList.add('wide');
+  // البلدان المشاركة: تُضاف من القائمة أو من سجلات الحضور، وتُحذف بالضغط عليها
+  const names = Object.fromEntries(items.map(i => [i.id, i.label]));
+  let joined = [...(v.joined || [])];
+  const paintJoined = () => {
+    $('#jl', d).innerHTML = joined.map(c => `<button type="button" class="chip on" data-j="${esc(c)}" aria-label="${esc(t('remove'))}: ${esc(names[c] || c)}">${flagHtml(c)}${esc(names[c] || c)} ×</button>`).join('');
+    $$('[data-j]', d).forEach(b => b.onclick = () => { joined = joined.filter(x => x !== b.dataset.j); play('close'); paintJoined(); });
+  };
+  const addJoined = list => { for (const c of list) if (c && !joined.includes(c)) joined.push(c); paintJoined(); };
+  paintJoined();
+  bindPickers($('#jbox', d), items, id => { addJoined([id]); play('tap'); setTimeout(() => setPicker($('#jbox .picker', d), ''), 0); });
+  const fr = $('#fromrsvp', d);
+  if (fr) fr.onclick = async () => {
+    const list = await data.getAttendeeCountries?.(m.id) || [];
+    if (!list.length) { toast(t('noAttendees')); return; }
+    addJoined(list); play('success');
+  };
   bindPickers(d, items);
   let status = v.status || 'proposed';
   $$('#st button', d).forEach(b => b.onclick = () => {
@@ -169,6 +194,7 @@ function editor(m, map, done) {
       durationMin: Math.min(300, Math.max(15, +f.durationMin || 90)),
       status, link: f.link?.trim() || undefined,
       countries: [f.c1, f.c2].filter(Boolean),
+      joined: joined.length ? joined : undefined,
     };
     for (const k of Object.keys(out)) if (out[k] === undefined) delete out[k];
     await data.saveMeeting(out);

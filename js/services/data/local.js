@@ -78,8 +78,25 @@ export const data = {
       .sort((a, b) => new Date(a.start) - new Date(b.start))[0] || null;
   },
 
-  async getRsvp(meetingId, uid) { return !!store.get(`rsvp:${meetingId}:${uid}`); },
-  async setRsvp(meetingId, uid, going) { store.set(`rsvp:${meetingId}:${uid}`, !!going); return !!going; },
+  // الحضور يُحفظ مع بلد العضو من ملفه، لتُعرف البلدان المشاركة في اللقاء
+  async getRsvp(meetingId, uid) { const r = store.get(`rsvp:${meetingId}:${uid}`); return !!(r?.going ?? r); },
+  async setRsvp(meetingId, uid, going, country = '') {
+    store.set(`rsvp:${meetingId}:${uid}`, { going: !!going, country, at: new Date().toISOString() });
+    return !!going;
+  },
+  /** بلدان من سجّلوا حضورهم، بلا تكرار. محليًا: من سجّل على هذا الجهاز فقط. */
+  async getAttendeeCountries(meetingId) {
+    const out = new Set();
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k.startsWith(`awasir:rsvp:${meetingId}:`)) continue;
+        const r = store.get(k.slice('awasir:'.length));
+        if (r?.going && r.country) out.add(r.country);
+      }
+    } catch { /* التخزين معطّل */ }
+    return [...out];
+  },
   /** عدد الحضور غير متاح محليًا: يظهر بعد ربط الخادم. */
   async getAttendeeCount() { return null; },
 

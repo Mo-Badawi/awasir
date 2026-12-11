@@ -1,8 +1,9 @@
 // مزوّد البيانات عبر Firestore — هيكل جاهز للتنفيذ لاحقًا.
 // المجموعات المقترحة:
 //   countries/{code}            بطاقة البلد (نفس شكل data/countries/ps.json)
-//   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[] }
-//   meetings/{id}/rsvps/{uid}   { going, at }  ← العدد عبر استعلام تجميعي count()
+//   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[], joined[] }
+//   meetings/{id}/rsvps/{uid}   { going, country, at }  ← العدد عبر استعلام تجميعي count()
+//                               والبلدان المشاركة: البلدان المختلفة لمن going=true (getAttendeeCountries)
 //   words/{id}                  { w, m, ex, country, by, uid, at }
 //   users/{uid}                 { name, country, role }
 // المحتوى الثابت (الخريطة) يبقى ملفًا في data/map ولا يحتاج قاعدة بيانات.
@@ -21,6 +22,7 @@ export const data = {
   getRsvp: todo('getRsvp'),
   setRsvp: todo('setRsvp'),
   getAttendeeCount: todo('getAttendeeCount'),
+  getAttendeeCountries: todo('getAttendeeCountries'), // getDocs(where('going','==',true)) ثم البلدان بلا تكرار
   getWords: todo('getWords'),
   addWord: todo('addWord'),
   removeWord: todo('removeWord'),

@@ -4,7 +4,7 @@ import { store } from './storage.js';
 const KEY = 'settings';
 // العربية لغة البداية لأغلب الأعضاء، والتركية لمن جهازه بالتركية. والإنجليزية تُختار يدويًا.
 const detectLang = () => ((navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'ar');
-const DEFAULTS = { lang: null, theme: 'system', sound: true, volume: 0.6 };
+const DEFAULTS = { lang: null, theme: 'system', sound: true, volume: 0.6, mapSouth: true }; // mapSouth: خريطة الإدريسي
 let state = { ...DEFAULTS, ...store.get(KEY, {}) };
 if (!state.lang) state.lang = detectLang();
 const listeners = new Set();
