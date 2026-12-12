@@ -1,0 +1,349 @@
+{
+ "tagline": "The far Maghreb, land of the Atlas and al-Qarawiyyin",
+ "intro": [
+  "Morocco lies in the far north-west of Africa, facing both the Mediterranean and the Atlantic. The high Atlas ranges cross it, and its Sahara stretches south to the border of Mauritania.",
+  "Fez holds al-Qarawiyyin, founded by Fatima al-Fihri and considered the oldest university still operating. Moroccans blend Arab, Amazigh and Andalusian heritage, and their country is famous for architecture, zellige tilework and mint-tea hospitality."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Couscous and tajine"
+  },
+  {
+   "k": "National drink",
+   "v": "Mint tea (atay)"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean and Atlantic on the coasts, cold in the mountains, desert in the south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jebel Toubkal, about 4,167 m, North Africa’s highest"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The north",
+   "desc": "Tangier on the strait, Andalusian Tetouan, and blue Chefchaouen in the Rif mountains."
+  },
+  {
+   "name": "Fez and Meknes",
+   "desc": "The two cities of learning: Fes el-Bali with its thousand alleys, and Meknes with its grand gates."
+  },
+  {
+   "name": "The Atlantic coast",
+   "desc": "Rabat the capital, Casablanca the largest city, and whitewashed Asilah and Essaouira."
+  },
+  {
+   "name": "Marrakesh and the Atlas",
+   "desc": "The red city, and Amazigh villages in the High and Middle Atlas."
+  },
+  {
+   "name": "The south and the Sahara",
+   "desc": "Ouarzazate and its kasbahs, the dunes of Merzouga, and Laayoune and Dakhla on the ocean."
+  }
+ ],
+ "places": [
+  {
+   "name": "Al-Qarawiyyin",
+   "city": "Fez",
+   "desc": "A mosque and university since 245 AH, with white arches and a historic library."
+  },
+  {
+   "name": "Jemaa el-Fnaa",
+   "city": "Marrakesh",
+   "desc": "A square that fills in the evening with storytellers, food stalls and orange-juice carts."
+  },
+  {
+   "name": "Chefchaouen",
+   "city": "The Rif",
+   "desc": "A mountain town painted blue from its doors to its stairways."
+  },
+  {
+   "name": "Hassan II Mosque",
+   "city": "Casablanca",
+   "desc": "A mosque over the water with one of the world’s tallest minarets, decorated by thousands of craftsmen."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fatima al-Fihri",
+   "years": "3rd century AH",
+   "desc": "A woman from Kairouan who settled in Fez and spent her inheritance building al-Qarawiyyin.",
+   "initial": "F"
+  },
+  {
+   "name": "Qadi ‘Iyad",
+   "years": "476–544 AH",
+   "desc": "A scholar from Ceuta, author of al-Shifa on the rights of the Prophet ﷺ, buried in Marrakesh.",
+   "initial": "I"
+  },
+  {
+   "name": "Ibn Battuta",
+   "years": "703–779 AH",
+   "desc": "A traveller from Tangier who set out for Hajj and roamed the world for thirty years, from China to Mali.",
+   "initial": "B"
+  }
+ ],
+ "foodIntro": "Moroccan cuisine is among the world’s most famous: spices, dried fruit and meat slow-cooked in the tajine.",
+ "food": [
+  {
+   "name": "Couscous",
+   "region": "All Morocco",
+   "when": "after Friday prayer",
+   "desc": "Steamed semolina with seven vegetables, or with sweet onions and raisins."
+  },
+  {
+   "name": "Tajine",
+   "region": "All Morocco",
+   "desc": "Meat or chicken with prunes or preserved lemon and olives, in a conical clay pot."
+  },
+  {
+   "name": "Harira",
+   "region": "Every home",
+   "when": "Ramadan iftar",
+   "desc": "A soup of tomato, lentils, chickpeas and celery, eaten with dates and chebakia."
+  },
+  {
+   "name": "Pastilla",
+   "region": "Fez",
+   "when": "weddings",
+   "desc": "A layered pie filled with chicken and almonds, dusted with sugar and cinnamon."
+  },
+  {
+   "name": "Rfissa",
+   "region": "All Morocco",
+   "when": "after childbirth",
+   "desc": "Shredded msemen with chicken, lentils and fenugreek, cooked for a new mother."
+  },
+  {
+   "name": "Atay",
+   "region": "Every home",
+   "desc": "Green tea with mint and sugar, poured from a height to raise a froth."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Dates and milk",
+   "body": "Guests and brides are welcomed with dates and milk as a sign of welcome and blessing."
+  },
+  {
+   "title": "The traditional hammam",
+   "body": "Every quarter has a steam bath people visit weekly with black soap and a scrubbing mitt."
+  },
+  {
+   "title": "Caftan and djellaba",
+   "body": "The embroidered caftan for occasions, and the hooded djellaba worn by men and women every day."
+  },
+  {
+   "title": "The Moroccan wedding",
+   "body": "The bride is carried on shoulders in the ‘ammariya, and changes outfits several times in one night."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malhun",
+   "desc": "Colloquial poetry sung to Andalusian melodies, famous in Meknes and Fez."
+  },
+  {
+   "name": "Ahidous",
+   "desc": "A communal Amazigh dance of the Atlas, with men and women in lines to frame drums."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Argan oil",
+   "place": "Souss",
+   "desc": "A tree found almost only in southern Morocco; women’s cooperatives press its oil by hand."
+  },
+  {
+   "name": "Zellige",
+   "place": "Fez",
+   "desc": "Mosaics of small hand-cut glazed tiles set into stars and geometric patterns."
+  },
+  {
+   "name": "The tanneries of Fez",
+   "place": "Fez",
+   "desc": "Huge vats of dye where leather is tanned by hand as centuries ago."
+  },
+  {
+   "name": "Taliouine saffron",
+   "place": "Taliouine",
+   "desc": "Purple flowers whose red threads are picked by hand in autumn."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Moroccan darija is fast and drops many vowels, with Amazigh, French and Spanish words. Alongside it are three Amazigh varieties and Hassaniya in the Sahara."
+  ],
+  "variants": [
+   {
+    "name": "The cities",
+    "say": "واخا، دابا نجي",
+    "lat": "wakha, daba nji",
+    "desc": "“Wakha” is okay, “daba” is now."
+   },
+   {
+    "name": "The Sahara",
+    "say": "اشحالك؟",
+    "lat": "eshhalak?",
+    "desc": "Hassaniya, close to the Mauritanian dialect and full of classical words."
+   }
+  ],
+  "funFact": "In Morocco “‘afak” means please; it comes from a prayer, “may God keep you well”.",
+  "words": [
+   {
+    "w": "دابا",
+    "lat": "daba",
+    "m": "now",
+    "ex": "دابا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "بغيت",
+    "lat": "bghit",
+    "m": "I want",
+    "ex": "بغيت أتاي",
+    "tag": "daily"
+   },
+   {
+    "w": "مزيان",
+    "lat": "mzyan",
+    "m": "good",
+    "ex": "كلشي مزيان",
+    "tag": "daily"
+   },
+   {
+    "w": "واخا",
+    "lat": "wakha",
+    "m": "okay",
+    "ex": "واخا، نتلاقاو غدّا",
+    "tag": "daily"
+   },
+   {
+    "w": "بزّاف",
+    "lat": "bezzaf",
+    "m": "a lot",
+    "ex": "شكرا بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shnu",
+    "m": "what",
+    "ex": "شنو بغيتي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "فين",
+    "lat": "fin",
+    "m": "where",
+    "ex": "فين غادي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "غادي",
+    "lat": "ghadi",
+    "m": "going, will",
+    "ex": "غادي نمشي للسوق",
+    "tag": "daily"
+   },
+   {
+    "w": "زوين",
+    "lat": "zwin",
+    "m": "beautiful",
+    "ex": "هاد الزليج زوين",
+    "tag": "feelings"
+   },
+   {
+    "w": "صافي",
+    "lat": "safi",
+    "m": "enough, done, fine",
+    "ex": "صافي، فهمت",
+    "tag": "daily"
+   },
+   {
+    "w": "الدراري",
+    "lat": "drari",
+    "m": "the kids",
+    "ex": "الدراري كيلعبو",
+    "tag": "family"
+   },
+   {
+    "w": "بنين",
+    "lat": "bnin",
+    "m": "delicious",
+    "ex": "الطاجين بنين",
+    "tag": "food"
+   },
+   {
+    "w": "عافاك",
+    "lat": "‘afak",
+    "m": "please",
+    "ex": "عطيني الما عافاك",
+    "tag": "tricky",
+    "note": "not “he healed you” but “please”"
+   },
+   {
+    "w": "سير",
+    "lat": "sir",
+    "m": "go",
+    "ex": "سير نيشان",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم، لاباس؟",
+    "sayLat": "salamu ‘alaykum, labas?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labas, el-hamdulillah",
+    "when": "greeting"
+   },
+   {
+    "say": "عافاك",
+    "sayLat": "‘afak",
+    "reply": "مرحبا",
+    "replyLat": "merhba",
+    "when": "when asking politely"
+   },
+   {
+    "say": "بصحتك",
+    "sayLat": "bessahtek",
+    "reply": "الله يعطيك الصحة",
+    "replyLat": "llah y‘tik es-saha",
+    "when": "after a meal, bath or new clothes"
+   },
+   {
+    "say": "تبارك الله عليك",
+    "sayLat": "tbarkallah ‘lik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "llah ybarek fik",
+    "when": "to praise and encourage"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي فراس الجمل فراس الجمّال",
+    "lat": "elli f-ras ej-jmel f-ras ej-jammal",
+    "m": "what’s in the camel’s head is in the camel-driver’s head"
+   },
+   {
+    "p": "سبع صنايع والرزق ضايع",
+    "lat": "seb‘ sna‘i w-rzeq da‘i",
+    "m": "seven crafts and still no living: jack of all trades"
+   },
+   {
+    "p": "كثرة الهمّ كتضحّك",
+    "lat": "kethret el-hemm katdehhek",
+    "m": "too many worries make you laugh"
+   },
+   {
+    "p": "دير الخير وانساه",
+    "lat": "dir el-khir w-nsah",
+    "m": "do good and forget about it"
+   }
+  ]
+ }
+}

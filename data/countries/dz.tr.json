@@ -1,0 +1,348 @@
+{
+ "tagline": "Bir buçuk milyon şehidin ülkesi, en geniş Arap ülkesi",
+ "intro": [
+  "Cezayir, Afrika’nın ve Arap dünyasının yüzölçümü en büyük ülkesidir. Topraklarının çoğu Hoggar dağlarına uzanan çöldür; kuzeyinde Atlas sıradağları ve Akdeniz kıyısında yeşil ovalar vardır.",
+  "Halkı Araplığı, Amazighliği ve İslam’ı birleştirir; kurtuluş savaşında bir milyonu aşkın şehit verdi. Âlim ve mücahit Emir Abdülkadir ile okullarda Arapçayı ve Kur’an’ı yeniden canlandıran Şeyh İbn Bâdîs buradandır."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Kuskus"
+  },
+  {
+   "k": "Millî hayvan",
+   "v": "Çöl tilkisi fenek"
+  },
+  {
+   "k": "İklim",
+   "v": "Kuzeyde Akdeniz, güneyde sıcak çöl"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Hoggar’da Tahat Dağı, yaklaşık 2.918 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Cezayir şehri ve orta bölge",
+   "desc": "Körfezindeki “beyaz” Cezayir, eski Kasbası ve verimli Mitica ovası."
+  },
+  {
+   "name": "Batı",
+   "desc": "Kıyıdaki Vahran ve camiler ile Endülüs mirası şehri Tilimsan."
+  },
+  {
+   "name": "Doğu",
+   "desc": "Kayası üzerindeki Konstantin, Annabe, Setif ve Evres dağları."
+  },
+  {
+   "name": "Kabiliye",
+   "desc": "Cürcüre dağları ve tepelerdeki köyleri; halkı Kabiliye Amazighcesi konuşur."
+  },
+  {
+   "name": "Sahra",
+   "desc": "Gardaya ve hurma vahaları, Tamanrasset, volkanik Hoggar ve Tassili dağları."
+  }
+ ],
+ "places": [
+  {
+   "name": "Kasba",
+   "city": "Cezayir",
+   "desc": "Denize doğru basamaklanan sokaklar, avlulu evler ve Osmanlı camilerinden oluşan eski şehir."
+  },
+  {
+   "name": "Konstantin köprüleri",
+   "city": "Konstantin",
+   "desc": "Rumel vadisinin ikiye böldüğü kaya üzerinde şehir; uçurumun üstünde asma köprülerle bağlanır."
+  },
+  {
+   "name": "Mzab vadisi",
+   "city": "Gardaya",
+   "desc": "Tepelerde beş tahkimli kasaba; pastel renkli evleri caminin etrafında basamaklanır."
+  },
+  {
+   "name": "Tassili n’Ajjer",
+   "city": "İllizi",
+   "desc": "Binlerce eski hayvan ve insan resminin bulunduğu kayalık yayla."
+  }
+ ],
+ "people": [
+  {
+   "name": "Emir Abdülkadir",
+   "years": "1808–1883",
+   "desc": "Yıllarca direnişe önderlik eden âlim ve şair; sonra Şam’da yaşadı ve 1860 olaylarında insanları korudu.",
+   "initial": "A"
+  },
+  {
+   "name": "Abdülhamid bin Bâdîs",
+   "years": "1889–1940",
+   "desc": "Uyanışın öncüsü; Âlimler Cemiyeti’ni kurdu ve “Cezayir halkı Müslümandır ve Araplığa mensuptur” dedi.",
+   "initial": "B"
+  },
+  {
+   "name": "Malik bin Nebi",
+   "years": "1905–1973",
+   "desc": "Konstantinli düşünür; “medeniyet sorunları” ve yeniden doğuşun şartları üzerine yazdı.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Cezayir mutfağı zengindir ve kıyıdan dağa, çöle değişir; her ailenin kuskus sırrı vardır.",
+ "food": [
+  {
+   "name": "Kuskus",
+   "region": "Tüm Cezayir",
+   "when": "cuma ve özel günler",
+   "desc": "Kırmızı ya da beyaz sulu, etli, sebzeli ve nohutlu yuvarlanmış irmik."
+  },
+  {
+   "name": "Şahşuha",
+   "region": "Biskra ve Evres",
+   "desc": "Acı etli su ve nohutla ıslatılmış parçalanmış yufka ekmeği."
+  },
+  {
+   "name": "Reşta",
+   "region": "Cezayir şehri",
+   "desc": "Tavuk, şalgam ve tarçınlı beyaz suda ince el yapımı erişte."
+  },
+  {
+   "name": "Firik çorbası",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Et, domates ve kişnişli kırılmış yeşil buğday çorbası."
+  },
+  {
+   "name": "Mhaceb",
+   "region": "Sokaklar ve evler",
+   "desc": "Domates, soğan ve biberle doldurulmuş ince katlanmış gözleme."
+  },
+  {
+   "name": "Kalb el-luz",
+   "region": "Cezayir şehri",
+   "when": "Ramazan geceleri",
+   "desc": "Bademli ve portakal çiçeği sulu irmik tatlısı, şerbetle ıslatılır."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Tuvize",
+   "body": "Eski bir yardımlaşma geleneği: köylüler birinin tarlasını biçmek, evini yapmak ya da zeytinini toplamak için toplanır."
+  },
+  {
+   "title": "Yennayer",
+   "body": "Ocak ayındaki Amazigh yılbaşı; geleneksel yemekler pişirilir, aileler toplanır."
+  },
+  {
+   "title": "Hayk",
+   "body": "Bir zamanlar şehirli kadınların büründüğü beyaz örtü; eski Cezayir zarafetinin simgesi olarak yeniden canlandı."
+  },
+  {
+   "title": "Konstantin kanduresi",
+   "body": "Altın iplikle işlenmiş kadife gelinlik; kuşaktan kuşağa geçer."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Şaabi",
+   "desc": "Mandol ve banjoyla Cezayir şehrinin şarkısı; öncüsü El Hac Muhammed el-Anka."
+  },
+  {
+   "name": "Konstantin malûfu",
+   "desc": "Konstantin üslubunda Endülüs şarkısı; ud, keman ve darbukayla."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Deglet Nur hurması",
+   "place": "Biskra ve El Oued",
+   "desc": "Dünyanın en bilinen hurmalarından; bal renginde, yarı saydam."
+  },
+  {
+   "name": "Zerbiye halıları",
+   "place": "Gardaya ve Evres",
+   "desc": "Renkli Amazigh desenli elde dokunmuş yün halılar."
+  },
+  {
+   "name": "Fenek",
+   "place": "Sahra",
+   "desc": "Kocaman kulaklı küçük tilki; millî takımın lakabı “Çöl Savaşçıları”dır."
+  },
+  {
+   "name": "Hoggar",
+   "place": "Tamanrasset",
+   "desc": "Kara volkanik dağlar; ziyaretçiler gün batımını Assekrem’den izler."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Cezayir “derce”si Amazigh, Fransızca, Türkçe ve İspanyolca kelimeler barındıran bir Arapçadır; milyonlarca Cezayirli Kabiliye ve Şavi gibi Amazigh ağızları konuşur."
+  ],
+  "variants": [
+   {
+    "name": "Cezayir şehri ve şehirler",
+    "say": "واش راك؟ لاباس؟",
+    "lat": "wesh rak? labas?",
+    "desc": "“Veş” ne, “rak” sensin; birlikte: nasılsın?"
+   },
+   {
+    "name": "Kabiliye",
+    "say": "أزول",
+    "lat": "azul",
+    "desc": "Kabiliye ve Evres’te kullanılan, merhaba anlamında Amazigh selamı."
+   }
+  ],
+  "funFact": "“Veş” en bilinen Cezayir kelimesidir: ne demektir ve hem soru, hem selam, hem de dikkat çekmek için kullanılır.",
+  "words": [
+   {
+    "w": "واش",
+    "lat": "wesh",
+    "m": "ne",
+    "ex": "واش تحب؟",
+    "tag": "daily"
+   },
+   {
+    "w": "راك",
+    "lat": "rak",
+    "m": "sen …sın",
+    "ex": "كي راك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "بزّاف",
+    "lat": "bezzaf",
+    "m": "çok",
+    "ex": "شكرا بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "دُرك",
+    "lat": "dork",
+    "m": "şimdi",
+    "ex": "دُرك نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "كيفاش",
+    "lat": "kifash",
+    "m": "nasıl",
+    "ex": "كيفاش درت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "شحال",
+    "lat": "shhal",
+    "m": "ne kadar",
+    "ex": "شحال هاذي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "يزّي",
+    "lat": "yezzi",
+    "m": "yeter",
+    "ex": "يزّي من الهدرة",
+    "tag": "daily"
+   },
+   {
+    "w": "مليح",
+    "lat": "mlih",
+    "m": "iyi",
+    "ex": "كلش مليح",
+    "tag": "daily"
+   },
+   {
+    "w": "صحّا",
+    "lat": "saha",
+    "m": "teşekkürler, aferin",
+    "ex": "صحّا خويا",
+    "tag": "daily"
+   },
+   {
+    "w": "سربي",
+    "lat": "serbi",
+    "m": "acele et",
+    "ex": "سربي روحك",
+    "tag": "daily"
+   },
+   {
+    "w": "الهدرة",
+    "lat": "el-hadra",
+    "m": "konuşma",
+    "ex": "الهدرة بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "يمّا",
+    "lat": "yemma",
+    "m": "anne",
+    "ex": "يمّا طيّبت الكسكس",
+    "tag": "family"
+   },
+   {
+    "w": "دار",
+    "lat": "dar",
+    "m": "ev",
+    "ex": "رايح للدار",
+    "tag": "home"
+   },
+   {
+    "w": "عيّط",
+    "lat": "‘ayyet",
+    "m": "aramak, çağırmak",
+    "ex": "عيّطلي غدوة",
+    "tag": "tricky",
+    "note": "Doğu’da ağlamak ya da bağırmak demektir"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "واش راك؟",
+    "sayLat": "wesh rak?",
+    "reply": "لاباس، الحمد لله، وأنت؟",
+    "replyLat": "labas, el-hamdulillah, w-enta?",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "مرحبا بيك",
+    "sayLat": "marhba bik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "allah ybarek fik",
+    "when": "karşılama"
+   },
+   {
+    "say": "صحّا",
+    "sayLat": "saha",
+    "reply": "يعطيك الصحّة",
+    "replyLat": "y‘atik es-saha",
+    "when": "teşekkür"
+   },
+   {
+    "say": "بالصحّة",
+    "sayLat": "bes-saha",
+    "reply": "الله يسلمك",
+    "replyLat": "allah ysalmek",
+    "when": "yemekten sonra ya da yeni kıyafete"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل خنفوس عند يمّاه غزال",
+    "lat": "koll khanfous ‘and yemmah ghzal",
+    "m": "her böcek anasının gözünde ceylandır"
+   },
+   {
+    "p": "اللي تحسبو موسى يطلع فرعون",
+    "lat": "elli tehesbou mousa yetla‘ fer‘oun",
+    "m": "Musa sandığın Firavun çıkar"
+   },
+   {
+    "p": "المكتوب ما منّو هروب",
+    "lat": "el-mektoub ma mennou hroub",
+    "m": "yazgıdan kaçış yok"
+   },
+   {
+    "p": "اللي يحب العسل يصبر لقريص النحل",
+    "lat": "elli yheb el-‘sel yesber l-qris en-nhel",
+    "m": "balı seven arının iğnesine katlanır"
+   }
+  ]
+ }
+}

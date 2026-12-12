@@ -1,0 +1,354 @@
+{
+ "tagline": "Yeşil Tunus; Zeytune’nin, Kayrevan’ın ve yaseminin yurdu",
+ "intro": [
+  "Tunus, kuzeyi ve doğusu denizle çevrili, Afrika’nın kuzey ucundadır; kuzeyin ormanlarından ve kıyının zeytinliklerinden güneyin vahalarına ve çöl kumullarına uzanır.",
+  "Ukbe bin Nâfi‘in Mağrib’deki ilk İslam şehri olarak kurduğu Kayrevan ve yüzyıllarca âlim yetiştiren Zeytune Camii buradadır. Tunuslular ilim sevgisi ve ince zevkleriyle bilinir; erkekler kulak arkalarına yasemin demeti “meşmum” takar."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Kuskus"
+  },
+  {
+   "k": "Simge ağaç",
+   "v": "Zeytin; Tunus en büyük zeytinyağı üreticilerindendir"
+  },
+  {
+   "k": "İklim",
+   "v": "Kuzeyde Akdeniz, güneyde çöl"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Şambi Dağı, yaklaşık 1.544 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Başkent ve kuzey",
+   "desc": "Tunus ve medinesi, Kartaca ve Sidi Bu Said, Tabarka ve Bizerte ormanları."
+  },
+  {
+   "name": "Sahil",
+   "desc": "Susa, Münastır ve Mehdiye: plajlar, zeytin ve denize bakan eski şehirler."
+  },
+  {
+   "name": "Orta bölge",
+   "desc": "Kayrevan ve ovaları, Sbeytla ve Kasserin dağları."
+  },
+  {
+   "name": "Safakus ve Cerbe",
+   "desc": "Ticaret ve zeytin şehri Safakus ve küçük beyaz camileriyle Cerbe adası."
+  },
+  {
+   "name": "Güney",
+   "desc": "Tozeur, Duz ve Kibili: hurma vahaları, Cerid tuz gölü ve Sahra’nın kapısı."
+  }
+ ],
+ "places": [
+  {
+   "name": "Zeytune Camii",
+   "city": "Tunus",
+   "desc": "Eski medinenin kalbi ve İslam dünyasının en eski üniversitelerinden biri."
+  },
+  {
+   "name": "Ukbe Camii",
+   "city": "Kayrevan",
+   "desc": "Geniş avlusu ve dev kare minaresiyle Mağrib’in en eski camisi."
+  },
+  {
+   "name": "Sidi Bu Said",
+   "city": "Tunus",
+   "desc": "Denizin üstünde bir tepede mavi kapılı, mavi pencereli beyaz köy."
+  },
+  {
+   "name": "El Cem amfitiyatrosu",
+   "city": "Mehdiye",
+   "desc": "Ayakta kalan en büyüklerden dev bir Roma amfitiyatrosu."
+  }
+ ],
+ "people": [
+  {
+   "name": "İmam Sahnûn",
+   "years": "h. 160–240",
+   "desc": "Kayrevan kadısı; Mağrib’de Mâlikî fıkhının temeli el-Müdevvene’yi derledi.",
+   "initial": "S"
+  },
+  {
+   "name": "İbn Haldun",
+   "years": "h. 732–808",
+   "desc": "Tunus’ta doğdu; Mukaddime’yi yazarak toplum biliminin temelini attı.",
+   "initial": "H"
+  },
+  {
+   "name": "Tâhir bin Âşûr",
+   "years": "1879–1973",
+   "desc": "Zeytune şeyhi; büyük tefsir et-Tahrîr ve’t-Tenvîr’in yazarı.",
+   "initial": "A"
+  },
+  {
+   "name": "Ebu’l-Kasım eş-Şabbi",
+   "years": "1909–1934",
+   "desc": "Yalnızca yirmi beş yıl yaşayan Tozeurlu şair; “Bir halk bir gün yaşamak isterse” dizesi ünlüdür.",
+   "initial": "Ş"
+  }
+ ],
+ "foodIntro": "Tunus mutfağı harisayla acı, zeytinyağı ve balıkla zengindir; her şehrin kendi kuskusu vardır.",
+ "food": [
+  {
+   "name": "Kuskus",
+   "region": "Tüm Tunus; Safakus’ta balıklı",
+   "when": "cuma günleri",
+   "desc": "Buharda pişen elle yuvarlanmış irmik; etli ya da balıklı acı kırmızı suyla ıslatılır."
+  },
+  {
+   "name": "Lablabi",
+   "region": "Tunus",
+   "when": "kış sabahları",
+   "desc": "Doğranmış ekmeğin üstüne dökülen nohut çorbası; kimyon, harisa ve zeytinyağıyla."
+  },
+  {
+   "name": "Brik",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "İçinde yumurta, ton balığı ve maydanoz olan kızarmış ince yufka; sarısını akıtmadan elle yenir."
+  },
+  {
+   "name": "Tunus tajini",
+   "region": "Sahil",
+   "desc": "Fas tajinine benzemez: peynir, et ve maydanozla fırınlanmış yumurta, tuzlu kek gibi."
+  },
+  {
+   "name": "Makrud",
+   "region": "Kayrevan",
+   "desc": "Hurmayla doldurulmuş irmik tatlısı; kızartılıp bala batırılır."
+  },
+  {
+   "name": "Harisa",
+   "region": "Nabeul",
+   "desc": "Sarımsak ve karaman kimyonlu acı kırmızı biber ezmesi; her sofrada bulunur."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Avla",
+   "body": "Yazın kadınlar yıllık erzak hazırlar: elle yuvarlanmış kuskus, kurutulmuş biber ve salça."
+  },
+  {
+   "title": "Şaşiye",
+   "body": "Tunus’taki Şavaşiye Çarşısı’nda yüzyıllardır elle yapılan kırmızı keçe takke."
+  },
+  {
+   "title": "Sefsari",
+   "body": "Eski şehirlerde kadınların büründüğü beyaz ipek ya da pamuk örtü."
+  },
+  {
+   "title": "Meşmum",
+   "body": "Gençlerin yazın sattığı küçük yasemin demeti; kulak arkasına takılır ya da hediye edilir."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malûf",
+   "desc": "Tunus’un Endülüs müziği; 1930’lardan beri Raşidiye enstitüsü yaşatır."
+  },
+  {
+   "name": "Mizvid",
+   "desc": "Tulum ve darbukayla çalınan, düğünlerde çalan halk müziği."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Zeytinyağı",
+   "place": "Safakus ve Sahil",
+   "desc": "Milyonlarca ağaç ve dünyaya ihraç edilen Tunus yağı."
+  },
+  {
+   "name": "Harisa",
+   "place": "Nabeul",
+   "desc": "UNESCO tarafından Tunus mirası olarak tescil edildi; her yaz evlerde yapılır."
+  },
+  {
+   "name": "Çömlek",
+   "place": "Nabeul",
+   "desc": "Mavi, yeşil ve sarıyla süslenmiş kaplar."
+  },
+  {
+   "name": "Deglet Nur hurması",
+   "place": "Tozeur ve Kibili",
+   "desc": "Bal gibi yarı saydam hurma; adı “ışık parmağı” demektir."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Tunus lehçesi Amazigh, Fransızca, İtalyanca ve Türkçe kelimeler barındıran bir Mağrip lehçesidir; ilk ünlüyü sık düşürür: “kitab” “ktab” olur."
+  ],
+  "variants": [
+   {
+    "name": "Tunus şehri",
+    "say": "شنوّة حوالك؟",
+    "lat": "shnowwa hwalek?",
+    "desc": "Kafı korur, çok sayıda Fransızca kelime kullanır."
+   },
+   {
+    "name": "Kırsal ve güney",
+    "say": "ڨال لي يجي",
+    "lat": "gaal li yji",
+    "desc": "Kaf Bedeviler gibi “g”dir; “yasser” çok demektir."
+   }
+  ],
+  "funFact": "Tunuslu “teşekkürler” yerine “yayşek” der: Allah ömrünü uzatsın.",
+  "words": [
+   {
+    "w": "شنوّة",
+    "lat": "shnowwa",
+    "m": "ne",
+    "ex": "شنوّة تحب؟",
+    "tag": "daily"
+   },
+   {
+    "w": "توّا",
+    "lat": "tawwa",
+    "m": "şimdi",
+    "ex": "توّا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "باهي",
+    "lat": "baahi",
+    "m": "iyi, tamam",
+    "ex": "باهي برشا",
+    "tag": "daily"
+   },
+   {
+    "w": "برشا",
+    "lat": "barsha",
+    "m": "çok",
+    "ex": "نحبّك برشا",
+    "tag": "daily"
+   },
+   {
+    "w": "يعيشك",
+    "lat": "y‘ayshek",
+    "m": "teşekkürler",
+    "ex": "يعيشك خويا",
+    "tag": "daily"
+   },
+   {
+    "w": "نحب",
+    "lat": "nheb",
+    "m": "istiyorum",
+    "ex": "نحب قهوة",
+    "tag": "tricky",
+    "note": "“seviyorum” değil, “istiyorum”"
+   },
+   {
+    "w": "فيسع",
+    "lat": "fissa‘",
+    "m": "çabuk",
+    "ex": "إيجا فيسع",
+    "tag": "daily"
+   },
+   {
+    "w": "بالحق",
+    "lat": "bil-haqq",
+    "m": "gerçekten mi?",
+    "ex": "بالحق؟ ما صدّقتش",
+    "tag": "daily"
+   },
+   {
+    "w": "شبيك",
+    "lat": "shbik",
+    "m": "neyin var?",
+    "ex": "شبيك ساكت؟",
+    "tag": "feelings"
+   },
+   {
+    "w": "لاباس",
+    "lat": "labaas",
+    "m": "iyi",
+    "ex": "لاباس الحمد لله",
+    "tag": "daily"
+   },
+   {
+    "w": "زادة",
+    "lat": "zaada",
+    "m": "de, da",
+    "ex": "وأنا زادة",
+    "tag": "daily"
+   },
+   {
+    "w": "بنين",
+    "lat": "bnin",
+    "m": "lezzetli",
+    "ex": "الكسكسي بنين برشا",
+    "tag": "food"
+   },
+   {
+    "w": "دبّوزة",
+    "lat": "dabbouza",
+    "m": "şişe",
+    "ex": "دبّوزة ماء",
+    "tag": "home"
+   },
+   {
+    "w": "خويا",
+    "lat": "khouya",
+    "m": "kardeşim",
+    "ex": "يا خويا",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "عسلامة",
+    "sayLat": "‘aslema",
+    "reply": "عسلامة، أهلا",
+    "replyLat": "‘aslema, ahla",
+    "when": "selamlaşma"
+   },
+   {
+    "say": "لاباس؟",
+    "sayLat": "labaas?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labaas, el-hamdulillah",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "يعيشك",
+    "sayLat": "y‘ayshek",
+    "reply": "يعيشك، بالسلامة",
+    "replyLat": "y‘ayshek, bis-salama",
+    "when": "teşekkür"
+   },
+   {
+    "say": "صحّة",
+    "sayLat": "sahha",
+    "reply": "يعطيك الصحّة",
+    "replyLat": "ya‘tik es-sahha",
+    "when": "banyo, tıraş ya da yeni kıyafetten sonra"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كيف الحوت، ياكل ويتشكّى",
+    "lat": "kif el-hout, yakel w-yetshakka",
+    "m": "balık gibi, hem yer hem şikâyet eder"
+   },
+   {
+    "p": "شدّ مشومك لا يجيك ما أشوم منّو",
+    "lat": "shedd mashoumek la yjik ma ashwem minnou",
+    "m": "kötüne sarıl, daha kötüsü gelmesin"
+   },
+   {
+    "p": "يا مزوّق من برّا آش حالك من داخل؟",
+    "lat": "ya mzawweq men barra ash halek men dakhel?",
+    "m": "dışın süslü, için nasıl?"
+   },
+   {
+    "p": "كلمة الحق ما خلّات صاحب",
+    "lat": "kelmet el-haqq ma khallat saheb",
+    "m": "doğruyu söyleyenin dostu kalmaz"
+   }
+  ]
+ }
+}

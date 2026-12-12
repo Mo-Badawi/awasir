@@ -1,0 +1,337 @@
+{
+ "tagline": "Where the Sahara meets the sea, land of ‘Umar al-Mukhtar",
+ "intro": [
+  "Libya is a vast country, mostly desert, with Africa’s longest Mediterranean coastline. Most people live in coastal cities such as Tripoli, Benghazi and Misrata, while oases and rocky mountains are scattered across the south.",
+  "Libyans embraced Islam early and recite the Qur’an in the reading of Qalun from Nafi‘; the land is full of zawiyas and people who know the Qur’an by heart. Libyans are known for hospitality and for the three rounds of tea no gathering ends without."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Bazeen"
+  },
+  {
+   "k": "Coastline",
+   "v": "About 1,770 km on the Mediterranean"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean on the coast, dry desert inland"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Bikku Bitti in the Tibesti, about 2,267 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Tripoli and the west",
+   "desc": "The capital and its old city, the western coastal towns and olive groves."
+  },
+  {
+   "name": "The Nafusa Mountains",
+   "desc": "Rocky highlands with old Amazigh villages and fortified granaries."
+  },
+  {
+   "name": "Cyrenaica and the Green Mountain",
+   "desc": "Benghazi, al-Bayda and Derna, and a green, forested mountain above the sea."
+  },
+  {
+   "name": "Fezzan",
+   "desc": "The desert south: Sabha, palm oases and salt lakes among the dunes."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Old City",
+   "city": "Tripoli",
+   "desc": "Alleys, souks and Ottoman mosques, with the Roman Arch of Marcus Aurelius at its gate."
+  },
+  {
+   "name": "Leptis Magna",
+   "city": "Al-Khums",
+   "desc": "One of the finest surviving Roman cities by the sea, with its theatre, market and baths."
+  },
+  {
+   "name": "Ghadames",
+   "city": "Western desert",
+   "desc": "“Pearl of the desert”: close-packed white houses and covered passages that stay cool in midsummer."
+  },
+  {
+   "name": "Shahhat (Cyrene)",
+   "city": "Green Mountain",
+   "desc": "Ruins of an ancient Greek city on the mountain’s edge overlooking the sea."
+  }
+ ],
+ "people": [
+  {
+   "name": "‘Umar al-Mukhtar",
+   "years": "1858–1931",
+   "desc": "A Qur’an teacher of the zawiyas who led the resistance for some twenty years, called “Sheikh of the Martyrs”.",
+   "initial": "U"
+  },
+  {
+   "name": "Ahmad Rafiq al-Mahdawi",
+   "years": "1898–1961",
+   "desc": "“Poet of the homeland”, who wrote of love for Libya and the longing of exiles.",
+   "initial": "M"
+  },
+  {
+   "name": "Ibrahim al-Koni",
+   "years": "born 1948",
+   "desc": "A novelist from Ghadames who has written dozens of novels about the desert and its Tuareg people.",
+   "initial": "K"
+  }
+ ],
+ "foodIntro": "Libyan cooking blends Amazigh, Arab, Ottoman and Italian roots, often spiced with harissa and chilli.",
+ "food": [
+  {
+   "name": "Bazeen",
+   "region": "All Libya",
+   "desc": "A pyramid of barley dough surrounded by meat stew, potatoes and eggs, eaten by hand."
+  },
+  {
+   "name": "Couscous",
+   "region": "The west",
+   "when": "Fridays",
+   "desc": "Steamed hand-rolled semolina topped with meat, vegetables, chickpeas and sweet onions."
+  },
+  {
+   "name": "Libyan soup",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "Meat soup with orzo, tomato and dried mint, present at every iftar."
+  },
+  {
+   "name": "‘Usban",
+   "region": "All Libya",
+   "when": "Eid al-Adha",
+   "desc": "Casings stuffed with rice, meat and herbs, cooked in broth."
+  },
+  {
+   "name": "Mbakbaka",
+   "region": "Tripoli",
+   "desc": "Pasta cooked in a spicy meat sauce until it soaks up the broth."
+  },
+  {
+   "name": "Tea with peanuts",
+   "region": "All Libya",
+   "desc": "Strong, frothy tea poured from a height; peanuts are added to the last glass."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Three glasses of tea",
+   "body": "Tea is served three times in a sitting, the first strong and the last lighter; it is polite not to leave before the end."
+  },
+  {
+   "title": "A week-long wedding",
+   "body": "A wedding lasts days: henna night, the night of the bride’s outfits, then the wedding day, each with its own clothes and songs."
+  },
+  {
+   "title": "The jard and traditional dress",
+   "body": "On occasions men wear the white woollen jard wrapped around the body, with a red cap."
+  },
+  {
+   "title": "Memorising the Qur’an",
+   "body": "Village and city zawiyas where children complete the Qur’an young, and the family celebrates the khatma."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malouf",
+   "desc": "Song of Andalusian origin in Tripoli, performed by ensembles with oud and frame drums."
+  },
+  {
+   "name": "Marskawi",
+   "desc": "Folk song from Benghazi and the east, with its own rhythm and lyrics of love and longing."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "The Qalun reading",
+   "place": "All Libya",
+   "desc": "Libyans recite the Qur’an in the reading of Qalun from Nafi‘ of Medina, with a distinctive sound."
+  },
+  {
+   "name": "Fezzan dates",
+   "place": "Fezzan",
+   "desc": "Hundreds of thousands of palms in the oases; famous dates include barnsi and tasfert."
+  },
+  {
+   "name": "Tarhuna olive oil",
+   "place": "Tarhuna and Msallata",
+   "desc": "Ancient olive trees whose oil households take pride in."
+  },
+  {
+   "name": "The desert",
+   "place": "Akakus and Ubari",
+   "desc": "Rock art thousands of years old, and blue lakes among the dunes."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Libyan Arabic is Maghrebi, close to Tunisian in the west and to Bedouin Egyptian in the east, with Italian and Turkish loanwords."
+  ],
+  "variants": [
+   {
+    "name": "Tripoli and the west",
+    "say": "شِن تبّي؟",
+    "lat": "shin tibbi?",
+    "desc": "“Shin” is what, “tibbi” is you want."
+   },
+   {
+    "name": "Benghazi and the east",
+    "say": "ݢالّي توّا نجي",
+    "lat": "galli tawwa nji",
+    "desc": "Qaf is g, as among Bedouin, closer to the speech of Egypt’s western desert."
+   }
+  ],
+  "funFact": "“Bahi” is the word a visitor hears most in Libya: it means good and okay, from classical bahiyy, “splendid”.",
+  "words": [
+   {
+    "w": "شِن",
+    "lat": "shin",
+    "m": "what",
+    "ex": "شن قلت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "توّا",
+    "lat": "tawwa",
+    "m": "now",
+    "ex": "توّا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "باهي",
+    "lat": "baahi",
+    "m": "good, okay",
+    "ex": "باهي، نتلاقوا غدوة",
+    "tag": "daily"
+   },
+   {
+    "w": "نبّي",
+    "lat": "nibbi",
+    "m": "I want",
+    "ex": "نبّي شاهي",
+    "tag": "daily"
+   },
+   {
+    "w": "هلبة",
+    "lat": "hilba",
+    "m": "a lot",
+    "ex": "نحبّك هلبة",
+    "tag": "feelings"
+   },
+   {
+    "w": "علاش",
+    "lat": "‘alaash",
+    "m": "why",
+    "ex": "علاش تأخرت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "قدّاش",
+    "lat": "qaddaash",
+    "m": "how much",
+    "ex": "قدّاش سومه؟",
+    "tag": "daily"
+   },
+   {
+    "w": "زعمة",
+    "lat": "za‘ma",
+    "m": "I wonder, maybe",
+    "ex": "زعمة يجي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سمح",
+    "lat": "samih",
+    "m": "nice, beautiful",
+    "ex": "الحوش سمح",
+    "tag": "feelings"
+   },
+   {
+    "w": "حوش",
+    "lat": "housh",
+    "m": "house",
+    "ex": "تعال للحوش",
+    "tag": "tricky",
+    "note": "in the Levant it means only the courtyard"
+   },
+   {
+    "w": "شاهي",
+    "lat": "shaahi",
+    "m": "tea",
+    "ex": "كاس شاهي",
+    "tag": "food"
+   },
+   {
+    "w": "ميسالش",
+    "lat": "misalsh",
+    "m": "never mind",
+    "ex": "ميسالش، صارت",
+    "tag": "feelings"
+   },
+   {
+    "w": "خوي",
+    "lat": "khuy",
+    "m": "my brother",
+    "ex": "يا خوي اسمعني",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شن حالك؟",
+    "sayLat": "shin haalak?",
+    "reply": "باهي، الحمد لله",
+    "replyLat": "baahi, el-hamdu lillah",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhba",
+    "reply": "مرحبتين",
+    "replyLat": "marhabtein",
+    "when": "welcome"
+   },
+   {
+    "say": "يعطيك الصحة",
+    "sayLat": "ya‘tik es-saha",
+    "reply": "وإياك",
+    "replyLat": "w-iyyaak",
+    "when": "thanks for effort or service"
+   },
+   {
+    "say": "بالصحة والهناء",
+    "sayLat": "bis-saha wil-hna",
+    "reply": "الله يسلمك",
+    "replyLat": "allah ysallmak",
+    "when": "after eating or wearing something new"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي فات مات",
+    "lat": "elli faat maat",
+    "m": "what’s past is dead: don’t dwell on it"
+   },
+   {
+    "p": "ما يحسّ بالجمرة إلا اللي عافس عليها",
+    "lat": "ma yhiss bil-jamra illa elli ‘aafis ‘aleiha",
+    "m": "only the one who steps on the ember feels it"
+   },
+   {
+    "p": "خوك خوك لا يغرّك صاحبك",
+    "lat": "khuk khuk la yghurrak saahbak",
+    "m": "your brother is your brother; don’t be fooled by a friend"
+   },
+   {
+    "p": "اللي يحب الزين يصبر على تقلاقه",
+    "lat": "elli yhibb ez-zein yusbur ‘ala taglaaga",
+    "m": "whoever loves beauty bears its troubles"
+   }
+  ]
+ }
+}

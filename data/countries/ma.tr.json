@@ -1,0 +1,349 @@
+{
+ "tagline": "Uzak Mağrib; Atlasların ve Karaviyyin’in yurdu",
+ "intro": [
+  "Fas, Afrika’nın en kuzeybatısında, hem Akdeniz’e hem Atlas Okyanusu’na bakar. Yüksek Atlas sıradağları ülkeyi keser ve Sahra’sı güneyde Moritanya sınırına uzanır.",
+  "Fas şehrinde Fâtıma el-Fihrî’nin kurduğu, hâlâ faaliyette olan en eski üniversite sayılan Karaviyyin vardır. Faslılar Arap, Amazigh ve Endülüs mirasını birleştirir; ülkeleri mimarisi, zellij çinileri ve naneli çay ikramıyla ünlüdür."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Kuskus ve tajin"
+  },
+  {
+   "k": "Millî içecek",
+   "v": "Naneli çay (atay)"
+  },
+  {
+   "k": "İklim",
+   "v": "Kıyılarda Akdeniz ve Atlas, dağlarda soğuk, güneyde çöl"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Tubkal Dağı, yaklaşık 4.167 m, Kuzey Afrika’nın en yükseği"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Kuzey",
+   "desc": "Boğazdaki Tanca, Endülüslü Tetuan ve Rif dağlarındaki mavi Şefşavan."
+  },
+  {
+   "name": "Fas ve Meknes",
+   "desc": "İki ilim şehri: bin sokaklı Eski Fas ve büyük kapılarıyla Meknes."
+  },
+  {
+   "name": "Atlantik kıyısı",
+   "desc": "Başkent Rabat, en büyük şehir Kazablanka ve bembeyaz Asila ile Essavira."
+  },
+  {
+   "name": "Marakeş ve Atlaslar",
+   "desc": "Kızıl şehir ve Yüksek ile Orta Atlas’taki Amazigh köyleri."
+  },
+  {
+   "name": "Güney ve Sahra",
+   "desc": "Kasbalarıyla Varzazat, Merzuga kumulları, okyanus kıyısında Layun ve Dahla."
+  }
+ ],
+ "places": [
+  {
+   "name": "Karaviyyin",
+   "city": "Fas",
+   "desc": "H. 245’ten beri cami ve üniversite; beyaz kemerleri ve köklü kütüphanesiyle."
+  },
+  {
+   "name": "Cema el-Fna Meydanı",
+   "city": "Marakeş",
+   "desc": "Akşamları anlatıcılar, halk lokantaları ve portakal suyu arabalarıyla dolan meydan."
+  },
+  {
+   "name": "Şefşavan",
+   "city": "Rif",
+   "desc": "Kapılarından merdivenlerine maviye boyanmış dağ kasabası."
+  },
+  {
+   "name": "II. Hasan Camii",
+   "city": "Kazablanka",
+   "desc": "Dünyanın en yüksek minarelerinden birine sahip, binlerce zanaatkârın süslediği su üstündeki cami."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fâtıma el-Fihrî",
+   "years": "h. 3. yüzyıl",
+   "desc": "Fas’a yerleşen Kayrevanlı bir kadın; mirasını Karaviyyin’i inşa etmeye harcadı.",
+   "initial": "F"
+  },
+  {
+   "name": "Kadı İyâz",
+   "years": "h. 476–544",
+   "desc": "Sebteli âlim; Peygamber’in ﷺ hakları üzerine eş-Şifâ’nın yazarı, Marakeş’te defnedildi.",
+   "initial": "İ"
+  },
+  {
+   "name": "İbn Battûta",
+   "years": "h. 703–779",
+   "desc": "Hac için yola çıkıp otuz yıl Çin’den Mali’ye dünyayı dolaşan Tancalı seyyah.",
+   "initial": "B"
+  }
+ ],
+ "foodIntro": "Fas mutfağı dünyanın en ünlülerindendir: baharatlar, kuru meyveler ve tajinde ağır ağır pişen et.",
+ "food": [
+  {
+   "name": "Kuskus",
+   "region": "Tüm Fas",
+   "when": "cuma namazından sonra",
+   "desc": "Yedi sebzeyle ya da tatlı soğan ve kuru üzümle buharda pişen irmik."
+  },
+  {
+   "name": "Tajin",
+   "region": "Tüm Fas",
+   "desc": "Kuru erik ya da salamura limon ve zeytinle et veya tavuk; konik toprak kapta."
+  },
+  {
+   "name": "Harira",
+   "region": "Her ev",
+   "when": "Ramazan iftarı",
+   "desc": "Domates, mercimek, nohut ve kerevizli çorba; hurma ve şebakiyeyle yenir."
+  },
+  {
+   "name": "Pastilla",
+   "region": "Fas",
+   "when": "düğünler",
+   "desc": "Tavuk ve bademle doldurulmuş kat kat börek; üstüne şeker ve tarçın serpilir."
+  },
+  {
+   "name": "Rfisa",
+   "region": "Tüm Fas",
+   "when": "doğumdan sonra",
+   "desc": "Tavuk, mercimek ve çemenle doğranmış msemen; doğum yapan anne için pişirilir."
+  },
+  {
+   "name": "Atay",
+   "region": "Her ev",
+   "desc": "Köpürmesi için yüksekten dökülen naneli, şekerli yeşil çay."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Hurma ve süt",
+   "body": "Misafir ve gelin, hoş geldin ve bereket işareti olarak hurma ve sütle karşılanır."
+  },
+  {
+   "title": "Geleneksel hamam",
+   "body": "Her mahallede bir buhar hamamı vardır; insanlar haftada bir siyah sabun ve keseyle gider."
+  },
+  {
+   "title": "Kaftan ve cellabe",
+   "body": "Özel günler için işlemeli kaftan; günlük hayatta kadın ve erkeklerin giydiği kapüşonlu cellabe."
+  },
+  {
+   "title": "Fas düğünü",
+   "body": "Gelin “ammariye” içinde omuzlarda taşınır ve bir gecede birkaç kez kıyafet değiştirir."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malhun",
+   "desc": "Endülüs ezgileriyle söylenen halk dili şiiri; Meknes ve Fas’ta ünlüdür."
+  },
+  {
+   "name": "Ahidus",
+   "desc": "Atlaslarda kadın ve erkeklerin def ritmiyle sıraya dizildiği toplu Amazigh dansı."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Argan yağı",
+   "place": "Sus",
+   "desc": "Neredeyse yalnızca güney Fas’ta yetişen ağaç; kadın kooperatifleri yağını elle sıkar."
+  },
+  {
+   "name": "Zellij",
+   "place": "Fas",
+   "desc": "Elle kesilmiş küçük renkli çinilerin yıldızlar ve geometrik desenler hâlinde dizildiği mozaik."
+  },
+  {
+   "name": "Fas tabakhaneleri",
+   "place": "Fas",
+   "desc": "Derilerin yüzyıllar önceki gibi elle tabaklandığı büyük boya havuzları."
+  },
+  {
+   "name": "Taliuin safranı",
+   "place": "Taliuin",
+   "desc": "Sonbaharda kırmızı telleri elle toplanan mor çiçekler."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Fas “derce”si hızlıdır, pek çok ünlüyü düşürür; Amazigh, Fransızca ve İspanyolca kelimeler barındırır. Yanında üç Amazigh ağzı ve Sahra’da Hassaniye konuşulur."
+  ],
+  "variants": [
+   {
+    "name": "Şehirler",
+    "say": "واخا، دابا نجي",
+    "lat": "wakha, daba nji",
+    "desc": "“Vaha” tamam, “daba” şimdi demektir."
+   },
+   {
+    "name": "Sahra",
+    "say": "اشحالك؟",
+    "lat": "eshhalak?",
+    "desc": "Moritanya lehçesine yakın, pek çok fasih kelime barındıran Hassaniye."
+   }
+  ],
+  "funFact": "Fas’ta “afak” lütfen demektir; aslı “Allah sana afiyet versin” duasıdır.",
+  "words": [
+   {
+    "w": "دابا",
+    "lat": "daba",
+    "m": "şimdi",
+    "ex": "دابا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "بغيت",
+    "lat": "bghit",
+    "m": "istiyorum",
+    "ex": "بغيت أتاي",
+    "tag": "daily"
+   },
+   {
+    "w": "مزيان",
+    "lat": "mzyan",
+    "m": "iyi",
+    "ex": "كلشي مزيان",
+    "tag": "daily"
+   },
+   {
+    "w": "واخا",
+    "lat": "wakha",
+    "m": "tamam",
+    "ex": "واخا، نتلاقاو غدّا",
+    "tag": "daily"
+   },
+   {
+    "w": "بزّاف",
+    "lat": "bezzaf",
+    "m": "çok",
+    "ex": "شكرا بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shnu",
+    "m": "ne",
+    "ex": "شنو بغيتي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "فين",
+    "lat": "fin",
+    "m": "nerede",
+    "ex": "فين غادي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "غادي",
+    "lat": "ghadi",
+    "m": "gidiyor, -ecek",
+    "ex": "غادي نمشي للسوق",
+    "tag": "daily"
+   },
+   {
+    "w": "زوين",
+    "lat": "zwin",
+    "m": "güzel",
+    "ex": "هاد الزليج زوين",
+    "tag": "feelings"
+   },
+   {
+    "w": "صافي",
+    "lat": "safi",
+    "m": "tamam, yeter, bitti",
+    "ex": "صافي، فهمت",
+    "tag": "daily"
+   },
+   {
+    "w": "الدراري",
+    "lat": "drari",
+    "m": "çocuklar",
+    "ex": "الدراري كيلعبو",
+    "tag": "family"
+   },
+   {
+    "w": "بنين",
+    "lat": "bnin",
+    "m": "lezzetli",
+    "ex": "الطاجين بنين",
+    "tag": "food"
+   },
+   {
+    "w": "عافاك",
+    "lat": "‘afak",
+    "m": "lütfen",
+    "ex": "عطيني الما عافاك",
+    "tag": "tricky",
+    "note": "“iyileştirdi” değil, “lütfen”"
+   },
+   {
+    "w": "سير",
+    "lat": "sir",
+    "m": "git",
+    "ex": "سير نيشان",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم، لاباس؟",
+    "sayLat": "salamu ‘alaykum, labas?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labas, el-hamdulillah",
+    "when": "selamlaşma"
+   },
+   {
+    "say": "عافاك",
+    "sayLat": "‘afak",
+    "reply": "مرحبا",
+    "replyLat": "merhba",
+    "when": "kibarca rica ederken"
+   },
+   {
+    "say": "بصحتك",
+    "sayLat": "bessahtek",
+    "reply": "الله يعطيك الصحة",
+    "replyLat": "llah y‘tik es-saha",
+    "when": "yemek, banyo ya da yeni kıyafet sonrası"
+   },
+   {
+    "say": "تبارك الله عليك",
+    "sayLat": "tbarkallah ‘lik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "llah ybarek fik",
+    "when": "övmek ve cesaretlendirmek için"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي فراس الجمل فراس الجمّال",
+    "lat": "elli f-ras ej-jmel f-ras ej-jammal",
+    "m": "devenin aklındaki devecinin de aklındadır"
+   },
+   {
+    "p": "سبع صنايع والرزق ضايع",
+    "lat": "seb‘ sna‘i w-rzeq da‘i",
+    "m": "yedi zanaat, rızık yok"
+   },
+   {
+    "p": "كثرة الهمّ كتضحّك",
+    "lat": "kethret el-hemm katdehhek",
+    "m": "derdin çoğu insanı güldürür"
+   },
+   {
+    "p": "دير الخير وانساه",
+    "lat": "dir el-khir w-nsah",
+    "m": "iyilik yap, unut"
+   }
+  ]
+ }
+}

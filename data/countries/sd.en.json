@@ -1,0 +1,340 @@
+{
+ "tagline": "Land of the two Niles, whose people are a byword for kindness and generosity",
+ "intro": [
+  "In Khartoum the Blue Nile from Ethiopia meets the White Nile from the great lakes, and they flow on together as one Nile to the north. Sudan is a vast land of desert, savanna, the mountains of Darfur and the Red Sea coast.",
+  "The kingdoms of Kush and Meroe rose here, leaving more pyramids than Egypt. Sudanese are known for generosity, kindness and memorising the Qur’an in the khalwa schools, so that to other Arabs every Sudanese is a kind “zol”."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "‘Asida and kisra with mullah stew"
+  },
+  {
+   "k": "Natural symbol",
+   "v": "The hashab acacia, source of gum arabic"
+  },
+  {
+   "k": "Climate",
+   "v": "Desert in the north, savanna with summer rains in the south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jebel Marra in Darfur, about 3,042 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The triple capital",
+   "desc": "Khartoum, Bahri and Omdurman at the meeting of the Niles, each with its own character."
+  },
+  {
+   "name": "The north and Nubia",
+   "desc": "Palm villages on the Nile, pyramids and colourful Nubian houses."
+  },
+  {
+   "name": "Al-Gezira",
+   "desc": "A plain between the two Niles irrigated by canals, home to the largest cotton and wheat schemes."
+  },
+  {
+   "name": "Kordofan and Darfur",
+   "desc": "The wide west: savanna, baobab trees and camel and cattle herders."
+  },
+  {
+   "name": "The east",
+   "desc": "Port Sudan and Suakin on the Red Sea, and the Red Sea Hills of the Beja people."
+  }
+ ],
+ "places": [
+  {
+   "name": "Al-Mogran",
+   "city": "Khartoum",
+   "desc": "The confluence of the Niles, where you can see the blue and white waters flowing side by side."
+  },
+  {
+   "name": "The pyramids of Meroe",
+   "city": "River Nile State",
+   "desc": "Dozens of small, steep pyramids on red sand."
+  },
+  {
+   "name": "Jebel Barkal",
+   "city": "Karima",
+   "desc": "A lone mountain sacred to the Kushites, with temples and pyramids at its foot."
+  },
+  {
+   "name": "Suakin",
+   "city": "Red Sea",
+   "desc": "A coral island that was the pilgrims’ port to Mecca, its houses built of coral stone."
+  }
+ ],
+ "people": [
+  {
+   "name": "Tayeb Salih",
+   "years": "1929–2009",
+   "desc": "“Genius of the Arabic novel”, author of Season of Migration to the North.",
+   "initial": "T"
+  },
+  {
+   "name": "Abdullah al-Tayyib",
+   "years": "1921–2003",
+   "desc": "Linguist and man of letters who explained the whole Qur’an in Sudanese Arabic on the radio so everyone could understand.",
+   "initial": "A"
+  },
+  {
+   "name": "Mohammed Wardi",
+   "years": "1932–2012",
+   "desc": "A Nubian singer who sang in Arabic and Nubian, called “Africa’s foremost artist”.",
+   "initial": "W"
+  }
+ ],
+ "foodIntro": "Sudanese food is simple and shared: one tray on the floor, and anyone passing is invited.",
+ "food": [
+  {
+   "name": "‘Asida",
+   "region": "All Sudan",
+   "desc": "A dome of cooked sorghum dough surrounded by taqliya or na‘imiya stew."
+  },
+  {
+   "name": "Kisra",
+   "region": "Centre and north",
+   "desc": "Paper-thin bread of fermented sorghum baked on a griddle, eaten with stew."
+  },
+  {
+   "name": "Ful",
+   "region": "Towns",
+   "when": "breakfast",
+   "desc": "Fava beans with oil, white cheese and chilli, eaten together from one bowl."
+  },
+  {
+   "name": "Helw-murr",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "The Ramadan drink of sprouted sorghum and spices, sweet and bitter at once, as its name says."
+  },
+  {
+   "name": "Gurrasa",
+   "region": "The north",
+   "desc": "Thick wheat bread torn and soaked in stew, or in ghee and sugar."
+  },
+  {
+   "name": "Jebena coffee",
+   "region": "The east and all Sudan",
+   "desc": "Coffee with ginger boiled in a clay pot called the jebena and poured into small cups."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Iftar in the street",
+   "body": "In Ramadan the men of the neighbourhood spread mats in the street and stop every passer-by to break the fast with them; no stranger breaks his fast alone."
+  },
+  {
+   "title": "The jirtig",
+   "body": "An old wedding rite: the couple sit on an ‘angareeb bed wearing silk and gold while perfume is sprinkled over them."
+  },
+  {
+   "title": "The nafeer",
+   "body": "When someone needs a house built or a harvest gathered, the whole village rallies to help."
+  },
+  {
+   "title": "The khalwa",
+   "body": "Traditional Qur’an schools where children write verses on wooden boards in ink and memorise them."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Haqiba songs",
+   "desc": "Sudanese song from the early 20th century with tender lyrics and calm rhythms."
+  },
+  {
+   "name": "Madih",
+   "desc": "Songs in praise of the Prophet ﷺ to the frame drum, heard on evenings and occasions."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Gum arabic",
+   "place": "Kordofan",
+   "desc": "Sudan is the world’s largest producer; it goes into sweets, drinks and medicines."
+  },
+  {
+   "name": "The Sudanese toub",
+   "place": "All Sudan",
+   "desc": "A long colourful cloth women wrap around themselves, with colours for every occasion."
+  },
+  {
+   "name": "Kindness and generosity",
+   "place": "Everywhere",
+   "desc": "A Sudanese shares his last bite with a stranger and deals with calm and courtesy."
+  },
+  {
+   "name": "Peanuts",
+   "place": "Kordofan and Darfur",
+   "desc": "Many Arabs call peanuts “Sudanese ful” because Sudan grows so many."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Sudanese Arabic is clear and close to Standard Arabic in many words; qaf is g and the tone is calm. Many Sudanese also speak other languages, such as Nubian and Beja, alongside Arabic."
+  ],
+  "variants": [
+   {
+    "name": "Centre and Khartoum",
+    "say": "إنت كويس؟ داير شنو؟",
+    "lat": "inta kwayis? daayir shinu?",
+    "desc": "“Daayir” is want, “shinu” is what."
+   },
+   {
+    "name": "Nubian north",
+    "say": "أهلًا بيك يا زول",
+    "lat": "ahlan bik ya zol",
+    "desc": "Many speak Nubian at home and Arabic outside."
+   }
+  ],
+  "funFact": "“Zol” is an old classical word for a person; Arabs now call any Sudanese “zol”, and he calls you “ya zol”.",
+  "words": [
+   {
+    "w": "زول",
+    "lat": "zol",
+    "m": "person, guy",
+    "ex": "ده زول طيب",
+    "tag": "daily"
+   },
+   {
+    "w": "داير",
+    "lat": "daayir",
+    "m": "I want",
+    "ex": "داير موية",
+    "tag": "daily"
+   },
+   {
+    "w": "هسّي",
+    "lat": "hassi",
+    "m": "now",
+    "ex": "جاي هسّي",
+    "tag": "daily"
+   },
+   {
+    "w": "سمح",
+    "lat": "samih",
+    "m": "nice, lovely",
+    "ex": "الكلام ده سمح",
+    "tag": "feelings"
+   },
+   {
+    "w": "شديد",
+    "lat": "shadid",
+    "m": "very",
+    "ex": "سمح شديد",
+    "tag": "daily"
+   },
+   {
+    "w": "عديل",
+    "lat": "‘adil",
+    "m": "straight, exactly",
+    "ex": "امشي عديل",
+    "tag": "daily"
+   },
+   {
+    "w": "ساي",
+    "lat": "saay",
+    "m": "just, for no reason",
+    "ex": "قاعد ساي",
+    "tag": "daily"
+   },
+   {
+    "w": "قروش",
+    "lat": "gurush",
+    "m": "money",
+    "ex": "ما عندي قروش",
+    "tag": "daily"
+   },
+   {
+    "w": "حبّوبة",
+    "lat": "habbooba",
+    "m": "grandma",
+    "ex": "حبّوبتي في البلد",
+    "tag": "family"
+   },
+   {
+    "w": "ياتو",
+    "lat": "yatu",
+    "m": "which",
+    "ex": "ياتو واحد؟",
+    "tag": "daily"
+   },
+   {
+    "w": "كويس",
+    "lat": "kwayis",
+    "m": "good",
+    "ex": "كلو كويس",
+    "tag": "daily"
+   },
+   {
+    "w": "موية",
+    "lat": "moya",
+    "m": "water",
+    "ex": "كباية موية",
+    "tag": "home"
+   },
+   {
+    "w": "جَبَنة",
+    "lat": "jabana",
+    "m": "coffee and its clay pot",
+    "ex": "نشرب جبنة",
+    "tag": "tricky",
+    "note": "not cheese!"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف الحال؟",
+    "sayLat": "kef el-haal?",
+    "reply": "تمام، الحمد لله",
+    "replyLat": "tamam, el-hamdu lillah",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "مرحب بيك",
+    "sayLat": "marhab bik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "allah ybarik fik",
+    "when": "welcome"
+   },
+   {
+    "say": "تعال افطر معانا",
+    "sayLat": "ta‘aal aftur ma‘aana",
+    "reply": "الله يزيدكم",
+    "replyLat": "allah yzidkum",
+    "when": "inviting to iftar in Ramadan"
+   },
+   {
+    "say": "شكرًا يا زول",
+    "sayLat": "shukran ya zol",
+    "reply": "العفو، ما في عوجة",
+    "replyLat": "el-‘afw, ma fi ‘awja",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجمل ما بشوف عوجة رقبتو",
+    "lat": "ej-jamal ma bishuf ‘ojat ragabtu",
+    "m": "the camel can’t see its own crooked neck"
+   },
+   {
+    "p": "القلم ما بزيل بَلَم",
+    "lat": "el-galam ma bizil balam",
+    "m": "the pen doesn’t cure foolishness"
+   },
+   {
+    "p": "الفي البرّ عوّام",
+    "lat": "el-fil-barr ‘awwaam",
+    "m": "whoever is on the shore is a great swimmer: easy to talk from outside"
+   },
+   {
+    "p": "دُقّ القراف خلّي الجمل يخاف",
+    "lat": "dugg el-guraf khalli ej-jamal ykhaaf",
+    "m": "beat the sack so the camel takes fright: punish one to warn another"
+   }
+  ]
+ }
+}

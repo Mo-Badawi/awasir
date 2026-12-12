@@ -1,0 +1,300 @@
+{
+ "tagline": "Land of a million poets, of mahadra schools and desert tents",
+ "intro": [
+  "Mauritania is a vast country in West Africa on the Atlantic, mostly desert and dunes, with the green banks of the Senegal River in the south. Its capital, Nouakchott, is a young city on the coast.",
+  "Its people, the Shinqitis, are famous for learning: in the mahadra, students memorise the Qur’an and classical texts under the tent and on camelback, and Chinguetti and Ouadane hold centuries-old manuscript libraries. They say every tent has a poet."
+ ],
+ "facts": [
+  {
+   "k": "Popular dish",
+   "v": "Rice with fish (maro w-el-hout)"
+  },
+  {
+   "k": "National drink",
+   "v": "Atay tea in three glasses"
+  },
+  {
+   "k": "Climate",
+   "v": "Hot dry desert, with summer rain in the south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Kediet ej Jill, about 915 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Nouakchott",
+   "desc": "The capital on the Atlantic, with its beach fish market where colourful boats come in."
+  },
+  {
+   "name": "Adrar",
+   "desc": "Plateaus and palms, with Chinguetti, Ouadane and Atar, and the guetna date-harvest season."
+  },
+  {
+   "name": "The river valley",
+   "desc": "The Senegal River bank: rice and vegetable farming, and a mix of peoples and languages."
+  },
+  {
+   "name": "Nouadhibou and the coast",
+   "desc": "The great fishing port, and Banc d’Arguin, where millions of birds winter."
+  }
+ ],
+ "places": [
+  {
+   "name": "The libraries of Chinguetti",
+   "city": "Adrar",
+   "desc": "Stone houses where families have kept manuscripts on law, astronomy and medicine for centuries."
+  },
+  {
+   "name": "Ouadane",
+   "city": "Adrar",
+   "desc": "An old caravan town of stone houses on a rocky cliff."
+  },
+  {
+   "name": "The Richat Structure",
+   "city": "Near Ouadane",
+   "desc": "Huge rock rings about forty kilometres across, called “the Eye of the Sahara”."
+  },
+  {
+   "name": "Banc d’Arguin",
+   "city": "The coast",
+   "desc": "A marine reserve between desert and ocean, where local fishermen net fish alongside dolphins."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammad al-Amin al-Shinqiti",
+   "years": "1325–1393 AH",
+   "desc": "A scholar of the mahadra who taught in the Prophet’s Mosque and wrote the commentary Adwa’ al-Bayan.",
+   "initial": "S"
+  },
+  {
+   "name": "Sidi ‘Abdullah ibn al-Hajj Ibrahim",
+   "years": "12th century AH",
+   "desc": "A scholar from Tichitt who versified Maraqi al-Su‘ud on legal theory, still memorised in the mahadras.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Mauritanian food is simple, from desert and sea: meat, milk and dates, and rice with fish on the coast.",
+ "food": [
+  {
+   "name": "Maro w-el-hout",
+   "region": "The coast and towns",
+   "desc": "Rice cooked in a broth of fish, vegetables and tomato, eaten from a large platter."
+  },
+  {
+   "name": "Le‘ish",
+   "region": "The desert",
+   "desc": "A porridge of millet or wheat flour eaten with milk or stew."
+  },
+  {
+   "name": "Mechoui",
+   "region": "Everywhere",
+   "when": "feasts and guests",
+   "desc": "A whole lamb slowly roasted over embers and eaten by hand."
+  },
+  {
+   "name": "Zrig",
+   "region": "The desert",
+   "when": "hot days",
+   "desc": "Milk mixed with water and sugar, drunk cool in the heat of the day."
+  },
+  {
+   "name": "Adrar dates",
+   "region": "Adrar",
+   "when": "the guetna season",
+   "desc": "Soft dates picked in summer, when families move to the palm groves for weeks."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Atay and the three Js",
+   "body": "Tea is made slowly in three glasses; they say it needs three J’s: jama‘a (company), jarr (taking your time) and jamr (embers)."
+  },
+  {
+   "title": "The mahadra",
+   "body": "A traditional school without walls, where students memorise the Qur’an, Ibn Malik’s Alfiyya and legal texts on a wooden board."
+  },
+  {
+   "title": "The daraa and the melhfa",
+   "body": "Men wear the wide blue or white daraa, and women wrap themselves in the colourful melhfa."
+  },
+  {
+   "title": "The guetna",
+   "body": "In summer families move to the Adrar oases for the date harvest, full of evening talk, poetry and relatives."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Azawan",
+   "desc": "Hassaniya music, played by the iggawen on the tidinit lute and ardin harp in special modes."
+  },
+  {
+   "name": "Leghna",
+   "desc": "Sung Hassaniya poetry, in which poets compete in improvisation."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Poetry",
+   "place": "Everywhere",
+   "desc": "In Standard Arabic and Hassaniya, so much that it is called “land of a million poets”."
+  },
+  {
+   "name": "Memorising texts",
+   "place": "The mahadras",
+   "desc": "Students memorise thousands of verses of grammar and law while still young."
+  },
+  {
+   "name": "Manuscripts",
+   "place": "Chinguetti, Tichitt and Oualata",
+   "desc": "Thousands of old books kept by families in wooden chests."
+  },
+  {
+   "name": "Camels",
+   "place": "The desert",
+   "desc": "The nomad’s companion on the move; its milk is a staple food."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Hassaniya is a Bedouin Arabic dialect very close to Standard Arabic, with Amazigh and African words. Many Mauritanians also speak Pulaar, Soninke and Wolof."
+  ],
+  "variants": [
+   {
+    "name": "Hassaniya",
+    "say": "اشحالك؟ ماني إلا لاباس",
+    "lat": "eshhalak? mani illa labas",
+    "desc": "How are you? and the reply: I am nothing but well."
+   },
+   {
+    "name": "The river valley",
+    "say": "السلام عليكم",
+    "lat": "as-salamu ‘alaykum",
+    "desc": "Arabic mixes here with Pulaar, Soninke and Wolof."
+   }
+  ],
+  "funFact": "In the mahadras children memorise Ibn Malik’s Alfiyya on grammar, about a thousand lines of verse!",
+  "words": [
+   {
+    "w": "اشحالك",
+    "lat": "eshhalak",
+    "m": "how are you",
+    "ex": "اشحالك واشحال أهلك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "لاباس",
+    "lat": "labas",
+    "m": "fine",
+    "ex": "ماني إلا لاباس",
+    "tag": "daily"
+   },
+   {
+    "w": "أتاي",
+    "lat": "atay",
+    "m": "tea",
+    "ex": "نشربو أتاي",
+    "tag": "food"
+   },
+   {
+    "w": "مارو",
+    "lat": "maro",
+    "m": "rice",
+    "ex": "مارو والحوت",
+    "tag": "food"
+   },
+   {
+    "w": "الحوت",
+    "lat": "el-hout",
+    "m": "fish",
+    "ex": "الحوت اليوم طري",
+    "tag": "tricky",
+    "note": "in Standard Arabic it means whale; here any fish"
+   },
+   {
+    "w": "لخيمة",
+    "lat": "lekhayma",
+    "m": "tent, home",
+    "ex": "تعال للخيمة",
+    "tag": "home"
+   },
+   {
+    "w": "الدرّاعة",
+    "lat": "ed-darra‘a",
+    "m": "men’s wide robe",
+    "ex": "لبس دراعته الزرقاء",
+    "tag": "daily"
+   },
+   {
+    "w": "الملحفة",
+    "lat": "el-melhfa",
+    "m": "women’s wrap",
+    "ex": "ملحفة ملوّنة",
+    "tag": "daily"
+   },
+   {
+    "w": "المحظرة",
+    "lat": "el-mahdhra",
+    "m": "traditional school",
+    "ex": "قرا في المحظرة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "good, nice",
+    "ex": "الكلام زين",
+    "tag": "daily"
+   },
+   {
+    "w": "گال",
+    "lat": "gaal",
+    "m": "said",
+    "ex": "گال لي يجي",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم، اشحالك؟",
+    "sayLat": "salamu ‘alaykum, eshhalak?",
+    "reply": "لاباس، ماني إلا لاباس",
+    "replyLat": "labas, mani illa labas",
+    "when": "greeting and asking how someone is"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhba",
+    "reply": "مرحبا بيك",
+    "replyLat": "marhba bik",
+    "when": "welcome"
+   },
+   {
+    "say": "اشحال الأهل؟",
+    "sayLat": "eshhal el-ahl?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labas, el-hamdulillah",
+    "when": "asking after the family; greetings go on with many questions"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الكأس الأول مرّ كالحياة، والثاني حلو كالحب، والثالث لطيف كالموت",
+    "lat": "el-kass el-awwal murr kal-haya, wath-thani hlu kal-hubb, wath-thalith latif kal-mawt",
+    "m": "a desert saying about the three glasses of tea"
+   },
+   {
+    "p": "من جدّ وجد",
+    "lat": "man jadda wajad",
+    "m": "repeated by mahadra students: whoever strives, attains"
+   },
+   {
+    "p": "العلم في الصدور لا في السطور",
+    "lat": "el-‘ilm fis-sudur la fis-sutur",
+    "m": "knowledge lives in hearts, not on lines of text"
+   }
+  ]
+ }
+}

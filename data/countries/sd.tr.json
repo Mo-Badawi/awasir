@@ -1,0 +1,340 @@
+{
+ "tagline": "İki Nil’in yurdu; halkı iyilik ve cömertlikte darbımesel",
+ "intro": [
+  "Hartum’da Habeşistan’dan gelen Mavi Nil ile göllerden gelen Beyaz Nil buluşur ve tek bir Nil olarak kuzeye akar. Sudan; çölü, savanı, Darfur dağlarını ve Kızıldeniz kıyısını birleştiren geniş bir ülkedir.",
+  "Kuş ve Meroe krallıkları burada kuruldu; Mısır’dakinden daha çok piramit bıraktılar. Sudanlılar cömertlikleri, iyilikleri ve halvelerde Kur’an ezberlemeleriyle bilinir; Araplar için her Sudanlı iyi bir “zol”dur."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Asida ve mullah yahnili kisra"
+  },
+  {
+   "k": "Doğal simge",
+   "v": "Arap zamkı veren haşab akasyası"
+  },
+  {
+   "k": "İklim",
+   "v": "Kuzeyde çöl, güneyde yaz yağışlı savan"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Darfur’da Cebel Merre, yaklaşık 3.042 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Üçlü başkent",
+   "desc": "Nillerin buluştuğu yerde, her biri kendine özgü Hartum, Bahri ve Ümmü Derman."
+  },
+  {
+   "name": "Kuzey ve Nubya",
+   "desc": "Nil kıyısında hurma köyleri, piramitler ve renkli Nubya evleri."
+  },
+  {
+   "name": "Cezire",
+   "desc": "İki Nil arasında kanallarla sulanan ova; en büyük pamuk ve buğday projeleri buradadır."
+  },
+  {
+   "name": "Kordofan ve Darfur",
+   "desc": "Geniş batı: savan, baobab ağaçları ve deve, sığır çobanları."
+  },
+  {
+   "name": "Doğu",
+   "desc": "Kızıldeniz kıyısında Port Sudan ve Sevakin; Beja halkının Kızıldeniz dağları."
+  }
+ ],
+ "places": [
+  {
+   "name": "Mukren",
+   "city": "Hartum",
+   "desc": "Nillerin birleştiği yer; mavi ve beyaz suların yan yana aktığını görürsünüz."
+  },
+  {
+   "name": "Meroe piramitleri",
+   "city": "Nil Nehri eyaleti",
+   "desc": "Kızıl kumlar üzerinde onlarca küçük, sivri piramit."
+  },
+  {
+   "name": "Cebel Berkel",
+   "city": "Kerime",
+   "desc": "Kuşilerin kutsal saydığı yalnız dağ; eteğinde tapınaklar ve piramitler."
+  },
+  {
+   "name": "Sevakin",
+   "city": "Kızıldeniz",
+   "desc": "Mekke’ye giden hacıların limanı olan mercan adası; evleri mercan taşındandır."
+  }
+ ],
+ "people": [
+  {
+   "name": "Tayyib Salih",
+   "years": "1929–2009",
+   "desc": "“Arap romanının dehası”; Kuzeye Göç Mevsimi’nin yazarı.",
+   "initial": "T"
+  },
+  {
+   "name": "Abdullah et-Tayyib",
+   "years": "1921–2003",
+   "desc": "Dilbilimci ve edip; herkes anlasın diye Kur’an’ın tamamını radyoda Sudan lehçesiyle tefsir etti.",
+   "initial": "A"
+  },
+  {
+   "name": "Muhammed Verdi",
+   "years": "1932–2012",
+   "desc": "Arapça ve Nubyaca söyleyen Nubyalı sanatçı; “Afrika’nın birinci sanatçısı” denildi.",
+   "initial": "V"
+  }
+ ],
+ "foodIntro": "Sudan yemeği sade ve ortaktır: yerde tek bir tepsi ve oradan geçen herkes davetlidir.",
+ "food": [
+  {
+   "name": "Asida",
+   "region": "Tüm Sudan",
+   "desc": "Kubbe biçimli pişmiş darı hamuru; çevresine takliye ya da nuaymiye yahnisi dökülür."
+  },
+  {
+   "name": "Kisra",
+   "region": "Orta ve kuzey",
+   "desc": "Mayalanmış darıdan saçta pişen kâğıt inceliğinde ekmek; yahniyle yenir."
+  },
+  {
+   "name": "Ful",
+   "region": "Şehirler",
+   "when": "kahvaltı",
+   "desc": "Yağ, beyaz peynir ve acı biberli bakla; tek kaptan birlikte yenir."
+  },
+  {
+   "name": "Helv mur",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Filizlenmiş darı ve baharattan Ramazan içeceği; adı gibi hem tatlı hem acı."
+  },
+  {
+   "name": "Gurrasa",
+   "region": "Kuzey",
+   "desc": "Kalın buğday ekmeği; parçalanıp yahniye ya da sade yağ ve şekere batırılır."
+  },
+  {
+   "name": "Cebene kahvesi",
+   "region": "Doğu ve tüm Sudan",
+   "desc": "“Cebene” denen toprak cezvede zencefille kaynatılan kahve; küçük fincanlara dökülür."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Sokakta iftar",
+   "body": "Ramazan’da mahalle erkekleri sokağa hasır serer ve geçen herkesi iftara durdurur; hiçbir yabancı iftarını yalnız açmaz."
+  },
+  {
+   "title": "Cirtik",
+   "body": "Eski bir düğün âdeti: gelin ve damat ipek ve altınlarla bir angarib üzerinde oturur, üzerlerine koku serpilir."
+  },
+  {
+   "title": "Nefir",
+   "body": "Birinin ev yapımına ya da hasada ihtiyacı olduğunda bütün köy yardıma koşar."
+  },
+  {
+   "title": "Halve",
+   "body": "Çocukların ayetleri tahta levhalara mürekkeple yazıp ezberlediği geleneksel Kur’an okulları."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Hakibe şarkıları",
+   "desc": "20. yüzyıl başından, ince sözlü ve sakin ritimli Sudan şarkıları."
+  },
+  {
+   "name": "Medih",
+   "desc": "Tef eşliğinde Peygamber’i ﷺ öven ilahiler; gecelerde ve özel günlerde dinlenir."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Arap zamkı",
+   "place": "Kordofan",
+   "desc": "Sudan dünyanın en büyük üreticisidir; tatlılara, içeceklere ve ilaçlara girer."
+  },
+  {
+   "name": "Sudan tobu",
+   "place": "Tüm Sudan",
+   "desc": "Kadınların sarındığı uzun renkli kumaş; her vesileye ayrı renk."
+  },
+  {
+   "name": "İyilik ve cömertlik",
+   "place": "Her yer",
+   "desc": "Sudanlı son lokmasını yabancıyla paylaşır, sakin ve nazik davranır."
+  },
+  {
+   "name": "Yer fıstığı",
+   "place": "Kordofan ve Darfur",
+   "desc": "Pek çok Arap, Sudan’da bolca yetiştiği için yer fıstığına “Sudan fulu” der."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Sudan Arapçası açıktır ve pek çok kelimede fasihe yakındır; kaf “g” olur, ezgisi sakindir. Birçok Sudanlı Arapçanın yanında Nubyaca ve Beja dili gibi başka diller de konuşur."
+  ],
+  "variants": [
+   {
+    "name": "Orta bölge ve Hartum",
+    "say": "إنت كويس؟ داير شنو؟",
+    "lat": "inta kwayis? daayir shinu?",
+    "desc": "“Daayir” istemek, “şinu” ne demektir."
+   },
+   {
+    "name": "Nubya kuzeyi",
+    "say": "أهلًا بيك يا زول",
+    "lat": "ahlan bik ya zol",
+    "desc": "Pek çoğu evde Nubyaca, dışarıda Arapça konuşur."
+   }
+  ],
+  "funFact": "“Zol” kişi anlamında eski fasih bir kelimedir; Araplar her Sudanlıya “zol” der, o da size “ya zol” diye seslenir.",
+  "words": [
+   {
+    "w": "زول",
+    "lat": "zol",
+    "m": "kişi, adam",
+    "ex": "ده زول طيب",
+    "tag": "daily"
+   },
+   {
+    "w": "داير",
+    "lat": "daayir",
+    "m": "istiyorum",
+    "ex": "داير موية",
+    "tag": "daily"
+   },
+   {
+    "w": "هسّي",
+    "lat": "hassi",
+    "m": "şimdi",
+    "ex": "جاي هسّي",
+    "tag": "daily"
+   },
+   {
+    "w": "سمح",
+    "lat": "samih",
+    "m": "güzel, hoş",
+    "ex": "الكلام ده سمح",
+    "tag": "feelings"
+   },
+   {
+    "w": "شديد",
+    "lat": "shadid",
+    "m": "çok",
+    "ex": "سمح شديد",
+    "tag": "daily"
+   },
+   {
+    "w": "عديل",
+    "lat": "‘adil",
+    "m": "dümdüz, tam",
+    "ex": "امشي عديل",
+    "tag": "daily"
+   },
+   {
+    "w": "ساي",
+    "lat": "saay",
+    "m": "sadece, öylesine",
+    "ex": "قاعد ساي",
+    "tag": "daily"
+   },
+   {
+    "w": "قروش",
+    "lat": "gurush",
+    "m": "para",
+    "ex": "ما عندي قروش",
+    "tag": "daily"
+   },
+   {
+    "w": "حبّوبة",
+    "lat": "habbooba",
+    "m": "nine",
+    "ex": "حبّوبتي في البلد",
+    "tag": "family"
+   },
+   {
+    "w": "ياتو",
+    "lat": "yatu",
+    "m": "hangi",
+    "ex": "ياتو واحد؟",
+    "tag": "daily"
+   },
+   {
+    "w": "كويس",
+    "lat": "kwayis",
+    "m": "iyi",
+    "ex": "كلو كويس",
+    "tag": "daily"
+   },
+   {
+    "w": "موية",
+    "lat": "moya",
+    "m": "su",
+    "ex": "كباية موية",
+    "tag": "home"
+   },
+   {
+    "w": "جَبَنة",
+    "lat": "jabana",
+    "m": "kahve ve cezvesi",
+    "ex": "نشرب جبنة",
+    "tag": "tricky",
+    "note": "peynir değil!"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف الحال؟",
+    "sayLat": "kef el-haal?",
+    "reply": "تمام، الحمد لله",
+    "replyLat": "tamam, el-hamdu lillah",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "مرحب بيك",
+    "sayLat": "marhab bik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "allah ybarik fik",
+    "when": "karşılama"
+   },
+   {
+    "say": "تعال افطر معانا",
+    "sayLat": "ta‘aal aftur ma‘aana",
+    "reply": "الله يزيدكم",
+    "replyLat": "allah yzidkum",
+    "when": "Ramazan’da iftara davet"
+   },
+   {
+    "say": "شكرًا يا زول",
+    "sayLat": "shukran ya zol",
+    "reply": "العفو، ما في عوجة",
+    "replyLat": "el-‘afw, ma fi ‘awja",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجمل ما بشوف عوجة رقبتو",
+    "lat": "ej-jamal ma bishuf ‘ojat ragabtu",
+    "m": "deve kendi eğri boynunu görmez"
+   },
+   {
+    "p": "القلم ما بزيل بَلَم",
+    "lat": "el-galam ma bizil balam",
+    "m": "kalem ahmaklığı gidermez"
+   },
+   {
+    "p": "الفي البرّ عوّام",
+    "lat": "el-fil-barr ‘awwaam",
+    "m": "kıyıdaki herkes yüzücüdür"
+   },
+   {
+    "p": "دُقّ القراف خلّي الجمل يخاف",
+    "lat": "dugg el-guraf khalli ej-jamal ykhaaf",
+    "m": "çuvalı döv ki deve korksun"
+   }
+  ]
+ }
+}
