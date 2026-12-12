@@ -1,0 +1,349 @@
+{
+ "tagline": "Petra ve Vadi Rum’un yurdu, cömertliğin ve mansafın evi",
+ "intro": [
+  "Ürdün; Filistin, Suriye, Irak ve Suudi Arabistan arasında küçük bir ülkedir. Kuzeyin yeşil tepelerini, Ürdün Vadisi’ni ve güneyin kızıl çölünü bir araya getirir; güneyde Kızıldeniz’deki Akabe Körfezi’nde biter.",
+  "Mute Savaşı bu topraklarda yaşandı; Cafer bin Ebi Talib, Zeyd bin Harise, Abdullah bin Revaha ve Ebu Ubeyde bin Cerrah gibi değerli sahabelerin makamları buradadır. Ürdünlüler cömertlik ve mertlikleriyle bilinir; yiğit adama “neşmi” derler."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Mansaf"
+  },
+  {
+   "k": "Simge çiçek",
+   "v": "Kara süsen"
+  },
+  {
+   "k": "İklim",
+   "v": "Kuzeyde Akdeniz, doğu ve güneyde çöl iklimi"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Ümmü’d-Dami Dağı, yaklaşık 1.854 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Kuzey",
+   "desc": "İrbid, Aclun ve Ceraş: meşe ve zeytin ormanları, Roma kalıntıları ve en çok yağış."
+  },
+  {
+   "name": "Orta bölge",
+   "desc": "Yedi tepe üzerindeki Amman, sarı taş evleriyle Salt ve mozaikler şehri Medeba."
+  },
+  {
+   "name": "Güney",
+   "desc": "Kerek ve kalesi, Tafile ve Maan, Petra ve Vadi Rum, Kızıldeniz kıyısında Akabe."
+  },
+  {
+   "name": "Vadi ve bozkır",
+   "desc": "Deniz seviyesinin altındaki sebze ambarı Ürdün Vadisi ve develerin, çöl köşklerinin doğu bozkırı."
+  }
+ ],
+ "places": [
+  {
+   "name": "Petra",
+   "city": "Maan",
+   "desc": "Pembe kayalara oyulmuş Nebati şehri; Sik denen dar bir boğazdan girilir ve Hazine binasına ulaşılır."
+  },
+  {
+   "name": "Vadi Rum",
+   "city": "Akabe",
+   "desc": "Kızıl kumlar ve yüksek dağlardan oluşan “Ay Vadisi”; ziyaretçiler Bedevi kamplarında konaklar."
+  },
+  {
+   "name": "Ceraş",
+   "city": "Ceraş",
+   "desc": "En iyi korunmuş Roma şehirlerinden biri: uzun sütunlu cadde, iki tiyatro ve oval meydan."
+  },
+  {
+   "name": "Mute’deki sahabe makamları",
+   "city": "Kerek",
+   "desc": "Mezar el-Cenubi’de Mute ordusunun komutanları Cafer et-Tayyar, Zeyd bin Harise ve Abdullah bin Revaha yatar."
+  }
+ ],
+ "people": [
+  {
+   "name": "Cafer bin Ebi Talib",
+   "years": "h. 8’de şehit",
+   "desc": "Peygamber’in ﷺ amcaoğlu; Mute’de Müslümanlara komuta edip şehit düştü, “iki kanatlı” anlamında et-Tayyar denildi.",
+   "initial": "C"
+  },
+  {
+   "name": "Arar (Mustafa Vehbi et-Tell)",
+   "years": "1899–1949",
+   "desc": "Ürdün’ün şairi; İrbid’i, insanlarını ve sade halkı onlara yakın bir dille yazdı.",
+   "initial": "A"
+  },
+  {
+   "name": "Teysir es-Sebul",
+   "years": "1939–1973",
+   "desc": "Tafileli yazar; “Bugünden İtibaren Sen” romanı Ürdün edebiyatının dönüm noktalarındandır.",
+   "initial": "T"
+  }
+ ],
+ "foodIntro": "Ürdün mutfağı hem Bedevi hem köylüdür: et, yoğurt, ince ekmek ve herkesin birlikte yediği büyük bir tepsi.",
+ "food": [
+  {
+   "name": "Mansaf",
+   "region": "Kerek, Salt ve her yer",
+   "when": "düğünler ve ziyafetler",
+   "desc": "Cemid yoğurdunda pişen kuzu eti; büyük bir tepside pilav ve şirak ekmeği üzerinde, badem ve çam fıstığıyla sunulur."
+  },
+  {
+   "name": "Zarb",
+   "region": "Vadi Rum ve güney Bedevileri",
+   "desc": "Et ve sebzeler tepsilerde kum altındaki bir çukurda közlerin üstünde saatlerce pişer, yumuşak ve isli çıkar."
+  },
+  {
+   "name": "Raşuf",
+   "region": "Kuzey",
+   "when": "kış geceleri",
+   "desc": "Mercimek, bulgur ve cemidden yapılan, köy evlerini soğukta ısıtan koyu bir çorba."
+  },
+  {
+   "name": "Maklube",
+   "region": "Şehirler ve köyler",
+   "when": "cuma günleri",
+   "desc": "Pirinç, tavuk ve kızarmış patlıcan ya da karnabahar tek tencerede pişer, herkesin önünde tabağa ters çevrilir."
+  },
+  {
+   "name": "Sade Arap kahvesi",
+   "region": "Bozkır ve her ev",
+   "desc": "Kakuleli acı kahve küçük fincana azar azar dökülür ve sağ elle önce misafire sunulur."
+  },
+  {
+   "name": "Künefe",
+   "region": "Amman ve İrbid",
+   "desc": "Çıtır hamur ve şerbet altında beyaz peynir; şehir merkezindeki tatlıcılarda sıcak yenir."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Cahe",
+   "body": "Genç evlenmek istediğinde ailesinin büyüklerinden bir heyet kızın evine gider ve isteklerine evet denmeden kahveyi içmezler."
+  },
+  {
+   "title": "Fincanı sallamak",
+   "body": "Misafir fincanı uzattıkça ev sahibi doldurur; yeter demek için misafir fincanı hafifçe sallar."
+  },
+  {
+   "title": "Avne",
+   "body": "Hasatta, zeytin toplamada ya da ev yapımında komşular karşılıksız yardımlaşmak için toplanır."
+  },
+  {
+   "title": "Kırmızı puşi",
+   "body": "Erkeklerin özel günlerde taktığı kırmızı-beyaz desenli başörtüsü; bir Ürdün simgesidir."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Dahiyye",
+   "desc": "Erkeklerin sıraya dizilip el çırparak doğaçlama yapan bir şairin ardından “dahhi dahhi” diye tekrarladığı Bedevi dansı."
+  },
+  {
+   "name": "Hiceyni",
+   "desc": "Deve türküsü: devenin adımlarına uyan yavaş bir ezgi; çöl yolcuları söyler."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Lut Gölü",
+   "place": "Vadi",
+   "desc": "Karadaki en alçak nokta; suyu o kadar tuzludur ki yüzmeden su üstünde kalırsınız."
+  },
+  {
+   "name": "Kerek cemidi",
+   "place": "Kerek",
+   "desc": "Top şeklinde kurutulmuş yoğurt; mansaf sosu için eritilir."
+  },
+  {
+   "name": "Mecul hurması",
+   "place": "Ürdün Vadisi",
+   "desc": "Vadinin en bilinen ürünlerinden iri, yumuşak ve tatlı hurma."
+  },
+  {
+   "name": "Şişede renkli kum",
+   "place": "Petra ve Akabe",
+   "desc": "Şişe içinde renkli kumla çizilmiş develer ve hurma ağaçları; her ziyaretçinin hediyesi."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Ürdün lehçesi Filistin’e yakın bir Şam lehçesidir. Şehir ağzı ile köy ve Bedevi ağzı olmak üzere iki belirgin rengi vardır; aralarındaki en bilinen fark kaf harfinin söylenişidir."
+  ],
+  "variants": [
+   {
+    "name": "Köy ve bozkır",
+    "say": "ݢَلْبي",
+    "lat": "galbi",
+    "desc": "Kaf sert g gibi söylenir: kalbi “galbi”, kale “gal” olur."
+   },
+   {
+    "name": "Amman ve şehirler",
+    "say": "ألبي",
+    "lat": "albi",
+    "desc": "Amman’da birçok kişi kafı Şam’daki gibi hemzeye çevirir: “albi”, “aal”."
+   }
+  ],
+  "funFact": "“Neşmi” her Ürdünlü için kullanılır olmuştur; millî futbol takımının lakabı bile “en-Neşama”dır.",
+  "words": [
+   {
+    "w": "هسّا",
+    "lat": "hassa",
+    "m": "şimdi",
+    "ex": "هسّا بجيك",
+    "tag": "daily"
+   },
+   {
+    "w": "إشي",
+    "lat": "ishi",
+    "m": "bir şey",
+    "ex": "بدك إشي من السوق؟",
+    "tag": "daily"
+   },
+   {
+    "w": "نشمي",
+    "lat": "nashmi",
+    "m": "yiğit, mert adam",
+    "ex": "والله إنك نشمي",
+    "tag": "feelings"
+   },
+   {
+    "w": "زلمة",
+    "lat": "zalameh",
+    "m": "adam",
+    "ex": "هاظ زلمة محترم",
+    "tag": "daily"
+   },
+   {
+    "w": "منيح",
+    "lat": "mnih",
+    "m": "iyi",
+    "ex": "كلّه منيح الحمد لله",
+    "tag": "daily"
+   },
+   {
+    "w": "عاد",
+    "lat": "‘aad",
+    "m": "artık, yeter (vurgu için)",
+    "ex": "خلص عاد!",
+    "tag": "daily"
+   },
+   {
+    "w": "طفران",
+    "lat": "tafran",
+    "m": "meteliksiz",
+    "ex": "أنا طفران آخر الشهر",
+    "tag": "feelings"
+   },
+   {
+    "w": "بِزِر",
+    "lat": "bizer",
+    "m": "küçük çocuk",
+    "ex": "لسّاته بزر",
+    "tag": "family"
+   },
+   {
+    "w": "ستّي",
+    "lat": "sitti",
+    "m": "babaannem, anneannem",
+    "ex": "ستّي بتعمل أطيب منسف",
+    "tag": "family"
+   },
+   {
+    "w": "سيدي",
+    "lat": "sidi",
+    "m": "dedem",
+    "ex": "سيدي ساكن بالكرك",
+    "tag": "family"
+   },
+   {
+    "w": "كاسة",
+    "lat": "kaaseh",
+    "m": "bardak",
+    "ex": "عطيني كاسة مي",
+    "tag": "home"
+   },
+   {
+    "w": "سِدِر",
+    "lat": "sidir",
+    "m": "büyük mansaf tepsisi",
+    "ex": "حطّوا السدر بالنص",
+    "tag": "food"
+   },
+   {
+    "w": "زاكي",
+    "lat": "zaaki",
+    "m": "lezzetli",
+    "ex": "المنسف اليوم زاكي",
+    "tag": "food"
+   },
+   {
+    "w": "وَلَك",
+    "lat": "walak",
+    "m": "arkadaşlar arasında kaba bir “hey sen”",
+    "ex": "ولك وين كنت؟",
+    "tag": "tricky",
+    "note": "tanımadığına söyleme"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "يعطيك العافية",
+    "sayLat": "ya‘tik el-‘afyeh",
+    "reply": "الله يعافيك",
+    "replyLat": "allah y‘afik",
+    "when": "çalışana ya da işten dönene"
+   },
+   {
+    "say": "هلا والله",
+    "sayLat": "hala wallah",
+    "reply": "هلا فيك",
+    "replyLat": "hala fik",
+    "when": "sıcak bir karşılama"
+   },
+   {
+    "say": "كيف الحال؟",
+    "sayLat": "kif el-haal?",
+    "reply": "الحمد لله، تمام",
+    "replyLat": "el-hamdillah, tamam",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "صحتين",
+    "sayLat": "sahtein",
+    "reply": "على قلبك",
+    "replyLat": "‘ala galbak",
+    "when": "yemekten sonra"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما بعرف الصقر بشويه",
+    "lat": "illi ma bya‘rif es-sager bishwih",
+    "m": "şahinin değerini bilmeyen onu ızgara yapar: değer bilmeyen kıymetliyi harcar"
+   },
+   {
+    "p": "مدّ إجريك على قدّ لحافك",
+    "lat": "midd ijreik ‘ala gadd lhafak",
+    "m": "ayağını yorganına göre uzat"
+   },
+   {
+    "p": "العين ما بتعلى على الحاجب",
+    "lat": "el-‘ein ma bti‘la ‘al-hajeb",
+    "m": "göz kaşın üstüne çıkmaz: büyüğe saygı"
+   },
+   {
+    "p": "طبّ الجرّة على تمّها بتطلع البنت لأمّها",
+    "lat": "tubb ej-jarra ‘ala timmha btitla‘ el-bint la-immha",
+    "m": "testiyi ağzı üstüne çevir, kız anasına çeker"
+   },
+   {
+    "p": "الصيت ولا الغنى",
+    "lat": "es-seit wala el-ghina",
+    "m": "iyi nam zenginlikten iyidir"
+   }
+  ]
+ }
+}

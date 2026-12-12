@@ -340,8 +340,7 @@ export async function render(el, [param] = [], opts = {}) {
   async function openSheet(c, m) {
     const name = pick(c.n);
     const basics = [
-      m?.capital && [t('capital'), pick(m.capital)],
-      c.a && [t('area'), t('areaValue', { n: num(Math.round(c.a)) })],
+      ...(m?.stats ? statRows(m, { full: false }) : [m?.capital && [t('capital'), pick(m.capital)], c.a && [t('area'), t('areaValue', { n: num(Math.round(c.a)) })]]),
       c.r && [t('continent'), t('region' + c.r)],
       members[c.id] && [t('membersHere'), num(members[c.id])],
     ].filter(Boolean);

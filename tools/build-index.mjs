@@ -1,8 +1,10 @@
-// يولّد data/countries.json: فهرس البلدان (الاسم والعاصمة واللون المميز) بثلاث لغات.
+// يولّد data/countries.json: فهرس البلدان (الاسم والعاصمة واللون المميز والأرقام) بثلاث لغات.
+// البلد «جاهز» إن وُجدت بطاقته data/countries/<رمز>.json، وشعاره (tagline) يُقرأ من بطاقته بلغاتها الثلاث.
 // صور الأعلام في assets/flags من مكتبة flag-icons (رخصة MIT)، ويحدّثها: node build-index.mjs --flags
 // التشغيل: node build-index.mjs
 import { writeFileSync, copyFileSync, readFileSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { STATS } from './stats.mjs';
 
 // ينسخ أعلام كل بلدان الخريطة (نسبة ٤:٣) من الحزمة إلى assets/flags
 function copyFlags() {
@@ -16,7 +18,7 @@ function copyFlags() {
   }
 }
 const list=[
- {code:'PS',name:'فلسطين',ready:true,accent:'#CE1126',motif:'tatreez',tagline:'أرض الزيتون والبرتقال، ومسرى النبي ﷺ'},
+ {code:'PS',name:'فلسطين',accent:'#CE1126',motif:'tatreez'},
  {code:'JO',name:'الأردن',accent:'#CE1126'},
  {code:'SY',name:'سوريا',accent:'#007A3D'},
  {code:'LB',name:'لبنان',accent:'#00A651'},
@@ -36,6 +38,8 @@ const list=[
  {code:'BH',name:'البحرين',accent:'#CE1126'},
  {code:'OM',name:'عُمان',accent:'#DB161B'},
  {code:'SO',name:'الصومال',accent:'#4189DD'},
+ {code:'DJ',name:'جيبوتي',accent:'#12AD2B'},
+ {code:'KM',name:'جزر القمر',accent:'#3A75C4'},
  {code:'TR',name:'تركيا',accent:'#E30A17'},
  {code:'PK',name:'باكستان',accent:'#01411C'},
  {code:'ID',name:'إندونيسيا',accent:'#CE1126'},
@@ -65,6 +69,8 @@ const I18N = {
   BH: ['Bahrain', 'Bahreyn', 'المنامة', 'Manama', 'Manama'],
   OM: ['Oman', 'Umman', 'مسقط', 'Muscat', 'Maskat'],
   SO: ['Somalia', 'Somali', 'مقديشو', 'Mogadishu', 'Mogadişu'],
+  DJ: ['Djibouti', 'Cibuti', 'جيبوتي', 'Djibouti', 'Cibuti'],
+  KM: ['Comoros', 'Komorlar', 'موروني', 'Moroni', 'Moroni'],
   TR: ['Türkiye', 'Türkiye', 'أنقرة', 'Ankara', 'Ankara'],
   PK: ['Pakistan', 'Pakistan', 'إسلام آباد', 'Islamabad', 'İslamabad'],
   ID: ['Indonesia', 'Endonezya', 'جاكرتا', 'Jakarta', 'Cakarta'],
@@ -72,14 +78,20 @@ const I18N = {
   AZ: ['Azerbaijan', 'Azerbaycan', 'باكو', 'Baku', 'Bakü'],
   BA: ['Bosnia and Herzegovina', 'Bosna-Hersek', 'سراييفو', 'Sarajevo', 'Saraybosna'],
 };
-const TAGLINES = {
-  PS: { en: 'Land of olives and oranges, and the destination of the Prophet’s ﷺ Night Journey', tr: 'Zeytinin ve portakalın yurdu, Peygamber’in ﷺ İsra yolculuğunun durağı' },
+const card = (code, l) => {
+  const f = new URL(`../data/countries/${code.toLowerCase()}${l === 'ar' ? '' : '.' + l}.json`, import.meta.url);
+  return existsSync(f) ? JSON.parse(readFileSync(f)) : null;
 };
 for (const c of list) {
   const [en, tr, cap, capEn, capTr] = I18N[c.code];
   c.name = { ar: c.name, en, tr };
   c.capital = { ar: cap, en: capEn, tr: capTr };
-  if (c.tagline) c.tagline = { ar: c.tagline, ...TAGLINES[c.code] };
+  const ar = card(c.code, 'ar');
+  if (ar) {
+    c.ready = true;
+    c.tagline = Object.fromEntries(['ar', 'en', 'tr'].map(l => [l, (card(c.code, l) || ar).tagline || ar.tagline]));
+  }
+  if (STATS[c.code]) c.stats = STATS[c.code];
 }
 if (process.argv.includes('--flags')) copyFlags();
 writeFileSync(new URL('../data/countries.json', import.meta.url), JSON.stringify(list,null,0).replace(/\},\{"code"/g,'},\n{"code"'));

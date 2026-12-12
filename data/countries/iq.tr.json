@@ -1,0 +1,360 @@
+{
+ "tagline": "Mezopotamya; Dicle, Fırat ve hurmanın diyarı",
+ "intro": [
+  "Irak iki nehir arasındaki topraktır: Dicle ve Fırat kuzeyden akar ve Basra yakınında Şattülarap’ta birleşir. Sümer, Babil ve Asur burada doğdu; sonra Bağdat Abbâsî başkenti ve dünyanın ilim merkezi oldu.",
+  "Bağdat’ta Beytü’l-Hikme vardı; Arap dilbilgisi Basra ve Kûfe’de doğdu; büyük imamlar ve âlimler Irak’ta yaşadı. Kuzeydeki Kürdistan dağlarından güneyin bataklıklarına kadar Irak pek çok halkı ve manzarayı bir araya getirir."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Mesguf, ızgara sazan"
+  },
+  {
+   "k": "Simge ağaç",
+   "v": "Hurma ağacı"
+  },
+  {
+   "k": "İklim",
+   "v": "Çok sıcak kuru yazlar, ılık kışlar, kuzey dağlarında kar"
+  },
+  {
+   "k": "İki nehir",
+   "v": "Dicle ve Fırat, Şattülarap’ta birleşir"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Bağdat",
+   "desc": "Dicle’nin iki yakasındaki başkent, Rusafa ve Kerh; köprüleri ve Mütenebbi Caddesi."
+  },
+  {
+   "name": "Kuzey",
+   "desc": "Dicle üzerindeki “iki baharın anası” Musul; yeşil dağlar ve şelaleler arasında Erbil, Süleymaniye ve Duhok."
+  },
+  {
+   "name": "Orta Fırat",
+   "desc": "Hille ve Babil kalıntıları; Fırat boyunca pirinç tarlaları ve hurmalıklar."
+  },
+  {
+   "name": "Güney ve bataklıklar",
+   "desc": "Basra ve Şattülarap, Nasıriye ve Amare; manda ve meşhuf kayıklarıyla sazlık bataklıklar."
+  },
+  {
+   "name": "Enbar ve batı çölü",
+   "desc": "Fırat kıyısında Ramadi, Felluce ve Hit; Şam sınırına uzanan geniş çöl."
+  }
+ ],
+ "places": [
+  {
+   "name": "Mütenebbi Caddesi",
+   "city": "Bağdat",
+   "desc": "Her cuma sabahı okur ve şairlerle dolan eski kitap çarşısı; sonunda Şabender kahvesi."
+  },
+  {
+   "name": "Müstansıriye Medresesi",
+   "city": "Bağdat",
+   "desc": "Yaklaşık sekiz asır önce Halife Müstansır’ın yaptırdığı, dünyanın en eski üniversitelerinden biri."
+  },
+  {
+   "name": "Samarra Malviyesi",
+   "city": "Samarra",
+   "desc": "Dışarıdan çıkılan dev sarmal minare; Abbâsîler yaptırdı."
+  },
+  {
+   "name": "Erbil Kalesi",
+   "city": "Erbil",
+   "desc": "Şehrin kalbinde binlerce yıldır yerleşik bir höyük; çevresi eski evlerle çevrili."
+  }
+ ],
+ "people": [
+  {
+   "name": "İbnü’l-Heysem",
+   "years": "h. y. 354–430",
+   "desc": "Basralı bilgin; Kitabü’l-Menâzır eseri optiği ve deneysel bilimi temellendirdi.",
+   "initial": "H"
+  },
+  {
+   "name": "Câhiz",
+   "years": "h. 159–255",
+   "desc": "Basra’nın edibi; el-Beyân ve’t-Tebyîn, Hayvanlar Kitabı ve esprili Cimriler Kitabı’nın yazarı.",
+   "initial": "C"
+  },
+  {
+   "name": "İmam Ebû Hanîfe",
+   "years": "h. 80–150",
+   "desc": "Kûfe ve Bağdat fakihi; dört mezhepten biri ona nispet edilir.",
+   "initial": "H"
+  },
+  {
+   "name": "Bedr Şakir es-Seyyab",
+   "years": "1926–1964",
+   "desc": "Basra yakınındaki Ceykurlu şair; serbest şiirin öncülerinden, “Yağmur Şarkısı” ile ünlü.",
+   "initial": "S"
+  }
+ ],
+ "foodIntro": "Irak mutfağı cömerttir: pirinç (timman) ve yahniler, tandır ekmeği, Dicle balığı ve gün boyu istikan bardaklarında çay.",
+ "food": [
+  {
+   "name": "Mesguf",
+   "region": "Dicle kıyısında Bağdat",
+   "desc": "Sazan ortadan açılıp odun ateşinin çevresinde dik durarak pişirilir; ekmek, domates ve soğanla yenir."
+  },
+  {
+   "name": "Dolma",
+   "region": "Tüm Irak",
+   "when": "cuma günleri",
+   "desc": "Pirinç ve etle doldurulmuş asma yaprağı, soğan, patlıcan ve biber; ekşi suyla pişer."
+  },
+  {
+   "name": "Teşrib",
+   "region": "Bağdat ve güney",
+   "when": "Ramazan",
+   "desc": "Et ya da tavuk suyuna batırılmış ekmek; nohut ve kurutulmuş Basra limonuyla."
+  },
+  {
+   "name": "Musul içli köftesi",
+   "region": "Musul",
+   "desc": "Tabak büyüklüğünde ince, yuvarlak içli köfte; etle doldurulur, haşlanır ya da kızartılır."
+  },
+  {
+   "name": "Kleyça",
+   "region": "Her ev",
+   "when": "bayram",
+   "desc": "Hurma ya da cevizle doldurulmuş bayram kurabiyesi; kadınlar bayramdan önce toplanıp pişirir."
+  },
+  {
+   "name": "Kahi ve kaymak",
+   "region": "Bağdat",
+   "when": "kahvaltı",
+   "desc": "Şerbetli çıtır hamur ve koyu manda kaymağı; sabah erken kahvaltısı."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Muhaybis",
+   "body": "İki mahalle takımı arasında Ramazan oyunu: yüzük bir oyuncunun avucuna saklanır, öbürleri bulmaya çalışır; kaybeden tatlı ısmarlar."
+  },
+  {
+   "title": "Macina",
+   "body": "Ramazan gecelerinde çocuklar kapı kapı dolaşıp “Macina ya Macina” diye şarkı söyler, tatlı ve bozuk para alır."
+  },
+  {
+   "title": "İstikan çayı",
+   "body": "Tabaklı küçük bardakta koyu çay; misafire tekrar tekrar ikram edilir."
+  },
+  {
+   "title": "Mütenebbi cuması",
+   "body": "Bağdatlılar cuma sabahı kitap çarşısına gider; kitap alır, sohbet eder, Dicle kıyısında çay içer."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Irak makamı",
+   "desc": "Sıkı kuralları olan eski bir ses sanatı; santur, cevze ve darbukadan oluşan çalgı topluluğu eşlik eder."
+  },
+  {
+   "name": "Çubi",
+   "desc": "Düğünlerde mendil sallayan bir dansçının yönettiği hızlı halay."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Hurma",
+   "place": "Basra ve Diyala",
+   "desc": "Berhi, zehdi ve hestavi gibi yüzlerce çeşit; Irak bir zamanlar en çok hurma ağacına sahip ülkeydi."
+  },
+  {
+   "name": "Okumak",
+   "place": "Bağdat",
+   "desc": "Eski bir söz: “Kahire yazar, Beyrut basar, Bağdat okur.”"
+  },
+  {
+   "name": "Hat sanatı",
+   "place": "Bağdat",
+   "desc": "Eskiden İbn Mukle ve İbnü’l-Bevvâb, çağımızda Haşim el-Bağdadi buradan çıktı."
+  },
+  {
+   "name": "Kaymak",
+   "place": "Bağdat ve güney",
+   "desc": "Manda sütünden koyu kaymak; bal ya da hurma pekmeziyle yenir."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Irak Arapçasının kulağın kaçırmayacağı bir ezgisi vardır: kaf “g”, kef bazen “ç” olur; komşuluk nedeniyle Türkçe ve Farsça kelimeler de girmiştir."
+  ],
+  "variants": [
+   {
+    "name": "Bağdat ve güney",
+    "say": "شلونك؟ شكو ماكو؟",
+    "lat": "shlonak? shaku maku?",
+    "desc": "“Şlonak” nasılsın, “şaku maku” ne var ne yok demektir."
+   },
+   {
+    "name": "Musul",
+    "say": "إيش قلت؟",
+    "lat": "eish qult?",
+    "desc": "Kafı korur, birçok kişi “r”yi “ğ” gibi söyler."
+   }
+  ],
+  "funFact": "“Şaku maku?” Irakların “ne haber”idir; kelime anlamı “ne var, ne yok?”",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "nasılsın",
+    "ex": "شلونك عيني؟",
+    "tag": "daily"
+   },
+   {
+    "w": "أكو",
+    "lat": "aku",
+    "m": "var",
+    "ex": "أكو خبز؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ماكو",
+    "lat": "maku",
+    "m": "yok",
+    "ex": "ماكو مشكلة",
+    "tag": "daily"
+   },
+   {
+    "w": "هواية",
+    "lat": "hwaaya",
+    "m": "çok",
+    "ex": "أحبك هواية",
+    "tag": "feelings"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "iyi",
+    "ex": "كلشي زين",
+    "tag": "daily"
+   },
+   {
+    "w": "خوش",
+    "lat": "khosh",
+    "m": "hoş, iyi",
+    "ex": "خوش ولد",
+    "tag": "daily"
+   },
+   {
+    "w": "هسّه",
+    "lat": "hessa",
+    "m": "şimdi",
+    "ex": "هسّه أجي",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "ne",
+    "ex": "شنو تريد؟",
+    "tag": "daily"
+   },
+   {
+    "w": "اشگد",
+    "lat": "ashgad",
+    "m": "ne kadar",
+    "ex": "اشگد سعره؟",
+    "tag": "daily"
+   },
+   {
+    "w": "چاي",
+    "lat": "chaay",
+    "m": "çay",
+    "ex": "استكان چاي",
+    "tag": "food"
+   },
+   {
+    "w": "عيوني",
+    "lat": "‘yuni",
+    "m": "canım (kelime anlamı “gözlerim”)",
+    "ex": "تدلّل عيوني",
+    "tag": "feelings"
+   },
+   {
+    "w": "يمعود",
+    "lat": "yam‘oud",
+    "m": "hadi be adam",
+    "ex": "يمعود صدّگني",
+    "tag": "daily"
+   },
+   {
+    "w": "بلكت",
+    "lat": "balkat",
+    "m": "belki",
+    "ex": "بلكت يجي باچر",
+    "tag": "daily"
+   },
+   {
+    "w": "بيبي",
+    "lat": "bibi",
+    "m": "nine",
+    "ex": "رحنا لبيت بيبي",
+    "tag": "tricky",
+    "note": "bebek değil!"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "الله بالخير",
+    "sayLat": "allah bil-kheir",
+    "reply": "الله بالخير، هلا بيك",
+    "replyLat": "allah bil-kheir, hala bik",
+    "when": "gündüz selamı"
+   },
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "زين، الحمد لله",
+    "replyLat": "zein, el-hamdilla",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "تفضّل عيوني",
+    "sayLat": "tfaddal ‘yuni",
+    "reply": "تسلم",
+    "replyLat": "tislam",
+    "when": "ikram ederken"
+   },
+   {
+    "say": "شكو ماكو؟",
+    "sayLat": "shaku maku?",
+    "reply": "ماكو شي، كلشي زين",
+    "replyLat": "maku shi, kulshi zein",
+    "when": "haber sormak"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الما يعرف تدابيره، حنطته تاكل شعيره",
+    "lat": "el-ma yu‘ruf tadabira, hintata takul sh‘ira",
+    "m": "tedbirini bilmeyenin buğdayı arpasını yer"
+   },
+   {
+    "p": "إيد وحدة ما تصفّگ",
+    "lat": "id wihda ma tsaffug",
+    "m": "tek elden ses çıkmaz"
+   },
+   {
+    "p": "مو كل مدعبل جوز",
+    "lat": "mu kull mda‘bal jooz",
+    "m": "her yuvarlak ceviz değildir"
+   },
+   {
+    "p": "اللي يريد الحلو يصبر على مرّه",
+    "lat": "elli yrid el-hilu yusbur ‘ala murra",
+    "m": "tatlıyı isteyen acısına katlanır"
+   },
+   {
+    "p": "لا تبوگ لا تخاف",
+    "lat": "la tboog la tkhaaf",
+    "m": "çalmazsan korkmazsın"
+   }
+  ]
+ }
+}

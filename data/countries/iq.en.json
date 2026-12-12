@@ -1,0 +1,360 @@
+{
+ "tagline": "Mesopotamia, land of the Tigris, the Euphrates and the palm",
+ "intro": [
+  "Iraq is the land between the two rivers: the Tigris and Euphrates run from the north until they meet in the Shatt al-Arab near Basra. Sumer, Babylon and Assyria rose here, and later Baghdad became the Abbasid capital and a beacon of learning for the world.",
+  "Baghdad had the House of Wisdom, Arabic grammar was born in Basra and Kufa, and great imams and scholars lived in Iraq. From the Kurdistan mountains in the north to the southern marshes, Iraq gathers many peoples and landscapes."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Masgouf, grilled carp"
+  },
+  {
+   "k": "Symbolic tree",
+   "v": "The date palm"
+  },
+  {
+   "k": "Climate",
+   "v": "Very hot dry summers, mild winters, snow in the northern mountains"
+  },
+  {
+   "k": "The two rivers",
+   "v": "The Tigris and Euphrates, meeting in the Shatt al-Arab"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Baghdad",
+   "desc": "The capital on both banks of the Tigris, Rusafa and Karkh, with its bridges and al-Mutanabbi Street."
+  },
+  {
+   "name": "The north",
+   "desc": "Mosul, “mother of two springs”, on the Tigris, and Erbil, Sulaymaniyah and Duhok among green mountains and waterfalls."
+  },
+  {
+   "name": "The middle Euphrates",
+   "desc": "Hilla and the ruins of Babylon, with rice fields and palm groves along the Euphrates."
+  },
+  {
+   "name": "The south and the marshes",
+   "desc": "Basra and the Shatt al-Arab, Nasiriyah and Amarah, and the reed marshes of water buffalo and mashoof boats."
+  },
+  {
+   "name": "Anbar and the western desert",
+   "desc": "Ramadi, Fallujah and Hit on the Euphrates, and a wide desert reaching the borders of Sham."
+  }
+ ],
+ "places": [
+  {
+   "name": "Al-Mutanabbi Street",
+   "city": "Baghdad",
+   "desc": "The old book market, packed every Friday morning with readers and poets, with the Shabandar café at its end."
+  },
+  {
+   "name": "Al-Mustansiriya School",
+   "city": "Baghdad",
+   "desc": "One of the world’s oldest universities, built by Caliph al-Mustansir about eight centuries ago."
+  },
+  {
+   "name": "The Malwiya of Samarra",
+   "city": "Samarra",
+   "desc": "A giant spiral minaret climbed from the outside, built by the Abbasids."
+  },
+  {
+   "name": "Erbil Citadel",
+   "city": "Erbil",
+   "desc": "A mound inhabited for thousands of years at the heart of the city, ringed by old houses."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ibn al-Haytham",
+   "years": "c. 354–430 AH",
+   "desc": "A scientist from Basra whose Book of Optics founded optics and experimental science.",
+   "initial": "H"
+  },
+  {
+   "name": "Al-Jahiz",
+   "years": "159–255 AH",
+   "desc": "The man of letters of Basra, author of al-Bayan wa al-Tabyin, the Book of Animals and the witty Book of Misers.",
+   "initial": "J"
+  },
+  {
+   "name": "Imam Abu Hanifa",
+   "years": "80–150 AH",
+   "desc": "The jurist of Kufa and Baghdad, to whom one of the four schools of law is attributed.",
+   "initial": "H"
+  },
+  {
+   "name": "Badr Shakir al-Sayyab",
+   "years": "1926–1964",
+   "desc": "A poet from Jaykur near Basra, a pioneer of free verse, famous for “Song of the Rain”.",
+   "initial": "S"
+  }
+ ],
+ "foodIntro": "Iraqi food is generous: rice (timman) and stews, tannour bread, Tigris fish, and tea in small istikan glasses all day long.",
+ "food": [
+  {
+   "name": "Masgouf",
+   "region": "Baghdad on the Tigris",
+   "desc": "Carp split open and roasted upright around a wood fire, eaten with bread, tomato and onion."
+  },
+  {
+   "name": "Dolma",
+   "region": "All Iraq",
+   "when": "Fridays",
+   "desc": "Vine leaves, onions, aubergines and peppers stuffed with rice and meat, cooked with a sour broth."
+  },
+  {
+   "name": "Tashreeb",
+   "region": "Baghdad and the south",
+   "when": "Ramadan",
+   "desc": "Torn bread soaked in meat or chicken broth with chickpeas and dried Basra lime."
+  },
+  {
+   "name": "Mosul kibbeh",
+   "region": "Mosul",
+   "desc": "Thin round kibbeh the size of a plate, stuffed with meat, boiled or fried."
+  },
+  {
+   "name": "Kleicha",
+   "region": "Every home",
+   "when": "Eid",
+   "desc": "Eid cookies filled with dates or walnuts; women gather to bake them before the holiday."
+  },
+  {
+   "name": "Kahi and geymar",
+   "region": "Baghdad",
+   "when": "breakfast",
+   "desc": "Crisp syrupy pastry with thick buffalo cream, an early-morning breakfast."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Mheibis",
+   "body": "A Ramadan game between teams from two neighbourhoods: a ring is hidden in one player’s fist and the others must find it; the losers serve sweets."
+  },
+  {
+   "title": "Majina",
+   "body": "On Ramadan nights children go door to door singing “Majina ya Majina” and receive sweets and coins."
+  },
+  {
+   "title": "Istikan tea",
+   "body": "Strong tea served in a small glass on a saucer, offered to the guest again and again."
+  },
+  {
+   "title": "Friday at al-Mutanabbi",
+   "body": "On Friday mornings Baghdadis head to the book market to buy, talk and drink tea on the Tigris bank."
+  }
+ ],
+ "songs": [
+  {
+   "name": "The Iraqi maqam",
+   "desc": "An ancient vocal art with strict rules, accompanied by the chalghi ensemble of santur, joza and drum."
+  },
+  {
+   "name": "Choubi",
+   "desc": "A fast line dance at weddings, led by a dancer waving a handkerchief."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Dates",
+   "place": "Basra and Diyala",
+   "desc": "Hundreds of varieties, such as barhi, zahdi and khastawi; Iraq once had more palms than any land."
+  },
+  {
+   "name": "Reading",
+   "place": "Baghdad",
+   "desc": "An old saying: “Cairo writes, Beirut prints, Baghdad reads.”"
+  },
+  {
+   "name": "Arabic calligraphy",
+   "place": "Baghdad",
+   "desc": "Home of Ibn Muqla and Ibn al-Bawwab of old, and Hashim al-Baghdadi in modern times."
+  },
+  {
+   "name": "Geymar",
+   "place": "Baghdad and the south",
+   "desc": "Thick cream from buffalo milk, eaten with honey or date syrup."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Iraqi Arabic has a melody you can’t miss: qaf becomes g, kaf sometimes ch, and neighbourly contact brought in Turkish and Persian words."
+  ],
+  "variants": [
+   {
+    "name": "Baghdad and the south",
+    "say": "شلونك؟ شكو ماكو؟",
+    "lat": "shlonak? shaku maku?",
+    "desc": "Shlonak is “how are you”; shaku maku is “what’s new”."
+   },
+   {
+    "name": "Mosul",
+    "say": "إيش قلت؟",
+    "lat": "eish qult?",
+    "desc": "Keeps the qaf, and many pronounce r like gh."
+   }
+  ],
+  "funFact": "“Shaku maku?” is the Iraqi “what’s up?”, literally “what is there and what isn’t?”",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "how are you",
+    "ex": "شلونك عيني؟",
+    "tag": "daily"
+   },
+   {
+    "w": "أكو",
+    "lat": "aku",
+    "m": "there is",
+    "ex": "أكو خبز؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ماكو",
+    "lat": "maku",
+    "m": "there isn’t",
+    "ex": "ماكو مشكلة",
+    "tag": "daily"
+   },
+   {
+    "w": "هواية",
+    "lat": "hwaaya",
+    "m": "a lot",
+    "ex": "أحبك هواية",
+    "tag": "feelings"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "good",
+    "ex": "كلشي زين",
+    "tag": "daily"
+   },
+   {
+    "w": "خوش",
+    "lat": "khosh",
+    "m": "nice, good",
+    "ex": "خوش ولد",
+    "tag": "daily"
+   },
+   {
+    "w": "هسّه",
+    "lat": "hessa",
+    "m": "now",
+    "ex": "هسّه أجي",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "what",
+    "ex": "شنو تريد؟",
+    "tag": "daily"
+   },
+   {
+    "w": "اشگد",
+    "lat": "ashgad",
+    "m": "how much",
+    "ex": "اشگد سعره؟",
+    "tag": "daily"
+   },
+   {
+    "w": "چاي",
+    "lat": "chaay",
+    "m": "tea",
+    "ex": "استكان چاي",
+    "tag": "food"
+   },
+   {
+    "w": "عيوني",
+    "lat": "‘yuni",
+    "m": "my dear (literally “my eyes”)",
+    "ex": "تدلّل عيوني",
+    "tag": "feelings"
+   },
+   {
+    "w": "يمعود",
+    "lat": "yam‘oud",
+    "m": "come on, man",
+    "ex": "يمعود صدّگني",
+    "tag": "daily"
+   },
+   {
+    "w": "بلكت",
+    "lat": "balkat",
+    "m": "maybe",
+    "ex": "بلكت يجي باچر",
+    "tag": "daily"
+   },
+   {
+    "w": "بيبي",
+    "lat": "bibi",
+    "m": "grandma",
+    "ex": "رحنا لبيت بيبي",
+    "tag": "tricky",
+    "note": "not a baby!"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "الله بالخير",
+    "sayLat": "allah bil-kheir",
+    "reply": "الله بالخير، هلا بيك",
+    "replyLat": "allah bil-kheir, hala bik",
+    "when": "a daytime greeting"
+   },
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "زين، الحمد لله",
+    "replyLat": "zein, el-hamdilla",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "تفضّل عيوني",
+    "sayLat": "tfaddal ‘yuni",
+    "reply": "تسلم",
+    "replyLat": "tislam",
+    "when": "when hosting"
+   },
+   {
+    "say": "شكو ماكو؟",
+    "sayLat": "shaku maku?",
+    "reply": "ماكو شي، كلشي زين",
+    "replyLat": "maku shi, kulshi zein",
+    "when": "asking for news"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الما يعرف تدابيره، حنطته تاكل شعيره",
+    "lat": "el-ma yu‘ruf tadabira, hintata takul sh‘ira",
+    "m": "whoever can’t plan, his wheat eats up his barley"
+   },
+   {
+    "p": "إيد وحدة ما تصفّگ",
+    "lat": "id wihda ma tsaffug",
+    "m": "one hand doesn’t clap: things get done together"
+   },
+   {
+    "p": "مو كل مدعبل جوز",
+    "lat": "mu kull mda‘bal jooz",
+    "m": "not everything round is a walnut: don’t judge by looks"
+   },
+   {
+    "p": "اللي يريد الحلو يصبر على مرّه",
+    "lat": "elli yrid el-hilu yusbur ‘ala murra",
+    "m": "whoever wants the sweet must bear the bitter"
+   },
+   {
+    "p": "لا تبوگ لا تخاف",
+    "lat": "la tboog la tkhaaf",
+    "m": "don’t steal and you won’t fear: a clear conscience fears nothing"
+   }
+  ]
+ }
+}

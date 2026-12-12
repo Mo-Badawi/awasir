@@ -1,0 +1,349 @@
+{
+ "tagline": "Land of Petra and Wadi Rum, home of generosity and mansaf",
+ "intro": [
+  "Jordan is a small country between Palestine, Syria, Iraq and Saudi Arabia. It brings together the green hills of the north, the Jordan Valley and the red desert of the south, ending at the Gulf of Aqaba on the Red Sea.",
+  "The Battle of Mu’tah took place here, and the land holds the shrines of noble Companions such as Ja‘far ibn Abi Talib, Zayd ibn Haritha, ‘Abdullah ibn Rawaha and Abu ‘Ubayda ibn al-Jarrah. Jordanians are known for hospitality and chivalry, and call a gallant man a “nashmi”."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Mansaf"
+  },
+  {
+   "k": "National flower",
+   "v": "Black iris"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean in the north, desert in the east and south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jabal Umm al-Dami, about 1,854 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The north",
+   "desc": "Irbid, Ajloun and Jerash: oak and olive woods, Roman ruins and the most rain."
+  },
+  {
+   "name": "The centre",
+   "desc": "Amman on its seven hills, Salt with its yellow-stone houses, and Madaba, the city of mosaics."
+  },
+  {
+   "name": "The south",
+   "desc": "Karak and its castle, Tafila and Ma’an, Petra and Wadi Rum, and Aqaba on the Red Sea."
+  },
+  {
+   "name": "The valley and the steppe",
+   "desc": "The Jordan Valley, a vegetable basket below sea level, and the eastern steppe of camels and desert castles."
+  }
+ ],
+ "places": [
+  {
+   "name": "Petra",
+   "city": "Ma’an",
+   "desc": "The Nabataean city carved into rose-coloured rock, entered through a narrow gorge called the Siq that opens onto the Treasury."
+  },
+  {
+   "name": "Wadi Rum",
+   "city": "Aqaba",
+   "desc": "A desert of red sand and towering mountains, called the Valley of the Moon; visitors sleep in Bedouin camps."
+  },
+  {
+   "name": "Jerash",
+   "city": "Jerash",
+   "desc": "One of the best-preserved Roman cities: a long colonnaded street, two theatres and an oval plaza."
+  },
+  {
+   "name": "Shrines of the Companions at Mu’tah",
+   "city": "Karak",
+   "desc": "In al-Mazar al-Janubi lie Ja‘far al-Tayyar, Zayd ibn Haritha and ‘Abdullah ibn Rawaha, commanders of the army at Mu’tah."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ja‘far ibn Abi Talib",
+   "years": "martyred 8 AH",
+   "desc": "Cousin of the Prophet ﷺ, he led the Muslims at Mu’tah and was martyred there; he was named al-Tayyar, “the one with two wings”.",
+   "initial": "J"
+  },
+  {
+   "name": "Arar (Mustafa Wahbi al-Tal)",
+   "years": "1899–1949",
+   "desc": "Jordan’s poet, who wrote about Irbid, its people and simple folk in a language close to them.",
+   "initial": "A"
+  },
+  {
+   "name": "Tayseer al-Sboul",
+   "years": "1939–1973",
+   "desc": "A writer from Tafila whose novel “You As of Today” is a landmark of Jordanian fiction.",
+   "initial": "T"
+  }
+ ],
+ "foodIntro": "Jordanian cooking is both Bedouin and peasant: meat, yoghurt and thin bread, and one big tray everyone eats from.",
+ "food": [
+  {
+   "name": "Mansaf",
+   "region": "Karak, Salt and everywhere",
+   "when": "weddings and feasts",
+   "desc": "Lamb cooked in jameed yoghurt, served on rice and shrak bread on a large tray, topped with almonds and pine nuts."
+  },
+  {
+   "name": "Zarb",
+   "region": "Bedouin of Wadi Rum and the south",
+   "desc": "Meat and vegetables on trays buried for hours in a sand pit over hot embers, coming out tender and smoky."
+  },
+  {
+   "name": "Rashouf",
+   "region": "The north",
+   "when": "winter nights",
+   "desc": "A thick soup of lentils, bulgur and jameed that warms village homes in the cold."
+  },
+  {
+   "name": "Maqluba",
+   "region": "Towns and villages",
+   "when": "Fridays",
+   "desc": "Rice, chicken and fried aubergine or cauliflower in one pot, turned upside down onto the platter in front of everyone."
+  },
+  {
+   "name": "Bitter Arabic coffee",
+   "region": "The steppe and every home",
+   "desc": "Bitter cardamom coffee poured a little at a time into a small cup, served with the right hand to the guest first."
+  },
+  {
+   "name": "Knafeh",
+   "region": "Amman and Irbid",
+   "desc": "White cheese under crisp pastry and syrup, eaten hot in downtown sweet shops."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The jaha",
+   "body": "When a young man proposes, a delegation of his family’s elders visits the bride’s home, and they will not drink the coffee until their request is granted."
+  },
+  {
+   "title": "Shaking the cup",
+   "body": "The host keeps pouring as long as the guest holds out the cup; to say “enough”, the guest gives it a little shake."
+  },
+  {
+   "title": "The ‘awneh",
+   "body": "At harvest, olive picking or building a house, neighbours gather to help one another without pay."
+  },
+  {
+   "title": "The red shemagh",
+   "body": "The red-and-white checked headscarf men wear on occasions, a Jordanian symbol."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Dahiyya",
+   "desc": "A Bedouin dance in which men line up clapping and chanting “dahhi dahhi” behind an improvising poet."
+  },
+  {
+   "name": "Hjeini",
+   "desc": "Camel song: a slow melody keeping time with the camel’s stride, sung by desert travellers."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "The Dead Sea",
+   "place": "The valley",
+   "desc": "The lowest place on land; its water is so salty you float without swimming."
+  },
+  {
+   "name": "Karak jameed",
+   "place": "Karak",
+   "desc": "Yoghurt dried into balls, dissolved to make the mansaf sauce."
+  },
+  {
+   "name": "Medjool dates",
+   "place": "The Jordan Valley",
+   "desc": "Large, soft, sweet dates, among the valley’s best-known crops."
+  },
+  {
+   "name": "Sand art in bottles",
+   "place": "Petra and Aqaba",
+   "desc": "Camels and palms drawn with coloured sand inside a bottle, the souvenir every visitor takes home."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Jordanian is a Levantine dialect close to Palestinian, with two clear colours, town speech and village and Bedouin speech, told apart mainly by how the qaf is pronounced."
+  ],
+  "variants": [
+   {
+    "name": "Villages and steppe",
+    "say": "ݢَلْبي",
+    "lat": "galbi",
+    "desc": "Qaf is said like a hard g: qalbi becomes galbi, qal becomes gal."
+   },
+   {
+    "name": "Amman and towns",
+    "say": "ألبي",
+    "lat": "albi",
+    "desc": "Many in Amman turn qaf into a glottal stop, as in Damascus: albi, aal."
+   }
+  ],
+  "funFact": "“Nashmi” has become a name for any Jordanian; the national football team is nicknamed al-Nashama.",
+  "words": [
+   {
+    "w": "هسّا",
+    "lat": "hassa",
+    "m": "now",
+    "ex": "هسّا بجيك",
+    "tag": "daily"
+   },
+   {
+    "w": "إشي",
+    "lat": "ishi",
+    "m": "something, a thing",
+    "ex": "بدك إشي من السوق؟",
+    "tag": "daily"
+   },
+   {
+    "w": "نشمي",
+    "lat": "nashmi",
+    "m": "gallant, decent man",
+    "ex": "والله إنك نشمي",
+    "tag": "feelings"
+   },
+   {
+    "w": "زلمة",
+    "lat": "zalameh",
+    "m": "man, guy",
+    "ex": "هاظ زلمة محترم",
+    "tag": "daily"
+   },
+   {
+    "w": "منيح",
+    "lat": "mnih",
+    "m": "good, fine",
+    "ex": "كلّه منيح الحمد لله",
+    "tag": "daily"
+   },
+   {
+    "w": "عاد",
+    "lat": "‘aad",
+    "m": "so, enough (for emphasis)",
+    "ex": "خلص عاد!",
+    "tag": "daily"
+   },
+   {
+    "w": "طفران",
+    "lat": "tafran",
+    "m": "broke, out of money",
+    "ex": "أنا طفران آخر الشهر",
+    "tag": "feelings"
+   },
+   {
+    "w": "بِزِر",
+    "lat": "bizer",
+    "m": "little kid",
+    "ex": "لسّاته بزر",
+    "tag": "family"
+   },
+   {
+    "w": "ستّي",
+    "lat": "sitti",
+    "m": "my grandmother",
+    "ex": "ستّي بتعمل أطيب منسف",
+    "tag": "family"
+   },
+   {
+    "w": "سيدي",
+    "lat": "sidi",
+    "m": "my grandfather",
+    "ex": "سيدي ساكن بالكرك",
+    "tag": "family"
+   },
+   {
+    "w": "كاسة",
+    "lat": "kaaseh",
+    "m": "glass, cup",
+    "ex": "عطيني كاسة مي",
+    "tag": "home"
+   },
+   {
+    "w": "سِدِر",
+    "lat": "sidir",
+    "m": "the large mansaf tray",
+    "ex": "حطّوا السدر بالنص",
+    "tag": "food"
+   },
+   {
+    "w": "زاكي",
+    "lat": "zaaki",
+    "m": "delicious",
+    "ex": "المنسف اليوم زاكي",
+    "tag": "food"
+   },
+   {
+    "w": "وَلَك",
+    "lat": "walak",
+    "m": "a rough “hey you” between friends",
+    "ex": "ولك وين كنت؟",
+    "tag": "tricky",
+    "note": "don’t say it to strangers"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "يعطيك العافية",
+    "sayLat": "ya‘tik el-‘afyeh",
+    "reply": "الله يعافيك",
+    "replyLat": "allah y‘afik",
+    "when": "to someone working or back from work"
+   },
+   {
+    "say": "هلا والله",
+    "sayLat": "hala wallah",
+    "reply": "هلا فيك",
+    "replyLat": "hala fik",
+    "when": "a warm welcome"
+   },
+   {
+    "say": "كيف الحال؟",
+    "sayLat": "kif el-haal?",
+    "reply": "الحمد لله، تمام",
+    "replyLat": "el-hamdillah, tamam",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "صحتين",
+    "sayLat": "sahtein",
+    "reply": "على قلبك",
+    "replyLat": "‘ala galbak",
+    "when": "after eating"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما بعرف الصقر بشويه",
+    "lat": "illi ma bya‘rif es-sager bishwih",
+    "m": "whoever doesn’t know a falcon’s worth grills it: ignorance wastes what is precious"
+   },
+   {
+    "p": "مدّ إجريك على قدّ لحافك",
+    "lat": "midd ijreik ‘ala gadd lhafak",
+    "m": "stretch your legs to the length of your blanket: live within your means"
+   },
+   {
+    "p": "العين ما بتعلى على الحاجب",
+    "lat": "el-‘ein ma bti‘la ‘al-hajeb",
+    "m": "the eye doesn’t rise above the brow: respect your elders"
+   },
+   {
+    "p": "طبّ الجرّة على تمّها بتطلع البنت لأمّها",
+    "lat": "tubb ej-jarra ‘ala timmha btitla‘ el-bint la-immha",
+    "m": "turn the jar on its mouth: a daughter takes after her mother"
+   },
+   {
+    "p": "الصيت ولا الغنى",
+    "lat": "es-seit wala el-ghina",
+    "m": "a good name is worth more than wealth"
+   }
+  ]
+ }
+}

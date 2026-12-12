@@ -1,0 +1,352 @@
+{
+ "tagline": "Land of the cedar, green mountains sloping into the sea",
+ "intro": [
+  "Lebanon is a small country on the Mediterranean coast, stretched between two mountain ranges with the Bekaa plain between them. In a single day you can swim in Beirut’s sea and play in the snow of its mountains.",
+  "Its coastal towns are among the oldest in the world, Tyre, Sidon, Byblos and Tripoli, and Beirut holds the shrine of Imam al-Awza‘i, imam of the people of Sham. Lebanese live on every continent, carrying their cuisine and their longing for the village."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Tabbouleh and kibbeh"
+  },
+  {
+   "k": "Symbolic tree",
+   "v": "The cedar, at the centre of the flag"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean, with heavy snow on the mountains"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Qurnat as Sawda, about 3,088 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Beirut",
+   "desc": "The capital on a cape jutting into the sea, with its long corniche and old quarters."
+  },
+  {
+   "name": "Mount Lebanon",
+   "desc": "Red-roofed villages on the slopes, apple orchards and vineyards, and ski resorts."
+  },
+  {
+   "name": "The north",
+   "desc": "Tripoli with its souks and sweets, Akkar and its forests, and the Qadisha valley with its cedars."
+  },
+  {
+   "name": "The south",
+   "desc": "Sidon and Tyre on the sea, with olive and tobacco hills behind them."
+  },
+  {
+   "name": "The Bekaa",
+   "desc": "A fertile plain between the ranges, the wheat and vegetable basket, home to Baalbek."
+  }
+ ],
+ "places": [
+  {
+   "name": "Baalbek",
+   "city": "Bekaa",
+   "desc": "Roman temples with giant columns and some of the largest stones ever lifted by humans."
+  },
+  {
+   "name": "Jeita Grotto",
+   "city": "Keserwan",
+   "desc": "A cave of stalactites and stalagmites whose lower level is a river you cross by boat."
+  },
+  {
+   "name": "Cedars of God",
+   "city": "Bsharri",
+   "desc": "A grove of ancient cedars above the Qadisha valley, some hundreds of years old."
+  },
+  {
+   "name": "Sidon Sea Castle",
+   "city": "Sidon",
+   "desc": "A small fort on an islet joined to the city by a stone causeway, built by the Crusaders and renewed by Muslims."
+  }
+ ],
+ "people": [
+  {
+   "name": "Imam al-Awza‘i",
+   "years": "88–157 AH",
+   "desc": "Imam of the people of Sham in his time; he lived in Beirut guarding the coast and was buried there.",
+   "initial": "A"
+  },
+  {
+   "name": "Kahlil Gibran",
+   "years": "1883–1931",
+   "desc": "Writer and painter from Bsharri; his book The Prophet is among the most translated in the world.",
+   "initial": "G"
+  },
+  {
+   "name": "Fairuz",
+   "years": "born 1934",
+   "desc": "The voice of Arab mornings; her songs fill homes and cars every morning across the Arab world.",
+   "initial": "F"
+  }
+ ],
+ "foodIntro": "Lebanese cuisine is famous for mezze: dozens of small, fresh dishes laid out together on the table.",
+ "food": [
+  {
+   "name": "Tabbouleh",
+   "region": "All Lebanon",
+   "desc": "Finely chopped parsley with tomato, bulgur, lemon and olive oil, scooped with lettuce leaves."
+  },
+  {
+   "name": "Fattoush",
+   "region": "All Lebanon",
+   "desc": "A vegetable salad with toasted bread, pomegranate molasses and sumac."
+  },
+  {
+   "name": "Kibbeh nayyeh",
+   "region": "The mountain and the south",
+   "when": "Sunday lunch",
+   "desc": "Fresh pounded meat with bulgur, drizzled with olive oil, eaten with mint and onion."
+  },
+  {
+   "name": "Za‘tar manousheh",
+   "region": "Every bakery",
+   "when": "breakfast",
+   "desc": "Thin dough spread with za‘tar and olive oil, baked, folded and eaten on the go."
+  },
+  {
+   "name": "Sayyadiyeh",
+   "region": "Sidon and Tyre",
+   "desc": "Fish with rice cooked in caramelised onions until it turns brown."
+  },
+  {
+   "name": "Tripoli sweets",
+   "region": "Tripoli",
+   "desc": "Knafeh, halawet el-jibn and mafrouke, from shops more than a century old."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The mouneh",
+   "body": "At the end of summer families dry kishk and figs, pickle makdous and vegetables, and store oil and pomegranate molasses for winter."
+  },
+  {
+   "title": "The sobhiyyeh",
+   "body": "Morning coffee among neighbours on the balcony, sharing news before the day begins."
+  },
+  {
+   "title": "Back to the village",
+   "body": "In summer and on holidays city folk and emigrants return to their villages, filling homes and squares."
+  },
+  {
+   "title": "Dabke",
+   "body": "A group dance where dancers hold hands and stamp the ground to the drum and the mijwiz flute."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Mijana and ‘ataba",
+   "desc": "Melancholy mountain song opening with “ya mijana”, with short improvised verses."
+  },
+  {
+   "name": "Zajal",
+   "desc": "A poetic duel in colloquial Arabic between two or more poets, with the audience chanting and clapping."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "The cedar",
+   "place": "The high mountains",
+   "desc": "An evergreen mentioned in many ancient books, Lebanon’s symbol on its flag."
+  },
+  {
+   "name": "Mezze",
+   "place": "Every home and restaurant",
+   "desc": "Hummus, moutabbal, vine leaves, labneh, kibbeh: a full table before the main course."
+  },
+  {
+   "name": "Tripoli soap",
+   "place": "Khan al-Saboun, Tripoli",
+   "desc": "Olive-oil soap scented with rose and honey, handmade in an old caravanserai."
+  },
+  {
+   "name": "Apples and cherries",
+   "place": "Mount Lebanon",
+   "desc": "Highland orchards yielding red and yellow apples and summer cherries."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Lebanese is a soft Levantine dialect that tilts its a-sounds towards e, and city people mix in French and English words within one sentence."
+  ],
+  "variants": [
+   {
+    "name": "Beirut",
+    "say": "كيفك؟ شو عم تعمل؟",
+    "lat": "kifak? shu ‘am ta‘mel?",
+    "desc": "Qaf becomes a glottal stop, and speech is quick and light."
+   },
+   {
+    "name": "Some mountain villages",
+    "say": "قلبي",
+    "lat": "qalbi",
+    "desc": "Qaf is pronounced fully, as in Standard Arabic."
+   }
+  ],
+  "funFact": "They say a Lebanese greets you in three languages in one breath: “Hi, kifak, ça va?”",
+  "words": [
+   {
+    "w": "هيدا",
+    "lat": "hayda",
+    "m": "this (m.)",
+    "ex": "هيدا بيتنا",
+    "tag": "daily"
+   },
+   {
+    "w": "مبلى",
+    "lat": "mbala",
+    "m": "yes indeed (answering a negative question)",
+    "ex": "ما رحت؟ مبلى رحت",
+    "tag": "daily"
+   },
+   {
+    "w": "شي",
+    "lat": "shi",
+    "m": "something",
+    "ex": "بدك شي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "قدّيش",
+    "lat": "addeish",
+    "m": "how much",
+    "ex": "قدّيش حقّه؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عجقة",
+    "lat": "‘aj’a",
+    "m": "traffic jam, crowd",
+    "ex": "في عجقة سير",
+    "tag": "daily"
+   },
+   {
+    "w": "ضيعة",
+    "lat": "day‘a",
+    "m": "village",
+    "ex": "رايحين عالضيعة",
+    "tag": "home"
+   },
+   {
+    "w": "مونة",
+    "lat": "mouneh",
+    "m": "winter food stores",
+    "ex": "خلصت المونة",
+    "tag": "home"
+   },
+   {
+    "w": "منقوشة",
+    "lat": "man’ousheh",
+    "m": "za‘tar flatbread",
+    "ex": "منقوشة وكاسة شاي",
+    "tag": "food"
+   },
+   {
+    "w": "بيّي",
+    "lat": "bayyi",
+    "m": "my father",
+    "ex": "بيّي بالشغل",
+    "tag": "family"
+   },
+   {
+    "w": "تيتا",
+    "lat": "teta",
+    "m": "grandma",
+    "ex": "رحنا لعند تيتا",
+    "tag": "family"
+   },
+   {
+    "w": "خيّي",
+    "lat": "khayyi",
+    "m": "my brother",
+    "ex": "خيّي أكبر منّي",
+    "tag": "family"
+   },
+   {
+    "w": "نقّ",
+    "lat": "na’’",
+    "m": "to nag, complain",
+    "ex": "بطّل نقّ!",
+    "tag": "feelings"
+   },
+   {
+    "w": "بتجنّن",
+    "lat": "bitjannen",
+    "m": "amazing",
+    "ex": "الطبخة بتجنّن",
+    "tag": "tricky",
+    "note": "literally “drives you mad”, but it’s praise"
+   },
+   {
+    "w": "ميرسي",
+    "lat": "merci",
+    "m": "thank you (from French)",
+    "ex": "ميرسي كتير",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيفك؟",
+    "sayLat": "kifak?",
+    "reply": "منيح، إنت كيفك؟",
+    "replyLat": "mnih, enta kifak?",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhaba",
+    "reply": "أهلين",
+    "replyLat": "ahlein",
+    "when": "greeting"
+   },
+   {
+    "say": "تفضّل",
+    "sayLat": "tfaddal",
+    "reply": "يسلمو",
+    "replyLat": "yislamu",
+    "when": "when offering something"
+   },
+   {
+    "say": "صحتين",
+    "sayLat": "sahtein",
+    "reply": "على قلبك",
+    "replyLat": "‘a albak",
+    "when": "after eating"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل ديك على مزبلته صيّاح",
+    "lat": "kull dik ‘a mazbaleto sayyah",
+    "m": "every rooster crows loud on its own dunghill: everyone is bold at home"
+   },
+   {
+    "p": "إجا يكحّلها عماها",
+    "lat": "eja ykahhela ‘amaha",
+    "m": "he came to put kohl on her eyes and blinded her: tried to help and made it worse"
+   },
+   {
+    "p": "القرد بعين إمّو غزال",
+    "lat": "el-ird b‘ein immo ghazal",
+    "m": "in his mother’s eyes the monkey is a gazelle"
+   },
+   {
+    "p": "اللي بيجرّب المجرّب عقلو مخرّب",
+    "lat": "elli bijarreb el-mjarrab ‘a’lo mkharrab",
+    "m": "whoever tries what’s already been tried has a broken mind"
+   },
+   {
+    "p": "يللي بياخد إمّي بقلّو يا عمّي",
+    "lat": "yalli byekhod immi b’ello ya ‘ammi",
+    "m": "whoever marries my mother, I call him uncle: about one who sides with whoever wins"
+   }
+  ]
+ }
+}

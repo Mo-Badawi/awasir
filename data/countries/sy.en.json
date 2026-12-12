@@ -1,0 +1,357 @@
+{
+ "tagline": "Damascus, the oldest inhabited capital; land of jasmine and qudud songs",
+ "intro": [
+  "Syria is the heart of Bilad al-Sham: from Mount Hermon and the Golan in the south to the Euphrates in the east, and from the coast of Latakia and Tartus to the Palmyra steppe. It has Damascus, said to be the oldest continuously inhabited capital, and Aleppo, one of the oldest cities in the world.",
+  "Damascus was the capital of the Umayyad state and holds the Umayyad Mosque; many scholars and righteous people rest in its soil. Syrians are known for fine crafts, a rich cuisine and authentic Aleppine song."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Kibbeh in all its forms"
+  },
+  {
+   "k": "Symbolic flower",
+   "v": "Damascene jasmine"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean on the coast, dry continental inland"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Mount Hermon, about 2,814 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Damascus and the Ghouta",
+   "desc": "The ancient capital and its orchards watered by the Barada, with lanes of courtyard houses and fountains."
+  },
+  {
+   "name": "Aleppo and the north",
+   "desc": "Aleppo “the grey”, its citadel and covered souks, surrounded by olive and pistachio plains."
+  },
+  {
+   "name": "The coast",
+   "desc": "Latakia and Tartus with green mountains overlooking the Mediterranean."
+  },
+  {
+   "name": "Jazira and the Euphrates",
+   "desc": "Deir ez-Zor, Raqqa and Hasakah: wheat and cotton plains on the Euphrates and Khabur."
+  },
+  {
+   "name": "Hauran and the Golan",
+   "desc": "Daraa, Suwayda and Quneitra: volcanic black-stone land, rich in wheat and grapes."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Umayyad Mosque",
+   "city": "Damascus",
+   "desc": "Built by al-Walid ibn ‘Abd al-Malik, with its vast courtyard, golden mosaics and three minarets."
+  },
+  {
+   "name": "The Citadel of Aleppo",
+   "city": "Aleppo",
+   "desc": "A fortress on a hill in the city centre ringed by a moat, among the oldest and largest castles."
+  },
+  {
+   "name": "The waterwheels of Hama",
+   "city": "Hama",
+   "desc": "Giant wooden wheels on the Orontes that groan as they turn, lifting water to the orchards."
+  },
+  {
+   "name": "Palmyra",
+   "city": "Homs",
+   "desc": "Zenobia’s city in the heart of the desert: columns, temples and tower tombs among palms."
+  }
+ ],
+ "people": [
+  {
+   "name": "Imam al-Nawawi",
+   "years": "631–676 AH",
+   "desc": "From Nawa in the Hauran, author of Riyad al-Salihin and the Forty Hadith memorised by Muslims everywhere.",
+   "initial": "N"
+  },
+  {
+   "name": "Ibn ‘Asakir",
+   "years": "499–571 AH",
+   "desc": "Hadith master and historian of Damascus, who wrote the History of Damascus in dozens of volumes.",
+   "initial": "A"
+  },
+  {
+   "name": "Nizar Qabbani",
+   "years": "1923–1998",
+   "desc": "A Damascene poet, among the best-known Arab poets of the 20th century, who wrote of his love for Damascus and its jasmine.",
+   "initial": "N"
+  },
+  {
+   "name": "Sabah Fakhri",
+   "years": "1933–2021",
+   "desc": "The singer of Aleppo, who preserved the qudud and muwashshahat and sang them for hours on end.",
+   "initial": "S"
+  }
+ ],
+ "foodIntro": "Syrian cuisine is one of the richest in the Arab world; Aleppo alone has dozens of kinds of kibbeh.",
+ "food": [
+  {
+   "name": "Kibbeh",
+   "region": "Aleppo, Homs and everywhere",
+   "desc": "Bulgur and meat shaped into stuffed balls, baked in trays or served raw; there is even kibbeh with quince or in yoghurt."
+  },
+  {
+   "name": "Fatteh",
+   "region": "Damascus",
+   "when": "Friday breakfast",
+   "desc": "Crisp bread under chickpeas and garlic yoghurt, drizzled with ghee and pine nuts."
+  },
+  {
+   "name": "Muhammara",
+   "region": "Aleppo",
+   "desc": "A red pepper paste with walnuts and pomegranate molasses, eaten with bread."
+  },
+  {
+   "name": "Shakriyeh",
+   "region": "Damascus",
+   "desc": "Meat cooked in hot yoghurt, served with vermicelli rice."
+  },
+  {
+   "name": "Arabic ice cream",
+   "region": "Souk al-Hamidiyya, Damascus",
+   "desc": "Mastic and sahlab ice cream pounded by hand and coated in Aleppo pistachios."
+  },
+  {
+   "name": "Halawet el-jibn",
+   "region": "Hama and Homs",
+   "desc": "A dough of cheese and semolina rolled around clotted cream and soaked in syrup."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The Damascene ‘arada",
+   "body": "A joyful procession where young men carry the groom on their shoulders, chanting and sparring with sword and shield."
+  },
+  {
+   "title": "The sayran",
+   "body": "A family outing on a day off to the orchards or riverbanks, with food, games and plenty of chatter."
+  },
+  {
+   "title": "The hakawati",
+   "body": "A storyteller in the old café reading the epics of ‘Antara or al-Zahir Baybars while the audience cheers their heroes."
+  },
+  {
+   "title": "The musaharati",
+   "body": "In Ramadan he walks the lanes before dawn with his drum, calling people by name to wake for suhur."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Aleppine qudud",
+   "desc": "Folk songs set to old muwashshah melodies, such as “Ya mal al-Sham” and “Qaddak al-mayyas”."
+  },
+  {
+   "name": "Muwashshahat",
+   "desc": "Song of Andalusian origin preserved in Aleppo and Damascus, with interlocking rhythms and a chorus."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Laurel soap",
+   "place": "Aleppo",
+   "desc": "Soap of olive and laurel oil, cut into cubes and left to cure for years."
+  },
+  {
+   "name": "Damascene brocade",
+   "place": "Damascus",
+   "desc": "Silk woven with gold and silver threads on hand looms."
+  },
+  {
+   "name": "The Damask rose",
+   "place": "Damascus countryside",
+   "desc": "A fragrant rose distilled into rosewater and perfume, grown in villages such as al-Marah."
+  },
+  {
+   "name": "Aleppo pistachios",
+   "place": "Aleppo and Hama",
+   "desc": "Small green pistachios with fine flavour, decorating sweets and ice cream."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Syrian Arabic is Levantine. Damascus is known for its soft melody, Aleppo for drawn-out vowels, the Jazira for closeness to Iraqi, and the Hauran for closeness to Jordanian."
+  ],
+  "variants": [
+   {
+    "name": "Damascus and cities",
+    "say": "شو عم تعمل هلّق؟",
+    "lat": "shu ‘am ta‘mel halla’?",
+    "desc": "Qaf becomes a glottal stop, and ‘am before a verb means it is happening now."
+   },
+   {
+    "name": "Jazira and the Euphrates",
+    "say": "شلونك؟",
+    "lat": "shlonak?",
+    "desc": "Close to Iraqi: shlonak means how are you, and qaf sounds like a hard g."
+   }
+  ],
+  "funFact": "A Damascene tells a loved one “tu’burni”, literally “may you bury me”: may I die before you, out of deep affection.",
+  "words": [
+   {
+    "w": "هلّق",
+    "lat": "halla’",
+    "m": "now",
+    "ex": "هلّق جاي",
+    "tag": "daily"
+   },
+   {
+    "w": "إي",
+    "lat": "ee",
+    "m": "yes",
+    "ex": "إي والله",
+    "tag": "daily"
+   },
+   {
+    "w": "كرمال",
+    "lat": "karmal",
+    "m": "for the sake of",
+    "ex": "كرمال عيونك",
+    "tag": "feelings"
+   },
+   {
+    "w": "دغري",
+    "lat": "doghri",
+    "m": "straight ahead, directly",
+    "ex": "روح دغري وبعدين يمين",
+    "tag": "daily"
+   },
+   {
+    "w": "لكان",
+    "lat": "lakaan",
+    "m": "well then, of course",
+    "ex": "لكان شو؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عَنجد",
+    "lat": "‘anjad",
+    "m": "really, seriously",
+    "ex": "عنجد عم تحكي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "تقبرني",
+    "lat": "tu’burni",
+    "m": "a phrase of deep affection",
+    "ex": "تقبرني شو حلو",
+    "tag": "tricky",
+    "note": "literally “you bury me”, but it is love"
+   },
+   {
+    "w": "شوب",
+    "lat": "shob",
+    "m": "heat, hot weather",
+    "ex": "اليوم شوب كتير",
+    "tag": "daily"
+   },
+   {
+    "w": "برّاد",
+    "lat": "barraad",
+    "m": "fridge",
+    "ex": "المي بالبرّاد",
+    "tag": "home"
+   },
+   {
+    "w": "تخت",
+    "lat": "takht",
+    "m": "bed",
+    "ex": "نام عالتخت",
+    "tag": "home"
+   },
+   {
+    "w": "شنتاية",
+    "lat": "shantaayeh",
+    "m": "bag",
+    "ex": "وين شنتايتي؟",
+    "tag": "home"
+   },
+   {
+    "w": "بندورة",
+    "lat": "banadoura",
+    "m": "tomato",
+    "ex": "كيلو بندورة لو سمحت",
+    "tag": "food"
+   },
+   {
+    "w": "طيّب",
+    "lat": "tayyeb",
+    "m": "tasty",
+    "ex": "الأكل كتير طيّب",
+    "tag": "food"
+   },
+   {
+    "w": "مَرْت",
+    "lat": "mart",
+    "m": "wife of",
+    "ex": "مرت خيّي من حلب",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "صباح الخير",
+    "sayLat": "sabah el-kheir",
+    "reply": "صباح النور، صباح الفل",
+    "replyLat": "sabah en-nour, sabah el-full",
+    "when": "in the morning"
+   },
+   {
+    "say": "نعيمًا",
+    "sayLat": "na‘iman",
+    "reply": "الله ينعم عليك",
+    "replyLat": "allah yin‘em ‘aleik",
+    "when": "after a bath or haircut"
+   },
+   {
+    "say": "يسلمو إيديك",
+    "sayLat": "yislamu ideiki",
+    "reply": "وإيديك، صحتين",
+    "replyLat": "w-ideik, sahtein",
+    "when": "thanking the cook"
+   },
+   {
+    "say": "شو أخبارك؟",
+    "sayLat": "shu akhbaarak?",
+    "reply": "ماشي الحال",
+    "replyLat": "maashi el-haal",
+    "when": "asking how things are"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "إذا كان حبيبك عسل لا تلحسه كلّه",
+    "lat": "iza kaan habibak ‘asal la tilhaso kullo",
+    "m": "if your friend is honey, don’t lick it all: don’t exploit kindness"
+   },
+   {
+    "p": "متل الأطرش بالزفّة",
+    "lat": "metl el-atrash biz-zaffeh",
+    "m": "like the deaf man at the wedding procession: there but clueless"
+   },
+   {
+    "p": "بكرا بيدوب التلج وبيبان المرج",
+    "lat": "bukra bidoub et-talj w-biban el-marj",
+    "m": "tomorrow the snow melts and the meadow shows: truth comes out"
+   },
+   {
+    "p": "اللي ما بيعرف بيقول عدس",
+    "lat": "illi ma bya‘ref biqoul ‘adas",
+    "m": "whoever doesn’t know says it’s lentils: outsiders judge by appearances"
+   },
+   {
+    "p": "يا آخد القرد على ماله، بيروح المال وبيبقى القرد على حاله",
+    "lat": "ya akhed el-ired ‘ala maalo, biroh el-maal w-bib’a el-ired ‘ala haalo",
+    "m": "marry the monkey for his money, the money goes and the monkey stays: don’t choose a partner for wealth"
+   }
+  ]
+ }
+}

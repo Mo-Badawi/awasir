@@ -4,8 +4,10 @@ import { esc, $, $$, openDialog, num } from '../lib/dom.js';
 import { flagHtml } from '../lib/flag.js';
 import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
+import { statRows } from '../lib/stats.js';
 
 const TABS = ['overview', 'food', 'customs', 'dialect', 'famous', 'lessons'];
+const HAS = { overview: c => true, food: c => c.food?.length, customs: c => c.traditions?.length, dialect: c => c.dialect, famous: c => c.famousFor?.length, lessons: c => c.lessons?.length };
 
 export async function render(el, [code]) {
   const raw = await data.getCountry(code, lang());
@@ -29,7 +31,7 @@ export async function render(el, [code]) {
     ${c.motif === 'tatreez' ? '<div class="motif-tatreez" aria-hidden="true"></div>' : ''}
   </section>
   <nav class="ctabs" aria-label="${esc(t('countrySections'))}"><div class="wrap"><div class="chips" role="tablist">
-    ${TABS.map((k, i) => `<button class="chip${i ? '' : ' on'}" role="tab" data-k="${k}" aria-selected="${!i}">${esc(t('tab_' + k))}</button>`).join('')}
+    ${TABS.filter(k => HAS[k](c)).map((k, i) => `<button class="chip${i ? '' : ' on'}" role="tab" data-k="${k}" aria-selected="${!i}">${esc(t('tab_' + k))}</button>`).join('')}
   </div></div></nav>
   <div class="wrap section" id="pane" style="--c:${esc(c.accent)}"></div>`;
 
@@ -61,7 +63,8 @@ const arrow = () => (lang() === 'ar' ? '←' : '→');
 const VIEWS = {
   overview: c => `
     ${paras(c.intro)}
-    <div class="facts" style="margin:18px 0 28px">${(c.facts || []).map(f => `<div><span>${esc(f.k)}</span><b>${esc(f.v)}</b></div>`).join('')}</div>
+    <div class="facts" style="margin:18px 0 6px">${[...statRows(c), ...(c.facts || []).map(f => [f.k, f.v])].map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>
+    ${c.stats ? `<p class="muted small" style="margin:0 0 28px">${esc(t('statsNote'))}</p>` : '<div style="height:22px"></div>'}
     ${H(t('regions'), t('regionsSub'))}
     <div style="margin-bottom:28px">${(c.regions || []).map(r => `<div class="region"><b>${esc(r.name)}</b><span>${esc(r.desc)}</span></div>`).join('')}</div>
     ${H(t('placesTitle'))}

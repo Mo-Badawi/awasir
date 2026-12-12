@@ -1,0 +1,363 @@
+{
+ "tagline": "Dünyanın anası, Nil’in armağanı ve Ezher’in yurdu",
+ "intro": [
+  "Mısır nüfusu en kalabalık Arap ülkesidir. Halkının çoğu Nil kıyılarında ve deltasında, geniş çöllerin ortasında yaşar. Gize piramitleri, Luksor tapınakları ve “bin minareli şehir” Kahire buradadır.",
+  "İslam, Amr bin As ile geldi; Ezher Camii bin yılı aşkın süredir dünyanın her yerinden öğrencilere ders veriyor. Filmleri ve şarkıları sayesinde her Arap Mısır lehçesini anlar; Mısırlılar espri anlayışlarıyla ünlüdür."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Koşari ve ful medames"
+  },
+  {
+   "k": "Simge çiçek",
+   "v": "Nilüfer"
+  },
+  {
+   "k": "İklim",
+   "v": "Çöl: sıcak yaz, ılık kış, az yağış"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Sina’da Katerina Dağı, yaklaşık 2.629 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Büyük Kahire",
+   "desc": "Başkent ve Gize: İslami Kahire, Ezher ve Han el-Halili; çölün kıyısında piramitler."
+  },
+  {
+   "name": "Delta",
+   "desc": "Aşağı Mısır: pamuk ve pirinç tarlaları; Tanta, Mansure ve Dimyat şehirleri."
+  },
+  {
+   "name": "Yukarı Mısır (Said)",
+   "desc": "Asyut’tan Luksor ve Asvan’a: tapınaklar, hurmalar ve yiğitlikleriyle bilinen insanlar."
+  },
+  {
+   "name": "İskenderiye ve kıyı",
+   "desc": "Akdeniz’in gelini ve sahil yolu; Mersa Matruh’a kadar kuzey kıyısı."
+  },
+  {
+   "name": "Sina ve Kızıldeniz",
+   "desc": "Sina dağları ve Bedevileri; Hurgada, Şarm eş-Şeyh ve Dahab’da mercan resifleri."
+  }
+ ],
+ "places": [
+  {
+   "name": "Ezher Camii",
+   "city": "Kahire",
+   "desc": "Hicri 4. yüzyıldan beri cami ve üniversite; beyaz avlusu ders halkalarıyla dolar."
+  },
+  {
+   "name": "Gize Piramitleri",
+   "city": "Gize",
+   "desc": "Üç piramit ve Sfenks; antik dünyanın yedi harikasından ayakta kalan son harika."
+  },
+  {
+   "name": "Karnak",
+   "city": "Luksor",
+   "desc": "Dev sütunlu salonuyla büyük tapınak kompleksi; Luksor’a “en büyük açık hava müzesi” denir."
+  },
+  {
+   "name": "Han el-Halili",
+   "city": "Kahire",
+   "desc": "Ezher’in yanında eski çarşı; bakır, gümüş, parfüm ve asırlık kahvehaneler."
+  },
+  {
+   "name": "Kayıtbay Kalesi",
+   "city": "İskenderiye",
+   "desc": "Antik İskenderiye Feneri’nin yerinde denize bakan Memlûk kalesi."
+  }
+ ],
+ "people": [
+  {
+   "name": "Leys bin Sa‘d",
+   "years": "h. 94–175",
+   "desc": "Mısır’ın fakihi ve imamı; Şâfiî onun için “Leys, Mâlik’ten daha fakihtir” dedi.",
+   "initial": "L"
+  },
+  {
+   "name": "İbn Hacer el-Askalânî",
+   "years": "h. 773–852",
+   "desc": "Kahire’nin hadis hafızı; Sahih-i Buhârî’yi Fethu’l-Bârî’de şerh etti.",
+   "initial": "H"
+  },
+  {
+   "name": "Ahmed Şevki",
+   "years": "1868–1932",
+   "desc": "Şairlerin emiri; Peygamber’i ﷺ öven Nehcü’l-Bürde onundur.",
+   "initial": "Ş"
+  },
+  {
+   "name": "Ümmü Gülsüm",
+   "years": "1904–1975",
+   "desc": "“Doğu’nun Yıldızı”; köyünde ilahi okuyarak başladı, en ünlü Arap sesi oldu.",
+   "initial": "Ü"
+  }
+ ],
+ "foodIntro": "Mısır yemekleri doyurucu halk yemekleridir: her öğünde baklagiller, pirinç ve “eyş” ekmeği; her köşede ful arabaları.",
+ "food": [
+  {
+   "name": "Koşari",
+   "region": "Kahire ve her şehir",
+   "desc": "Pirinç, mercimek, makarna ve nohut; üstüne acı domates sosu ve çıtır soğan."
+  },
+  {
+   "name": "Ful ve tamiye",
+   "region": "Tüm Mısır",
+   "when": "kahvaltı",
+   "desc": "Yağ ve kimyonlu ağır ateşte pişmiş bakla; nohut yerine baklayla yapılan yeşil falafel."
+  },
+  {
+   "name": "Molehiye",
+   "region": "Her ev",
+   "desc": "Et suyunda pişen kıyılmış yeşil yapraklar; üstüne cızırdayan sarımsaklı kişnişli “taşşa”."
+  },
+  {
+   "name": "Mahşi",
+   "region": "Her ev",
+   "when": "aile toplantıları",
+   "desc": "Otlu pirinçle doldurulmuş kabak, patlıcan, biber, asma ve lahana yaprağı."
+  },
+  {
+   "name": "Fetir meşeltet",
+   "region": "Kırsal",
+   "desc": "Köy sade yağıyla kat kat hamur; pekmez ve eski peynirle yenir."
+  },
+  {
+   "name": "Ümmü Ali",
+   "region": "Tüm Mısır",
+   "desc": "Süt, şeker ve kuruyemişle fırınlanmış hamur; sıcak yenir."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Ramazan feneri",
+   "body": "Çocuklar Ramazan gecelerinde renkli fenerler taşır, sokaklara süsler asılır."
+  },
+  {
+   "title": "Rahman sofraları",
+   "body": "Hayırseverlerin her oruçlu ve yolcu için sokaklarda kurduğu ücretsiz iftar sofraları."
+  },
+  {
+   "title": "Sebu",
+   "body": "Bebeğin yedinci gününde aile kutlama yapar; çocuklar mumlarla bebeğin etrafında şarkı söyleyerek dolaşır."
+  },
+  {
+   "title": "Bayram kâhkı",
+   "body": "Ramazan’ın son günlerinde evler kâhk, bisküvi ve gurayebe pişirip komşulara hediye eder."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Hilali destanı",
+   "desc": "Beni Hilal destanı; Said’de rebabe şairleri uzun geceler boyunca anlatır."
+  },
+  {
+   "name": "Tahtib",
+   "desc": "Said’in değnek dansı: zurna ve davul eşliğinde iki adam arasında zarif bir düello."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Kur’an kurraları",
+   "place": "Tüm Mısır",
+   "desc": "Husarî, Minşâvî, Abdülbâsıt ve Mustafa İsmail; sesleri tüm dünyada dinlenir."
+  },
+  {
+   "name": "Mısır pamuğu",
+   "place": "Delta",
+   "desc": "Dünyanın en kalitelilerinden yumuşak, uzun lifli pamuk."
+  },
+  {
+   "name": "Sinema ve dizi",
+   "place": "Kahire",
+   "desc": "“Doğu’nun Hollywood’u”; filmleri ve dizileri Araplara Mısır lehçesini öğretti."
+  },
+  {
+   "name": "Mısır fıkrası",
+   "place": "Her yer",
+   "desc": "Mısırlı zor zamanda bile güler; fıkra onun her şeye hızlı yorumudur."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Mısır lehçesi en bilinen ve en yaygın anlaşılan Arap lehçesidir. Kahire’de cim sert “g”, kaf hemze olur; Said’de ise kaf “g”, cim “c” kalır."
+  ],
+  "variants": [
+   {
+    "name": "Kahire",
+    "say": "إزيّك؟ عامل إيه؟",
+    "lat": "izzayyak? ‘amel eh?",
+    "desc": "“Cemil” gamil, “kalbi” albi diye söylenir."
+   },
+   {
+    "name": "Said",
+    "say": "كيفك يا وَلَد؟",
+    "lat": "keifak ya walad?",
+    "desc": "Kaf “g” olur: kale “gal”; konuşma ezgisi daha ağırdır."
+   }
+  ],
+  "funFact": "“Paşa” eski bir Osmanlı unvanıydı; Mısırlılar artık her arkadaşa der: “İzzayyak ya başa!”",
+  "words": [
+   {
+    "w": "إزيّك",
+    "lat": "izzayyak",
+    "m": "nasılsın",
+    "ex": "إزيّك يا صاحبي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عايز",
+    "lat": "‘aayez",
+    "m": "istiyorum",
+    "ex": "عايز أشرب شاي",
+    "tag": "daily"
+   },
+   {
+    "w": "دلوقتي",
+    "lat": "dilwa’ti",
+    "m": "şimdi",
+    "ex": "جاي دلوقتي",
+    "tag": "daily"
+   },
+   {
+    "w": "كده",
+    "lat": "keda",
+    "m": "böyle",
+    "ex": "اعملها كده",
+    "tag": "daily"
+   },
+   {
+    "w": "أوي",
+    "lat": "awi",
+    "m": "çok",
+    "ex": "حلو أوي",
+    "tag": "daily"
+   },
+   {
+    "w": "لسّه",
+    "lat": "lessa",
+    "m": "hâlâ, henüz",
+    "ex": "لسّه ما وصلش",
+    "tag": "daily"
+   },
+   {
+    "w": "فين",
+    "lat": "fein",
+    "m": "nerede",
+    "ex": "إنت فين؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ليه",
+    "lat": "leh",
+    "m": "neden",
+    "ex": "ليه كده؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عشان",
+    "lat": "‘ashan",
+    "m": "çünkü, için",
+    "ex": "عشان خاطرك",
+    "tag": "daily"
+   },
+   {
+    "w": "معلش",
+    "lat": "ma‘lesh",
+    "m": "boş ver, kusura bakma",
+    "ex": "معلش اتأخرت",
+    "tag": "feelings"
+   },
+   {
+    "w": "ماشي",
+    "lat": "maashi",
+    "m": "tamam",
+    "ex": "ماشي، نتقابل بكرة",
+    "tag": "daily"
+   },
+   {
+    "w": "جدع",
+    "lat": "gada‘",
+    "m": "mert, güvenilir",
+    "ex": "ده راجل جدع",
+    "tag": "feelings"
+   },
+   {
+    "w": "يا باشا",
+    "lat": "ya basha",
+    "m": "dostum (şakacı saygı)",
+    "ex": "تمام يا باشا",
+    "tag": "daily"
+   },
+   {
+    "w": "عيش",
+    "lat": "‘eish",
+    "m": "ekmek",
+    "ex": "هات رغيف عيش",
+    "tag": "tricky",
+    "note": "Fasihte “hayat”, Mısır’da ekmek demektir"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "إزيّك؟",
+    "sayLat": "izzayyak?",
+    "reply": "الحمد لله، تمام",
+    "replyLat": "el-hamdu lillah, tamam",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "صباح الخير",
+    "sayLat": "sabah el-kheir",
+    "reply": "صباح الفل، صباح الورد",
+    "replyLat": "sabah el-full, sabah el-ward",
+    "when": "sabahleyin"
+   },
+   {
+    "say": "تسلم إيدك",
+    "sayLat": "tislam idak",
+    "reply": "وإيدك",
+    "replyLat": "w-idak",
+    "when": "yemek ya da yardım için teşekkür"
+   },
+   {
+    "say": "كل سنة وإنت طيب",
+    "sayLat": "kull sana w-enta tayyeb",
+    "reply": "وإنت طيب",
+    "replyLat": "w-enta tayyeb",
+    "when": "bayramlarda ve özel günlerde"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي مالوش كبير يشتري له كبير",
+    "lat": "elli maloush kebir yeshteri-lo kebir",
+    "m": "büyüğü olmayan bir büyük satın alsın"
+   },
+   {
+    "p": "الباب اللي يجيلك منه الريح سدّه واستريح",
+    "lat": "el-bab elli ygilak minno er-rih sidd-o w-istirayyah",
+    "m": "rüzgâr gelen kapıyı kapa, rahat et"
+   },
+   {
+    "p": "يا بخت من بات مغلوب ولا بات غالب",
+    "lat": "ya bakht men bat maghloub wala bat ghaleb",
+    "m": "zulmeden değil, zulme uğrayan rahat uyur"
+   },
+   {
+    "p": "اللي اختشوا ماتوا",
+    "lat": "elli ikhtashu matu",
+    "m": "“utananlar öldü”: utanmazlık için söylenir"
+   },
+   {
+    "p": "اللي يعيش ياما يشوف",
+    "lat": "elli y‘eesh yama yshouf",
+    "m": "çok yaşayan çok görür"
+   }
+  ]
+ }
+}
