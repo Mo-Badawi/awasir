@@ -82,6 +82,16 @@ test('المشرف العام: يطالب به مشرف مرة واحدة، ثم
   await assertSucceeds(setDoc(doc(as('ali'), 'users/ali'), member('علي', 'TN')));
 });
 
+test('إعادة الخريطة إلى أصلها: للمشرف العام وحده، ويقرؤها الجميع', async () => {
+  await assertFails(setDoc(doc(as('admin1'), 'config/unity'), { since: '2027-01-01T00:00:00Z', at: serverTimestamp() }));
+  await setDoc(doc(as('admin1'), 'config/super'), { uid: 'admin1', at: serverTimestamp() });
+  await assertSucceeds(setDoc(doc(as('admin1'), 'config/unity'), { since: '2027-01-01T00:00:00Z', at: serverTimestamp() }));
+  await assertSucceeds(setDoc(doc(as('admin1'), 'config/unity'), { since: null, at: serverTimestamp() }));
+  await assertFails(setDoc(doc(as('admin1'), 'config/unity'), { since: 5, at: serverTimestamp() }));
+  await assertFails(setDoc(doc(as('ali'), 'config/unity'), { since: null, at: serverTimestamp() }));
+  await assertSucceeds(getDoc(doc(as(null), 'config/unity')));
+});
+
 test('غير المشرف العام لا يحذف ولا يعدّل غيره', async () => {
   await assertFails(deleteDoc(doc(as('admin1'), 'users/ali')));
   await assertFails(setDoc(doc(as('admin1'), 'removed/ali'), { at: serverTimestamp(), by: 'admin1' }));

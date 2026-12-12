@@ -45,6 +45,7 @@
 | `emails/{email}` | uid, at (المفتاح هو البريد بحروف صغيرة) | صاحبه لبريده فقط، ويقرؤه هو والمشرف العام |
 | `removed/{uid}` | at, by | المشرف العام (حساب محذوف لا يعود) |
 | `config/super` | uid, at | مشرف يطالب به لنفسه مرة واحدة |
+| `config/unity` | since, at (إعادة الخريطة إلى أصلها) | المشرف العام (ويقرؤه الجميع) |
 | `meetings/{id}` | اللقاء كاملًا | المشرف |
 | `meetings/{id}/rsvps/{uid}` | going, country, at | صاحبه |
 | `attendance/{meetingId}` | present {uid: bool}, at | المشرف (ويقرؤه الأعضاء) |

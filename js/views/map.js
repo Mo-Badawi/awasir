@@ -1,6 +1,6 @@
 // الخريطة التفاعلية: سحب وتكبير باللمس والفأرة، والضغط على بلد يضيئه بألوان علمه ويفتح بطاقته.
-import { data } from '../services/index.js';
-import { esc, $, $$, num } from '../lib/dom.js';
+import { data, auth } from '../services/index.js';
+import { esc, $, $$, num, openDialog, toast } from '../lib/dom.js';
 import { flagHtml, flagPattern } from '../lib/flag.js';
 import { countryItems, pickerHtml, bindPickers, setPicker } from '../lib/picker.js';
 import { t, pick, lang } from '../lib/i18n.js';
@@ -18,16 +18,18 @@ const MIN_W = 3;
 
 export async function render(el, [param] = [], opts = {}) {
   if (!opts.view) el.innerHTML = `<p class="loading">${esc(t('loadingMap'))}</p>`;
-  const [raw, index, { meetings }] = await Promise.all([data.getMap(), data.getCountryIndex(), data.getMeetings()]);
+  const [raw, index, { meetings }, unity] = await Promise.all([data.getMap(), data.getCountryIndex(), data.getMeetings(),
+    data.getUnity ? data.getUnity().catch(() => ({ since: null })) : { since: null }]);
   // الإدريسي (الجنوب في الأعلى) هو الأصل، ويبدّله المستخدم بزر البوصلة
   const south = settings.get('mapSouth') !== false;
   const map = oriented(raw, south);
   // البلدان التي جمعتها اللقاءات: تختفي الحدود بينها
   // الإقليم (مثل كردستان العراق) يدخل الكيانات باسم بلده الأم، وحدوده داخلية لا تزول
   const parentOf = Object.fromEntries(map.countries.filter(c => c.p).map(c => [c.id, c.p]));
-  const groups = unions(meetings, Date.now(), parentOf);
+  const groups = unions(meetings, Date.now(), parentOf, unity.since);
   const gone = goneBorders(map.borders || [], groups);
-  const united = new Set(gone.flatMap(([a, b]) => [a, b]));
+  // كل بلد شارك في لقاء منتهٍ يأخذ لون الوحدة، جاورَنا أم لم يجاورنا (حتى أمريكا)
+  const united = new Set(groups.keys());
   const L = lang();
   const items = countryItems(map);
   const meta = Object.fromEntries(index.map(c => [c.code, c]));
@@ -51,7 +53,12 @@ export async function render(el, [param] = [], opts = {}) {
       <g id="lands"></g><g id="water"></g><g id="seams"></g><g id="dots"></g><g id="wnames"></g><g id="names"></g><g id="marks"></g>
     </svg>
     <div class="mapsearch">${pickerHtml(items, { placeholder: t('searchCountry'), label: t('searchCountry') })}
-      <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}${gone.length ? `<span class="uni-note">${esc(t('bordersGone', { n: num(gone.length), c: num(united.size) }))}</span>` : ''}</div></div>
+      <div class="maphint" id="hint">${esc(t('mapHint'))}${map.south ? `<span class="idr">${esc(t('idrisi'))}</span>` : ''}${gone.length ? `<span class="uni-note">${esc(t('bordersGone', { n: num(gone.length), c: num(united.size) }))}</span>` : ''}</div>
+      ${united.size ? `<div class="segs ba" role="radiogroup" id="ba" aria-label="${esc(t('beforeAfter'))}">${[['before', 'mapBefore'], ['after', 'mapAfter']].map(([v, k]) =>
+        `<button type="button" role="radio" data-v="${v}" class="${v === 'after' ? 'on' : ''}" aria-checked="${v === 'after'}">${esc(t(k))}</button>`).join('')}</div>` : ''}
+      ${auth.isSuper?.() && (united.size || unity.since) ? `<div class="unity-adm">${unity.since
+        ? `<button type="button" class="chip" id="unrestore">${esc(t('unityRestore'))}</button>`
+        : `<button type="button" class="chip danger" id="unreset">${esc(t('unityReset'))}</button>`}</div>` : ''}</div>
     <div class="mapctl">
       <button id="zin" aria-label="${esc(t('zoomIn'))}">+</button>
       <button id="zout" aria-label="${esc(t('zoomOut'))}">−</button>
@@ -395,6 +402,25 @@ export async function render(el, [param] = [], opts = {}) {
     selected = null;
   }
   bindPickers(el, items, id => select(id));
+
+  // قبل وبعد: الخريطة الأصلية بحدودها، أو خريطة أواصر الموحّدة. للعرض فقط، ولا تغيّر شيئًا
+  $$('#ba button', el).forEach(b => b.onclick = () => {
+    $$('#ba button', el).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+    svg.classList.toggle('before', b.dataset.v === 'before');
+    play('toggle');
+  });
+  // المشرف العام: يعيد الخريطة إلى أصلها (تبقى اللقاءات كما هي، وتبدأ الوحدة من جديد) أو يسترجعها
+  const unityConfirm = (text, since) => {
+    const d = openDialog(t('areYouSure'), `<p>${esc(text)}</p>
+      <div class="adm-actions"><button class="btn" id="ok">${esc(t('confirm'))}</button><button class="btn alt" id="no">${esc(t('cancel'))}</button></div>`);
+    $('#no', d).onclick = () => d.close();
+    $('#ok', d).onclick = async () => {
+      try { await data.setUnity(since); d.close(); play('success'); el._mapDispose?.(); render(el, [], { view: v }); }
+      catch { play('error'); toast(t('rulesNotPublished')); d.close(); }
+    };
+  };
+  $('#unreset', el)?.addEventListener('click', () => unityConfirm(t('unityResetText'), new Date().toISOString()));
+  $('#unrestore', el)?.addEventListener('click', () => unityConfirm(t('unityRestoreText'), null));
 
   function closeSheet() {
     sheet.classList.remove('open');

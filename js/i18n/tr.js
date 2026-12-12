@@ -379,4 +379,12 @@ export default {
   deleteUserNote: "Giriş hesabının kendisi Firebase Authentication’da kalır; e-postanın yeniden kullanılmasını istersen oradan sil.",
   deleteUser: "Kullanıcıyı sil",
   userDeleted: "Kullanıcı silindi.",
+  confirm: "Onayla",
+  beforeAfter: "Buluşmalardan önce ve sonra harita",
+  mapBefore: "Önce",
+  mapAfter: "Sonra",
+  unityReset: "Haritayı sıfırla",
+  unityRestore: "Önceki birliği geri getir",
+  unityResetText: "Harita herkes için özgün sınırlarına döner; buluşmalar ve katılan ülkeleri kayıtlı kalır. Bundan sonra biten buluşmalar birliği yeniden başlatır; önceki birliği istediğin zaman geri getirebilirsin.",
+  unityRestoreText: "Birlik, başlangıçtan beri tüm buluşmaların kurduğu hâliyle herkes için geri gelir.",
 };

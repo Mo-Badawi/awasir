@@ -521,3 +521,11 @@ html:not([lang=ar]) :where(p,div)[lang=ar]{text-align:match-parent}
 .badge.soft{background:var(--soft);color:var(--muted)}
 label.check{display:flex;align-items:center;gap:8px;margin-top:12px;font-weight:500}
 @media (max-width:480px){.urow{flex-wrap:wrap}.uacts{flex-direction:row;width:100%;padding-inline-start:50px}}
+
+/* قبل وبعد: الخريطة الأصلية بحدودها (للعرض فقط) */
+.mapsearch .ba{display:flex;width:max-content;margin-top:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.map.before path.uni{fill:var(--land)}
+.map.before path.uni.has{fill:var(--land-has)}
+.map.before .seam{display:none}
+.unity-adm{margin-top:8px}
+.unity-adm .chip{box-shadow:0 2px 8px rgba(0,0,0,.08);background:var(--card)}

@@ -86,6 +86,12 @@ service cloud.firestore {
         request.resource.data.keys().hasOnly(['present', 'at'])
         && request.resource.data.present is map && request.resource.data.present.size() <= 3000));
     }
+    // «أرض واحدة بلا حدود»: إعادة الخريطة إلى أصلها أو استرجاع الوحدة، للمشرف العام وحده
+    match /config/unity {
+      allow read: if true;
+      allow write: if isSuper() && request.resource.data.keys().hasOnly(['since', 'at'])
+        && (request.resource.data.since == null || str(request.resource.data.since, 40));
+    }
     match /config/agenda {
       allow read: if true;
       allow write: if isAdmin() && request.resource.data.list is list && request.resource.data.list.size() <= 20;

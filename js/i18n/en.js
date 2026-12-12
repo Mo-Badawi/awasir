@@ -379,4 +379,12 @@ export default {
   deleteUserNote: "The sign-in account itself stays in Firebase Authentication; delete it there if you want the email to be usable again.",
   deleteUser: "Delete user",
   userDeleted: "User deleted.",
+  confirm: "Confirm",
+  beforeAfter: "The map before and after our meetings",
+  mapBefore: "Before",
+  mapAfter: "After",
+  unityReset: "Reset the map",
+  unityRestore: "Restore the earlier union",
+  unityResetText: "The map returns to its original borders for everyone; meetings and their participating countries stay saved. Meetings that end from now on start the union afresh, and you can restore the earlier union at any time.",
+  unityRestoreText: "The union returns as built by every meeting since the start, for everyone.",
 };

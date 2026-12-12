@@ -3,6 +3,7 @@
 //   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[], joined[], agenda?[] }
 //   meetings/{id}/rsvps/{uid}   { going, country, at }  ← العدد بتجميع count()، والبلدان المشاركة من going=true
 //   config/agenda               { list[] }  ← سير اللقاء المعتاد
+//   config/unity                { since, at } ← إعادة الخريطة إلى أصلها: لا تُحسب اللقاءات المنتهية قبل since
 //   attendance/{meetingId}      { present: {uid: true|false}, at }  ← يأخذه المشرف: true حضر، false سجّل ولم يحضر
 //   words/{id}                  { w, m, ex, lat, country, by, uid, at }
 //   users/{uid}                 { name, country, photo, role, guest, at }
@@ -79,6 +80,14 @@ export const data = {
     await F.deleteDoc(F.doc(db, 'attendance', id)).catch(() => {});
   },
   async saveAgenda(list) { await F.setDoc(F.doc(db, 'config', 'agenda'), { list: clean(list) }); },
+
+  /** «أرض واحدة بلا حدود»: متى أُعيدت الخريطة إلى أصلها (null: لم تُعد) */
+  async getUnity() {
+    const s = await F.getDoc(F.doc(db, 'config', 'unity')).catch(() => null);
+    return { since: s?.exists() ? s.data().since || null : null };
+  },
+  /** للمشرف العام (تفرضه القواعد): since وقتٌ بصيغة ISO لإعادة الخريطة، أو null لاسترجاع الوحدة كلها */
+  async setUnity(since) { await F.setDoc(F.doc(db, 'config', 'unity'), { since: since || null, at: F.serverTimestamp() }); },
 
   async getRsvp(meetingId, uid = me()) {
     if (!uid) return false;

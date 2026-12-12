@@ -58,6 +58,10 @@ export const data = {
     return edits.saved[id];
   },
 
+  /** «أرض واحدة بلا حدود»: متى أُعيدت الخريطة إلى أصلها (محليًا على هذا الجهاز) */
+  async getUnity() { return { since: store.get('unitySince', null) }; },
+  async setUnity(since) { if (since) store.set('unitySince', since); else store.remove('unitySince'); },
+
   /** للمشرف: سير اللقاء الافتراضي (الفقرات وأوقاتها). */
   async saveAgenda(list) {
     const edits = store.get('meetingEdits', { saved: {}, deleted: [] });

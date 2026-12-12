@@ -13,13 +13,16 @@ export function meetingEnded(m, now = Date.now()) {
 export const meetingCountries = m => [...new Set([...(m.countries || []), ...(m.joined || [])])];
 
 /** يجمع البلدان في كيانات (اتحاد ومجموعات منفصلة). يُرجع: الرمز ← ممثّل الكيان، لكل بلد ارتبط بغيره.
- *  parentOf: الإقليم ← بلده الأم (كردستان العراق ← العراق)، فيُحسب الإقليم بلده الأم. */
-export function unions(meetings, now = Date.now(), parentOf = {}) {
+ *  parentOf: الإقليم ← بلده الأم (كردستان العراق ← العراق)، فيُحسب الإقليم بلده الأم.
+ *  since: وقت إعادة الخريطة إلى أصلها، فلا يُحسب لقاء انتهى قبله. */
+export function unions(meetings, now = Date.now(), parentOf = {}, since = null) {
+  const from = since ? Date.parse(since) : -Infinity;
   const parent = new Map();
   const find = x => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
   const add = x => { if (!parent.has(x)) parent.set(x, x); };
   for (const m of meetings) {
-    if (!meetingEnded(m, now)) continue;
+    // لم ينتهِ بعد، أو انتهى قبل إعادة الخريطة إلى أصلها
+    if (!meetingEnded(m, now) || meetingEnded(m, from)) continue;
     const list = [...new Set(meetingCountries(m).map(c => parentOf[c] || c))];
     if (list.length < 2) continue;
     list.forEach(add);
