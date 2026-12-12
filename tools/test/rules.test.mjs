@@ -80,6 +80,16 @@ test('القاموس: الكلمة باسم صاحبها، ويحذفها هو �
   await assertFails(getDoc(doc(as(null), 'words/w1')));
 });
 
+test('سجل الحضور والغياب: يكتبه المشرف ويقرؤه الأعضاء', async () => {
+  await assertSucceeds(setDoc(doc(as('admin1'), 'attendance/m1'), { present: { ali: true, zaid: false }, at: serverTimestamp() }));
+  await assertSucceeds(getDoc(doc(as('ali'), 'attendance/m1')));
+  await assertFails(getDoc(doc(as(null), 'attendance/m1')));
+  await assertFails(setDoc(doc(as('ali'), 'attendance/m1'), { present: { ali: true } }));
+  await assertFails(setDoc(doc(as('admin1'), 'attendance/m1'), { present: 'all', at: serverTimestamp() }));
+  await assertFails(setDoc(doc(as('admin1'), 'attendance/m1'), { present: {}, note: 'x' }));
+  await assertSucceeds(deleteDoc(doc(as('admin1'), 'attendance/m1')));
+});
+
 test('كل ما عدا ذلك مغلق', async () => {
   await assertFails(setDoc(doc(as('admin1'), 'secrets/x'), { a: 1 }));
   await assertFails(getDoc(doc(as('ali'), 'config/other')));

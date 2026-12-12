@@ -34,6 +34,7 @@ async function load(user) {
   profile = {
     uid: user.uid, email: user.email || '', name: d.name || '', country: d.country || '', photo: d.photo || '',
     role: d.role === 'admin' ? 'admin' : 'member', guest: user.isAnonymous,
+    at: d.at?.toDate?.().toISOString() || '',
   };
   return profile;
 }
@@ -105,7 +106,7 @@ export const auth = {
   /** للمشرف: كل الأعضاء مع أدوارهم (دون البريد). */
   listMembers: () => wrap(async () => {
     const snap = await F.getDocs(F.query(F.collection(db, 'users'), F.limit(1000)));
-    return snap.docs.map(d => ({ uid: d.id, name: d.data().name || '', country: d.data().country || '', role: d.data().role || 'member', guest: !!d.data().guest }));
+    return snap.docs.map(d => ({ uid: d.id, name: d.data().name || '', country: d.data().country || '', role: d.data().role || 'member', guest: !!d.data().guest, at: d.data().at?.toDate?.().toISOString() || '' }));
   }),
 
   /** للمشرف: setRole(uid, 'admin' | 'member') */

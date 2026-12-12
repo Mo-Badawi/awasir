@@ -478,3 +478,18 @@ html[lang=ar] .map .wname{letter-spacing:0} /* تباعد الحروف يقطّ�
 /* نص عربي داخل صفحة إنجليزية أو تركية: يُعزل اتجاهه كي لا تنقلب علامات التنصيص والترقيم */
 :where([lang=ar]){direction:rtl;unicode-bidi:isolate}
 html:not([lang=ar]) :where(p,div)[lang=ar]{text-align:match-parent}
+
+/* الحضور والتقييم */
+.chip.gold{background:var(--gold);color:#2A2205;border-color:var(--gold)}
+.att-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.att-tools .search{flex:1;min-width:180px;margin:0}
+.att-list{max-height:52vh;overflow:auto}
+.segs.att{flex:none;flex-wrap:nowrap}
+.segs.att button{min-height:36px;padding:0 10px;font-size:13px}
+.segs.att button.on.present{background:var(--brand);color:var(--on-brand)}
+.segs.att button.on.absent{background:var(--coral);color:#fff}
+.rate{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:2px}
+.stars{color:var(--gold);letter-spacing:1px;font-size:14px;line-height:1}
+.stars i{font-style:normal;color:var(--line)}
+.stars.none{color:var(--muted);font-size:12px;letter-spacing:0}
+#myrate .stars{font-size:22px}

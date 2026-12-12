@@ -5,11 +5,17 @@ import { flagHtml } from '../lib/flag.js';
 import { t, pick } from '../lib/i18n.js';
 import { norm } from '../lib/text.js';
 import { play } from '../lib/sound.js';
+import { ratingFor, starsHtml, ratingText } from '../lib/rating.js';
 
 export async function render(el) {
   if (!auth.isAdmin?.() || !auth.listMembers) { location.hash = 'profile'; return; }
   el.innerHTML = `<p class="loading">…</p>`;
-  const [members, map] = await Promise.all([auth.listMembers(), data.getMap()]);
+  const [members, map, { meetings }, attendance] = await Promise.all([
+    auth.listMembers(), data.getMap(), data.getMeetings(), data.getAllAttendance?.() || {},
+  ]);
+  // تقييم كل عضو بحضوره منذ انضمامه
+  for (const m of members) m.r = ratingFor(m.uid, m.at, meetings, attendance);
+  const taken = Object.keys(attendance).length;
   const names = Object.fromEntries(map.countries.map(c => [c.id, pick(c.n)]));
   const meId = auth.current()?.uid;
   // المشرفون أولًا ثم بالأسماء، والضيوف بلا أسماء في الآخر
@@ -22,18 +28,24 @@ export async function render(el) {
   </div></section>
   <div class="wrap section" style="max-width:640px">
     <div class="search"><input id="mq" type="search" placeholder="${esc(t('searchMembers'))}" aria-label="${esc(t('searchMembers'))}"></div>
-    <p class="small muted">${esc(t('membersCount', { n: num(members.length) }))}</p>
+    <div class="h-row"><p class="small muted" style="margin:0">${esc(t('membersCount', { n: num(members.length) }))} · ${esc(t('meetingsTaken', { n: num(taken) }))}</p>
+      <div class="segs" role="radiogroup" id="msort">
+        ${[['name', 'sortByName'], ['rating', 'sortByRating']].map(([v, k], i) => `<button type="button" role="radio" data-v="${v}" class="${i ? '' : 'on'}" aria-checked="${!i}">${esc(t(k))}</button>`).join('')}
+      </div></div>
+    <p class="hint">${esc(t('ratingHelp'))}</p>
     <div class="card" style="padding:0" id="ml"></div>
   </div>`;
 
   const draw = () => {
     const q = norm($('#mq', el).value.trim());
     const list = members.filter(m => !q || norm(m.name).includes(q));
+    if (sort === 'rating') list.sort((a, b) => (b.r.score ?? -1) - (a.r.score ?? -1) || b.r.came - a.r.came || a.r.noShow - b.r.noShow);
     $('#ml', el).innerHTML = list.map(m => `
       <div class="mem">
         ${m.country ? flagHtml(m.country) : '<span class="flag"></span>'}
         <div class="who"><b>${esc(m.name || t('guestNoName'))}${m.uid === meId ? ` <span class="tag">${esc(t('you'))}</span>` : ''}</b>
-          <span class="small muted">${esc(names[m.country] || '')}</span></div>
+          <span class="small muted">${esc(names[m.country] || '')}</span>
+          <span class="rate">${starsHtml(m.r)} <span class="small muted">${esc(ratingText(m.r, num))}</span></span></div>
         ${m.role === 'admin' ? `<span class="badge">${esc(t('adminBadge'))}</span>` : ''}
         <button class="chip${m.role === 'admin' ? ' danger' : ''}" data-uid="${esc(m.uid)}">${esc(t(m.role === 'admin' ? 'makeMember' : 'makeAdmin'))}</button>
       </div>`).join('');
@@ -47,6 +59,12 @@ export async function render(el) {
       draw();
     });
   };
+  let sort = 'name';
+  $$('#msort button', el).forEach(b => b.onclick = () => {
+    sort = b.dataset.v;
+    $$('#msort button', el).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+    play('toggle'); draw();
+  });
   $('#mq', el).oninput = draw;
   draw();
 }
