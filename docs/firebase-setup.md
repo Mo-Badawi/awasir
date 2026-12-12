@@ -43,6 +43,7 @@
 | `users/{uid}` | name, country, photo, guest, role, at | صاحبه (عدا role)، والمشرف يغيّر role |
 | `meetings/{id}` | اللقاء كاملًا | المشرف |
 | `meetings/{id}/rsvps/{uid}` | going, country, at | صاحبه |
+| `attendance/{meetingId}` | present {uid: bool}, at | المشرف (ويقرؤه الأعضاء) |
 | `config/agenda` | السير المعتاد للقاء | المشرف |
 | `words/{id}` | كلمة في القاموس | صاحبها ينشئ ويحذف، والمشرف يحذف |
 
