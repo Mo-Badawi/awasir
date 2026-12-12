@@ -86,6 +86,8 @@ export default {
   cardMissingHelp: '{name} ülkesindensen, onu bize en iyi sen tanıtırsın: yemeklerini, geleneklerini ve tuhaf kelimelerini. Gruptaki düzenleyicilere haber ver.',
 
   countryNotFound: 'Ülke bulunamadı.',
+  partOf: '{name} içinde bir bölge',
+  parentCountry: 'Ülke',
   backToMap: 'Haritaya dön',
   backArrowMap: '← Harita',
   countrySections: 'Ülke bölümleri',

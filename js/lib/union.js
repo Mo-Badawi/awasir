@@ -12,14 +12,15 @@ export function meetingEnded(m, now = Date.now()) {
 /** بلدان اللقاء كلها: بلدا الفقرة ثم المشاركون، بلا تكرار. */
 export const meetingCountries = m => [...new Set([...(m.countries || []), ...(m.joined || [])])];
 
-/** يجمع البلدان في كيانات (اتحاد ومجموعات منفصلة). يُرجع: الرمز ← ممثّل الكيان، لكل بلد ارتبط بغيره. */
-export function unions(meetings, now = Date.now()) {
+/** يجمع البلدان في كيانات (اتحاد ومجموعات منفصلة). يُرجع: الرمز ← ممثّل الكيان، لكل بلد ارتبط بغيره.
+ *  parentOf: الإقليم ← بلده الأم (كردستان العراق ← العراق)، فيُحسب الإقليم بلده الأم. */
+export function unions(meetings, now = Date.now(), parentOf = {}) {
   const parent = new Map();
   const find = x => { while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); } return x; };
   const add = x => { if (!parent.has(x)) parent.set(x, x); };
   for (const m of meetings) {
     if (!meetingEnded(m, now)) continue;
-    const list = meetingCountries(m);
+    const list = [...new Set(meetingCountries(m).map(c => parentOf[c] || c))];
     if (list.length < 2) continue;
     list.forEach(add);
     for (const c of list.slice(1)) parent.set(find(c), find(list[0]));

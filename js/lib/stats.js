@@ -21,10 +21,10 @@ export function statRows(meta, { full = true } = {}) {
     if (full) {
       rows.push([t('currency'), pick(s.currency.name) + (s.currency.code ? ` (${s.currency.code})` : '')]);
       rows.push([t('officialLangs'), pick(s.langs)]);
-      rows.push([t('nationalDay'), dayText(s.day)]);
+      if (s.day) rows.push([t('nationalDay'), dayText(s.day)]);
       rows.push([t('timeZone'), tzText(s.tz)]);
       rows.push([t('callingCode'), `\u2066${s.dial}\u2069`]);
-      rows.push([t('webDomain'), `\u2066.${meta.code.toLowerCase()}\u2069`]);
+      rows.push([t('webDomain'), `\u2066.${s.domain || meta.code.toLowerCase()}\u2069`]);
     }
   }
   return rows.filter(Boolean);

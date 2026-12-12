@@ -86,6 +86,8 @@ export default {
   cardMissingHelp: 'If you’re from {name}, you’re the best person to introduce it: its food, customs and funny words. Tell the organisers in the group.',
 
   countryNotFound: 'Country not found.',
+  partOf: 'A region of {name}',
+  parentCountry: 'Country',
   backToMap: 'Back to the map',
   backArrowMap: '← Map',
   countrySections: 'Country sections',

@@ -42,6 +42,7 @@ const NAME_OVERRIDES = {
   PS: { ar: 'فلسطين', en: 'Palestine', tr: 'Filistin' },
   XK: { ar: 'كوسوفو', en: 'Kosovo', tr: 'Kosova' },
   MA: { ar: 'المغرب', en: 'Morocco', tr: 'Fas' },
+  XR: { ar: 'إقليم كردستان', en: 'Kurdistan Region', tr: 'Kürdistan Bölgesi' },
 };
 const names = (code, fallback) => NAME_OVERRIDES[code] || Object.fromEntries(['ar', 'en', 'tr'].map(l => [l, countries.getName(code, l) || fallback]));
 
@@ -88,7 +89,21 @@ const d3wind = mp => mp.map(p => p.map(r => r.slice().reverse()))
   const km2 = g => Math.round(d3geo.geoArea(g) * 6371 ** 2);
   console.log('Golan km²≈', km2({ type: 'MultiPolygon', coordinates: d3wind(piece) }), 'PS km²≈', km2(geo.get('PS')));
 }
-// ٣) طوبولوجيا جديدة تتشارك فيها البلدان حدودها، ثم تبسيطها
+// ٣) الأقاليم: مناطق داخل بلد تُرسم فوقه ولها بطاقتها، والبلد الأم يبقى كاملًا (p: رمزه).
+// رمز الإقليم من حرفين من الرموز التي يتركها معيار ISO للاستخدام الخاص (X…)، لأن ملف العضو يحفظ البلد بحرفين.
+// إقليم كردستان العراق: محافظات دهوك وأربيل والسليمانية (ومعها حلبجة) من طبقة المحافظات في Natural Earth (tools/kurdistan.json).
+const REGIONS = { XR: { parent: 'IQ', file: './kurdistan.json' } };
+for (const [code, { parent, file }] of Object.entries(REGIONS)) {
+  const src = JSON.parse(readFileSync(new URL(file, import.meta.url)));
+  const whole = pc.union(...src.features.map(f => polys(f.geometry)));
+  const g = { type: 'MultiPolygon', coordinates: d3wind(pc.intersection(polys(geo.get(parent)), whole)) };
+  geo.set(code, g);
+  facts[code] = { a: Math.round(d3geo.geoArea(g) * 6371 ** 2), r: facts[parent].r };
+  console.log(code, 'km²≈', facts[code].a);
+}
+const parentOf = id => REGIONS[id]?.parent;
+
+// ٤) طوبولوجيا جديدة تتشارك فيها البلدان حدودها، ثم تبسيطها
 const fc = {
   type: 'FeatureCollection',
   features: [...[...geo].map(([id, geometry]) => ({ type: 'Feature', id, geometry })),
@@ -145,9 +160,10 @@ geoms.forEach((g, i) => {
   const { d, l, f: fb, small } = shape(feature(simple, g));
   if (!d) return;
   const f = facts[g.id] || {};
-  out.push({ id: g.id, n: names(g.id), a: f.a, r: f.r, d, l, f: fb, ...(small ? { s: 1 } : {}), i });
+  out.push({ id: g.id, n: names(g.id), a: f.a, r: f.r, d, l, f: fb, ...(small ? { s: 1 } : {}), ...(parentOf(g.id) ? { p: parentOf(g.id) } : {}), i });
 });
-out.sort((a, b) => a.id.localeCompare(b.id));
+// الأقاليم في آخر القائمة لتُرسم فوق بلدانها
+out.sort((a, b) => (!!a.p - !!b.p) || a.id.localeCompare(b.id));
 
 // حدود كل جارين على حدة، لتختفي حين يلتقي البلدان في لقاء (انظر js/lib/union.js)
 const idx = new Map(out.map((c, k) => [c.i, k]));
@@ -159,6 +175,7 @@ for (const [gi, list] of nb.entries()) {
     const d = path(mesh(simple, simple.objects.c, (x, y) => (x === geoms[gi] && y === geoms[gj]) || (x === geoms[gj] && y === geoms[gi])));
     if (!d) continue;
     const [a, b] = [out[idx.get(gi)].id, out[idx.get(gj)].id].sort();
+    if (parentOf(a) || parentOf(b)) continue; // حدود الإقليم داخلية: لا تزول ولا تُحسب
     borders.push([a, b, d]);
   }
 }

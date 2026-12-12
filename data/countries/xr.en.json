@@ -1,0 +1,355 @@
+{
+ "tagline": "Land of mountains, waterfalls and Newroz, in northern Iraq",
+ "intro": [
+  "The Kurdistan Region is a federal region in northern Iraq, recognised by the Iraqi constitution of 2005, with a parliament and government seated in Erbil. It includes the governorates of Erbil, Sulaymaniyah, Duhok and Halabja, between the Zagros and Taurus ranges, watered by the Great Zab, the Little Zab and the Khabur.",
+  "Most of its people are Muslim Kurds, living alongside Arabs, Turkmens and Syriac Christians. Islam reached these mountains early, and great scholars came from here, such as Ibn al-Salah of Shahrazur and Ibn Khallikan of Erbil; Sultan Saladin was of Kurdish descent."
+ ],
+ "facts": [
+  {
+   "k": "Language",
+   "v": "Kurdish, in its Sorani and Badini dialects, and Arabic"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Cheekha Dar (about 3,611 m), the highest point in Iraq"
+  },
+  {
+   "k": "Climate",
+   "v": "Mild summers in the mountains, cold snowy winters"
+  },
+  {
+   "k": "Rivers",
+   "v": "The Great Zab, Little Zab, Khabur and Sirwan, all flowing into the Tigris"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Erbil",
+   "desc": "The regional capital, called Hewlêr in Kurdish. Its citadel crowns a mound in the city centre, with the old bazaar below and the resort of Shaqlawa nearby."
+  },
+  {
+   "name": "Sulaymaniyah",
+   "desc": "A city of poetry and culture, founded by the Baban prince Ibrahim Pasha in 1784, ringed by the Goyje and Azmar mountains, with Lake Dukan nearby."
+  },
+  {
+   "name": "Duhok and Badinan",
+   "desc": "Its people speak Badini; here are Zakho and its stone bridge, Amadiya on a mountaintop, and the Duhok dam."
+  },
+  {
+   "name": "Halabja and Hawraman",
+   "desc": "The newest governorate, by the Hawraman mountains, known for its pomegranates and orchards, and remembered for the tragedy of 1988 that took thousands of its people."
+  }
+ ],
+ "places": [
+  {
+   "name": "Erbil Citadel",
+   "city": "Erbil",
+   "desc": "One of the oldest continuously inhabited places in the world, a UNESCO World Heritage Site since 2014."
+  },
+  {
+   "name": "Gali Ali Beg waterfall",
+   "city": "Rawanduz",
+   "desc": "A waterfall in a narrow mountain gorge, pictured on the Iraqi 5,000-dinar note, visited from all over Iraq in summer."
+  },
+  {
+   "name": "Delal Bridge",
+   "city": "Zakho",
+   "desc": "An old arched stone bridge over the Khabur river, the emblem of Zakho."
+  },
+  {
+   "name": "Amadiya",
+   "city": "Duhok",
+   "desc": "An old town on a round rocky plateau atop a mountain, seen from afar as if hanging in the sky."
+  },
+  {
+   "name": "Lake Dukan",
+   "city": "Sulaymaniyah",
+   "desc": "A wide lake behind a dam on the Little Zab, surrounded by hills, a favourite for family outings."
+  }
+ ],
+ "people": [
+  {
+   "name": "Saladin",
+   "years": "532–589 AH",
+   "desc": "A sultan of Kurdish descent born in Tikrit, who united Egypt and Syria and liberated Jerusalem in 583 AH.",
+   "initial": "S"
+  },
+  {
+   "name": "Ibn al-Salah al-Shahrazuri",
+   "years": "577–643 AH",
+   "desc": "A hadith scholar from Shahrazur near Sulaymaniyah, whose Muqaddima is a foundational text of the hadith sciences.",
+   "initial": "S"
+  },
+  {
+   "name": "Ibn Khallikan",
+   "years": "608–681 AH",
+   "desc": "A historian and judge born in Erbil, author of Wafayat al-A‘yan, a great biographical dictionary.",
+   "initial": "K"
+  },
+  {
+   "name": "Nali",
+   "years": "c. 1800–1873",
+   "desc": "A poet from Shahrazur, among the first to write poetry in Sorani; his verse is still loved by Kurds.",
+   "initial": "N"
+  }
+ ],
+ "foodIntro": "Kurdish food is mountain food: bulgur, rice and yogurt, lamb, thin tannour bread, and strong tea that never stops.",
+ "food": [
+  {
+   "name": "Quzi",
+   "region": "All the region",
+   "when": "feasts and weddings",
+   "desc": "A whole lamb slow-cooked and served on rice with nuts and raisins."
+  },
+  {
+   "name": "Yaprax",
+   "region": "Every home",
+   "when": "Fridays",
+   "desc": "Kurdish dolma: vine leaves, onions and courgettes stuffed with rice, cooked with pomegranate molasses or lemon."
+  },
+  {
+   "name": "Shila u brinj",
+   "region": "All the region",
+   "desc": "A stew of beans, okra or vegetables with rice, the everyday home lunch."
+  },
+  {
+   "name": "Kurdish kibbeh (kutilk)",
+   "region": "Duhok and Erbil",
+   "desc": "Bulgur shells stuffed with meat and onion, simmered in broth or fried."
+  },
+  {
+   "name": "Nani tiri",
+   "region": "The villages",
+   "desc": "Paper-thin bread baked on a saj; it keeps for days and softens with a sprinkle of water."
+  },
+  {
+   "name": "Mastaw",
+   "region": "All the region",
+   "when": "with summer lunch",
+   "desc": "Yogurt whisked with water, salt and sometimes mint, drunk cold."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Newroz",
+   "body": "The spring festival on 21 March: fires are lit on the mountains and families go out into nature in bright Kurdish clothes; the town of Akre is famous for its celebrations."
+  },
+  {
+   "title": "Seyran",
+   "body": "The family outing to the mountains and springs, with samovar, tea and food, the joy of spring and Fridays."
+  },
+  {
+   "title": "Halparke",
+   "body": "The Kurdish line dance, dancers linked by hands and shoulders, led by the sarchopi waving a handkerchief to the drum and zurna."
+  },
+  {
+   "title": "Kurdish dress",
+   "body": "Men wear wide sharwal trousers with a broad sash; women wear long colourful sequinned dresses, for holidays and weddings."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Heyran",
+   "desc": "A long-breathed, wistful Kurdish song of longing, love and the mountains."
+  },
+  {
+   "name": "Dahol and zurna",
+   "desc": "No Kurdish wedding is complete without the big drum and the zurna pipe, driving the dance for hours."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Man al-sama (gezo)",
+   "place": "The region’s mountains",
+   "desc": "A sweet made from manna gathered from oak leaves, carried home as a gift all over Iraq."
+  },
+  {
+   "name": "Halabja pomegranates",
+   "place": "Halabja",
+   "desc": "Big sweet pomegranates, celebrated with festivals at harvest time."
+  },
+  {
+   "name": "Iraq’s summer resorts",
+   "place": "Shaqlawa and Sulav",
+   "desc": "Families from Baghdad and the south flee the summer heat here, and Arabs and Kurds meet in the mountains."
+  },
+  {
+   "name": "Mountain honey",
+   "place": "Badinan and Hawraman",
+   "desc": "Wildflower honey from the high mountains, sold in the markets in its comb."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Kurdish is a language of its own from the Iranian family, not an Arabic dialect. In Iraq it is written in Arabic letters plus extra ones such as ڵ, ڕ, ێ and ۆ. Erbil and Sulaymaniyah speak Sorani, Duhok speaks Badini (a form of Kurmanji), and Hawrami is spoken near Halabja. Many Arabic words came in through religion, alongside Kurdish ones like nwêj for prayer and Xwa for God."
+  ],
+  "variants": [
+   {
+    "name": "Sorani (Erbil and Sulaymaniyah)",
+    "say": "چۆنی؟ باشی؟",
+    "lat": "çonî? başî?",
+    "desc": "Çonî is “how are you”; başî is “are you well”."
+   },
+   {
+    "name": "Badini (Duhok and Zakho)",
+    "say": "تو چاوانی؟ باشی؟",
+    "lat": "tu çawanî? başî?",
+    "desc": "Close to the Kurdish of Türkiye and Syria, so its speakers understand the Kurds of Mardin and Qamishli."
+   }
+  ],
+  "funFact": "“Newroz” means “new day”: nwê is new and roj is day.",
+  "words": [
+   {
+    "w": "سڵاو",
+    "lat": "slaw",
+    "m": "hello",
+    "ex": "سڵاو، چۆنی؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سوپاس",
+    "lat": "supas",
+    "m": "thank you",
+    "ex": "زۆر سوپاس",
+    "tag": "daily"
+   },
+   {
+    "w": "بەڵێ",
+    "lat": "bełê",
+    "m": "yes",
+    "ex": "بەڵێ، دێم",
+    "tag": "daily"
+   },
+   {
+    "w": "زۆر",
+    "lat": "zor",
+    "m": "very, a lot",
+    "ex": "زۆر جوانە",
+    "tag": "daily"
+   },
+   {
+    "w": "باش",
+    "lat": "baş",
+    "m": "good",
+    "ex": "باشم، سوپاس",
+    "tag": "daily"
+   },
+   {
+    "w": "ببورە",
+    "lat": "bibûre",
+    "m": "sorry, excuse me",
+    "ex": "ببورە کاکە",
+    "tag": "daily"
+   },
+   {
+    "w": "کاکە",
+    "lat": "kake",
+    "m": "brother, sir (respectful)",
+    "ex": "کاکە ئەحمەد",
+    "tag": "family"
+   },
+   {
+    "w": "دایک",
+    "lat": "dayk",
+    "m": "mother",
+    "ex": "دایکم لە ماڵە",
+    "tag": "family"
+   },
+   {
+    "w": "ماڵ",
+    "lat": "mał",
+    "m": "home, family",
+    "ex": "بەخێربێن بۆ ماڵمان",
+    "tag": "home"
+   },
+   {
+    "w": "ئاو",
+    "lat": "aw",
+    "m": "water",
+    "ex": "ئاوی سارد",
+    "tag": "food"
+   },
+   {
+    "w": "چا",
+    "lat": "ça",
+    "m": "tea",
+    "ex": "چا دەخۆیتەوە؟",
+    "tag": "food"
+   },
+   {
+    "w": "جوان",
+    "lat": "ciwan",
+    "m": "beautiful",
+    "ex": "شاخەکان جوانن",
+    "tag": "feelings"
+   },
+   {
+    "w": "دڵ",
+    "lat": "dił",
+    "m": "heart",
+    "ex": "دڵم خۆشە",
+    "tag": "feelings"
+   },
+   {
+    "w": "نان",
+    "lat": "nan",
+    "m": "bread, and food in general",
+    "ex": "نانت خوارد؟",
+    "tag": "tricky",
+    "note": "“Nanit xward?” means “have you eaten?”, not “did you eat bread?”"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "سڵاو، بەخێربێیت",
+    "sayLat": "slaw, bexêrbêyt",
+    "reply": "بەخێر بمێنیت",
+    "replyLat": "bexêr bimênît",
+    "when": "welcoming a guest"
+   },
+   {
+    "say": "چۆنی؟",
+    "sayLat": "çonî?",
+    "reply": "باشم، سوپاس. تۆ چۆنی؟",
+    "replyLat": "başim, supas. to çonî?",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "جەژنت پیرۆز بێت",
+    "sayLat": "cejnit pîroz bêt",
+    "reply": "جەژنی تۆش پیرۆز بێت",
+    "replyLat": "cejnî toş pîroz bêt",
+    "when": "Eid greetings"
+   },
+   {
+    "say": "نەورۆزت پیرۆز بێت",
+    "sayLat": "newrozit pîroz bêt",
+    "reply": "نەورۆزی تۆش پیرۆز بێت",
+    "replyLat": "newrozî toş pîroz bêt",
+    "when": "at Newroz"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "چیا بە چیا ناگات، مرۆڤ بە مرۆڤ دەگات",
+    "lat": "çiya be çiya nagat, mirov be mirov degat",
+    "m": "mountain never meets mountain, but people meet people"
+   },
+   {
+    "p": "دڵۆپ دڵۆپ دەبێتە دەریا",
+    "lat": "diłop diłop debête derya",
+    "m": "drop by drop becomes a sea"
+   },
+   {
+    "p": "دەست دەست دەشوات، هەردووکیش دەموچاو",
+    "lat": "dest dest deşwat, herdûkîş demuçaw",
+    "m": "a hand washes a hand, and both wash the face"
+   },
+   {
+    "p": "ئاگر لە کوێ بکەوێت، ئەوێ دەسووتێنێت",
+    "lat": "agir le kwê bikewêt, ewê desûtênêt",
+    "m": "fire burns where it falls: only the sufferer knows the pain"
+   }
+  ]
+ }
+}

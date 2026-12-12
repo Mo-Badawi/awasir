@@ -8,6 +8,7 @@ import { play } from '../lib/sound.js';
 import { settings } from '../lib/settings.js';
 import { oriented, flipView } from '../lib/orient.js';
 import { unions, goneBorders } from '../lib/union.js';
+import { statRows } from '../lib/stats.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 // حجم خط أسماء الماء على الشاشة بالبكسل، وإزاحة مستوى التكبير ليناسب شاشة الجوال
@@ -22,7 +23,9 @@ export async function render(el, [param] = [], opts = {}) {
   const south = settings.get('mapSouth') !== false;
   const map = oriented(raw, south);
   // البلدان التي جمعتها اللقاءات: تختفي الحدود بينها
-  const groups = unions(meetings);
+  // الإقليم (مثل كردستان العراق) يدخل الكيانات باسم بلده الأم، وحدوده داخلية لا تزول
+  const parentOf = Object.fromEntries(map.countries.filter(c => c.p).map(c => [c.id, c.p]));
+  const groups = unions(meetings, Date.now(), parentOf);
   const gone = goneBorders(map.borders || [], groups);
   const united = new Set(gone.flatMap(([a, b]) => [a, b]));
   const L = lang();
@@ -75,7 +78,8 @@ export async function render(el, [param] = [], opts = {}) {
     p.setAttribute('d', c.d);
     p.dataset.id = c.id;
     if (meta[c.id]?.ready) p.classList.add('has');
-    if (united.has(c.id)) p.classList.add('uni');
+    if (united.has(c.p || c.id)) p.classList.add('uni');
+    if (c.p) p.classList.add('subland');
     const tt = document.createElementNS(NS, 'title');
     tt.textContent = pick(c.n);
     p.append(tt);
@@ -322,6 +326,7 @@ export async function render(el, [param] = [], opts = {}) {
     dots[id]?.classList.add('sel');
     setPicker($('.mapsearch .picker', el), id);
     lands.append(p); // إلى الواجهة
+    raiseRegions(id);
     $$('.seam', el).forEach(s => s.classList.toggle('off', s.dataset.pair.includes(id)));
     $$('#chips .chip', el).forEach(b => b.classList.toggle('on', b.dataset.id === id));
     history.replaceState(null, '', '#map-' + id.toLowerCase());
@@ -341,6 +346,7 @@ export async function render(el, [param] = [], opts = {}) {
     const name = pick(c.n);
     const basics = [
       ...(m?.stats ? statRows(m, { full: false }) : [m?.capital && [t('capital'), pick(m.capital)], c.a && [t('area'), t('areaValue', { n: num(Math.round(c.a)) })]]),
+      c.p && meta[c.p] && [t('parentCountry'), pick(meta[c.p].name)],
       c.r && [t('continent'), t('region' + c.r)],
       members[c.id] && [t('membersHere'), num(members[c.id])],
     ].filter(Boolean);
@@ -374,8 +380,14 @@ export async function render(el, [param] = [], opts = {}) {
     $('#sx', sheet).onclick = () => { play('close'); closeSheet(); };
   }
 
+  // الأقاليم تبقى فوق بلدها الأم ليمكن الضغط عليها، وتشفّ حين يُختار البلد الأم فيظهر علمه كاملًا
+  function raiseRegions(id) {
+    for (const c of map.countries) if (c.p && c.id !== id) { lands.append(paths[c.id]); paths[c.id].classList.toggle('under', c.p === id); }
+    if (byId[id]?.p) lands.append(paths[id]);
+  }
   function unselect() {
     if (!selected) return;
+    $$('.subland.under', el).forEach(r => r.classList.remove('under'));
     const p = paths[selected];
     p.classList.remove('sel', 'pulse'); p.style.fill = '';
     dots[selected]?.classList.remove('sel');

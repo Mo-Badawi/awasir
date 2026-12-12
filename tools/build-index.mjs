@@ -11,7 +11,8 @@ function copyFlags() {
   const require = createRequire(import.meta.url);
   const dir = require.resolve('flag-icons/package.json').replace('package.json', 'flags/4x3/');
   const map = JSON.parse(readFileSync(new URL('../data/map/world.json', import.meta.url)));
-  for (const { id } of map.countries) {
+  for (const { id, p } of map.countries) {
+    if (p) continue; // علم الإقليم مرسوم في assets/flags نفسها (xr.svg) لأن المكتبة لا تحويه
     const f = dir + id.toLowerCase() + '.svg';
     if (existsSync(f)) copyFileSync(f, new URL(`../assets/flags/${id.toLowerCase()}.svg`, import.meta.url));
     else console.warn('no flag', id);
@@ -23,6 +24,7 @@ const list=[
  {code:'SY',name:'سوريا',accent:'#007A3D'},
  {code:'LB',name:'لبنان',accent:'#00A651'},
  {code:'IQ',name:'العراق',accent:'#007A3D'},
+ {code:'XR',name:'إقليم كردستان',accent:'#278E43',parent:'IQ'},
  {code:'EG',name:'مصر',accent:'#CE1126'},
  {code:'YE',name:'اليمن',accent:'#CE1126'},
  {code:'SD',name:'السودان',accent:'#007229'},
@@ -54,6 +56,7 @@ const I18N = {
   SY: ['Syria', 'Suriye', 'دمشق', 'Damascus', 'Şam'],
   LB: ['Lebanon', 'Lübnan', 'بيروت', 'Beirut', 'Beyrut'],
   IQ: ['Iraq', 'Irak', 'بغداد', 'Baghdad', 'Bağdat'],
+  XR: ['Kurdistan Region', 'Kürdistan Bölgesi', 'أربيل', 'Erbil', 'Erbil'],
   EG: ['Egypt', 'Mısır', 'القاهرة', 'Cairo', 'Kahire'],
   YE: ['Yemen', 'Yemen', 'صنعاء', "Sana'a", 'Sana'],
   SD: ['Sudan', 'Sudan', 'الخرطوم', 'Khartoum', 'Hartum'],

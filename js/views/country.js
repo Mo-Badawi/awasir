@@ -18,6 +18,8 @@ export async function render(el, [code]) {
     return;
   }
   document.title = `${c.name} · ${t('appName')}`;
+  // الإقليم (مثل كردستان العراق) يدلّ على بلده الأم
+  const parent = c.parent && (await data.getCountryIndex()).find(x => x.code === c.parent);
 
   el.innerHTML = `
   <section class="hero" style="--c:${esc(c.accent)}">
@@ -27,6 +29,7 @@ export async function render(el, [code]) {
     <div class="wrap">
       <h1>${esc(c.name)}</h1>
       <p>${esc(c.tagline)}</p>
+      ${parent ? `<a class="partof" href="#country-${esc(parent.code.toLowerCase())}">${flagHtml(parent.code)}${esc(t('partOf', { name: pick(parent.name) }))}</a>` : ''}
     </div>
     ${c.motif === 'tatreez' ? '<div class="motif-tatreez" aria-hidden="true"></div>' : ''}
   </section>

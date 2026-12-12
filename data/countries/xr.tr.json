@@ -1,0 +1,355 @@
+{
+ "tagline": "Kuzey Irak’ta dağların, şelalelerin ve Nevruz’un diyarı",
+ "intro": [
+  "Kürdistan Bölgesi, 2005 Irak anayasasıyla tanınan, Kuzey Irak’ta federal bir bölgedir; parlamentosu ve hükümeti Erbil’dedir. Erbil, Süleymaniye, Duhok ve Halepçe illerini kapsar; Zagros ve Toros sıradağları arasında yer alır, Büyük Zap, Küçük Zap ve Habur nehirleri buradan akar.",
+  "Halkının çoğu Müslüman Kürtlerdir; onlarla birlikte Araplar, Türkmenler ve Süryaniler yaşar. İslam bu dağlara erken ulaştı; Şehrezurlu İbnü’s-Salâh ve Erbilli İbn Hallikân gibi büyük âlimler buradan çıktı. Sultan Selahaddin Eyyubi de Kürt asıllıdır."
+ ],
+ "facts": [
+  {
+   "k": "Dil",
+   "v": "Sorani ve Behdinani lehçeleriyle Kürtçe ve Arapça"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Cheekha Dar (yaklaşık 3.611 m), Irak’ın en yüksek noktası"
+  },
+  {
+   "k": "İklim",
+   "v": "Dağlarda ılık yazlar, karlı soğuk kışlar"
+  },
+  {
+   "k": "Nehirler",
+   "v": "Büyük Zap, Küçük Zap, Habur ve Sirvan; hepsi Dicle’ye dökülür"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Erbil",
+   "desc": "Bölgenin başkenti; Kürtçe adı Hewlêr. Kalesi şehrin ortasındaki bir höyüğün üstündedir; altında eski çarşı, yakınında Şaklava yaylası vardır."
+  },
+  {
+   "name": "Süleymaniye",
+   "desc": "Şiir ve kültür şehri; 1784’te Baban beyi İbrahim Paşa kurdu. Goyje ve Azmar dağlarıyla çevrilidir; yakınında Dukan Gölü vardır."
+  },
+  {
+   "name": "Duhok ve Behdinan",
+   "desc": "Halkı Behdinani konuşur; Zaho ve taş köprüsü, dağ tepesindeki Amediye ve Duhok barajı buradadır."
+  },
+  {
+   "name": "Halepçe ve Hevraman",
+   "desc": "Hevraman dağlarının yanındaki en yeni il; narı ve bahçeleriyle bilinir. 1988’de binlerce sakininin hayatını kaybettiği trajediyle de anılır."
+  }
+ ],
+ "places": [
+  {
+   "name": "Erbil Kalesi",
+   "city": "Erbil",
+   "desc": "Dünyanın kesintisiz yerleşilen en eski yerlerinden biri; 2014’ten beri UNESCO Dünya Mirası."
+  },
+  {
+   "name": "Gali Ali Beg şelalesi",
+   "city": "Revanduz",
+   "desc": "Dar bir dağ boğazındaki şelale; 5.000 Irak dinarlık banknotta resmi vardır, yazın tüm Irak’tan ziyaretçi gelir."
+  },
+  {
+   "name": "Delal Köprüsü",
+   "city": "Zaho",
+   "desc": "Habur nehri üzerinde kemerli eski bir taş köprü; Zaho’nun simgesi."
+  },
+  {
+   "name": "Amediye",
+   "city": "Duhok",
+   "desc": "Bir dağın tepesindeki yuvarlak kayalık düzlükte eski bir kasaba; uzaktan gökyüzüne asılı gibi görünür."
+  },
+  {
+   "name": "Dukan Gölü",
+   "city": "Süleymaniye",
+   "desc": "Küçük Zap üzerindeki barajın ardında, tepelerle çevrili geniş bir göl; aile gezilerinin gözdesi."
+  }
+ ],
+ "people": [
+  {
+   "name": "Selahaddin Eyyubi",
+   "years": "h. 532–589",
+   "desc": "Tikrit’te doğan Kürt asıllı sultan; Mısır ve Şam’ı birleştirdi, h. 583’te Kudüs’ü kurtardı.",
+   "initial": "S"
+  },
+  {
+   "name": "İbnü’s-Salâh eş-Şehrezûrî",
+   "years": "h. 577–643",
+   "desc": "Süleymaniye yakınlarındaki Şehrezurlu muhaddis; Mukaddime’si hadis usulünün temel eseridir.",
+   "initial": "Ş"
+  },
+  {
+   "name": "İbn Hallikân",
+   "years": "h. 608–681",
+   "desc": "Erbil’de doğan tarihçi ve kadı; ünlülerin biyografilerini toplayan Vefeyâtü’l-A‘yân’ın yazarı.",
+   "initial": "H"
+  },
+  {
+   "name": "Nalî",
+   "years": "y. 1800–1873",
+   "desc": "Şehrezurlu şair; Sorani lehçesiyle şiir yazan ilklerden; şiirleri Kürtlerin gönlünde yaşar.",
+   "initial": "N"
+  }
+ ],
+ "foodIntro": "Kürt mutfağı dağ mutfağıdır: bulgur, pirinç ve yoğurt, kuzu eti, tandırda ince ekmek ve hiç bitmeyen koyu çay.",
+ "food": [
+  {
+   "name": "Kuzi",
+   "region": "Tüm bölge",
+   "when": "ziyafetler ve düğünler",
+   "desc": "Bütün kuzu ağır ateşte pişirilir, kuruyemişli ve kuru üzümlü pilav üstünde sunulur."
+  },
+  {
+   "name": "Yaprak",
+   "region": "Her ev",
+   "when": "cuma günleri",
+   "desc": "Kürt dolması: pirinçle doldurulmuş asma yaprağı, soğan ve kabak; nar ekşisi ya da limonla pişer."
+  },
+  {
+   "name": "Şile u birinc",
+   "region": "Tüm bölge",
+   "desc": "Fasulye, bamya ya da sebze yahnisi ile pilav; evlerin günlük öğle yemeği."
+  },
+  {
+   "name": "Kürt içli köftesi (kutilk)",
+   "region": "Duhok ve Erbil",
+   "desc": "Et ve soğanla doldurulmuş bulgur köfteleri; çorbada haşlanır ya da kızartılır."
+  },
+  {
+   "name": "Nanê tirî",
+   "region": "Köyler",
+   "desc": "Sacda pişen kâğıt inceliğinde ekmek; günlerce saklanır, üstüne su serpilince yumuşar."
+  },
+  {
+   "name": "Mastav",
+   "region": "Tüm bölge",
+   "when": "yazın öğle yemeğiyle",
+   "desc": "Su, tuz ve bazen naneyle çırpılmış yoğurt; soğuk içilir."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Nevruz",
+   "body": "21 Mart’taki bahar bayramı: dağlarda ateş yakılır, aileler rengârenk Kürt kıyafetleriyle doğaya çıkar; Akre kasabası kutlamalarıyla ünlüdür."
+  },
+  {
+   "title": "Seyran",
+   "body": "Semaver, çay ve yemekle dağlara ve pınarlara aile gezintisi; baharın ve cumanın keyfi."
+  },
+  {
+   "title": "Halparke",
+   "body": "Dansçıların el ele, omuz omuza uzun bir sıra oluşturduğu Kürt halayı; davul ve zurna eşliğinde mendil sallayan “serçopi” yönetir."
+  },
+  {
+   "title": "Kürt kıyafeti",
+   "body": "Erkekler geniş kuşaklı bol şalvar, kadınlar pullu, renkli uzun elbiseler giyer; bayramlarda ve düğünlerde."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Heyran",
+   "desc": "Özlemi, aşkı ve dağları anlatan, uzun soluklu hüzünlü Kürt türküsü."
+  },
+  {
+   "name": "Davul ve zurna",
+   "desc": "Büyük davul ve zurna olmadan Kürt düğünü olmaz; halay saatlerce onlarla döner."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Kudret helvası (gezo)",
+   "place": "Bölgenin dağları",
+   "desc": "Meşe yapraklarından toplanan kudret helvasından yapılan tatlı; ziyaretçiler tüm Irak’a hediye götürür."
+  },
+  {
+   "name": "Halepçe narı",
+   "place": "Halepçe",
+   "desc": "Hasat mevsiminde festivallerle kutlanan iri, tatlı narlar."
+  },
+  {
+   "name": "Irak’ın yaylaları",
+   "place": "Şaklava ve Sulav",
+   "desc": "Bağdat ve güneyden aileler yaz sıcağından buraya kaçar; Araplar ve Kürtler dağlarda buluşur."
+  },
+  {
+   "name": "Dağ balı",
+   "place": "Behdinan ve Hevraman",
+   "desc": "Yüksek dağlardaki kır çiçeklerinin balı; çarşılarda peteğiyle satılır."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Kürtçe, Arapçanın bir lehçesi değil, İrani dil ailesinden bağımsız bir dildir. Irak’ta ڵ, ڕ, ێ ve ۆ gibi ek harflerle Arap alfabesiyle yazılır. Erbil ve Süleymaniye’de Sorani, Duhok’ta Behdinani (Kurmanci’nin bir kolu), Halepçe yakınlarında Hevramice konuşulur. Dinle birlikte pek çok Arapça kelime girmiştir; namaz için nwêj, Allah için Xwa denir."
+  ],
+  "variants": [
+   {
+    "name": "Sorani (Erbil ve Süleymaniye)",
+    "say": "چۆنی؟ باشی؟",
+    "lat": "çonî? başî?",
+    "desc": "“Çonî” nasılsın, “başî” iyi misin demektir."
+   },
+   {
+    "name": "Behdinani (Duhok ve Zaho)",
+    "say": "تو چاوانی؟ باشی؟",
+    "lat": "tu çawanî? başî?",
+    "desc": "Türkiye ve Suriye Kürtçesine yakındır; konuşanları Mardin ve Kamışlı Kürtlerini anlar."
+   }
+  ],
+  "funFact": "“Nevruz” “yeni gün” demektir: nwê yeni, roj gündür.",
+  "words": [
+   {
+    "w": "سڵاو",
+    "lat": "slaw",
+    "m": "merhaba",
+    "ex": "سڵاو، چۆنی؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سوپاس",
+    "lat": "supas",
+    "m": "teşekkürler",
+    "ex": "زۆر سوپاس",
+    "tag": "daily"
+   },
+   {
+    "w": "بەڵێ",
+    "lat": "bełê",
+    "m": "evet",
+    "ex": "بەڵێ، دێم",
+    "tag": "daily"
+   },
+   {
+    "w": "زۆر",
+    "lat": "zor",
+    "m": "çok",
+    "ex": "زۆر جوانە",
+    "tag": "daily"
+   },
+   {
+    "w": "باش",
+    "lat": "baş",
+    "m": "iyi",
+    "ex": "باشم، سوپاس",
+    "tag": "daily"
+   },
+   {
+    "w": "ببورە",
+    "lat": "bibûre",
+    "m": "pardon, affedersin",
+    "ex": "ببورە کاکە",
+    "tag": "daily"
+   },
+   {
+    "w": "کاکە",
+    "lat": "kake",
+    "m": "ağabey, beyefendi (saygı)",
+    "ex": "کاکە ئەحمەد",
+    "tag": "family"
+   },
+   {
+    "w": "دایک",
+    "lat": "dayk",
+    "m": "anne",
+    "ex": "دایکم لە ماڵە",
+    "tag": "family"
+   },
+   {
+    "w": "ماڵ",
+    "lat": "mał",
+    "m": "ev, aile",
+    "ex": "بەخێربێن بۆ ماڵمان",
+    "tag": "home"
+   },
+   {
+    "w": "ئاو",
+    "lat": "aw",
+    "m": "su",
+    "ex": "ئاوی سارد",
+    "tag": "food"
+   },
+   {
+    "w": "چا",
+    "lat": "ça",
+    "m": "çay",
+    "ex": "چا دەخۆیتەوە؟",
+    "tag": "food"
+   },
+   {
+    "w": "جوان",
+    "lat": "ciwan",
+    "m": "güzel",
+    "ex": "شاخەکان جوانن",
+    "tag": "feelings"
+   },
+   {
+    "w": "دڵ",
+    "lat": "dił",
+    "m": "kalp, gönül",
+    "ex": "دڵم خۆشە",
+    "tag": "feelings"
+   },
+   {
+    "w": "نان",
+    "lat": "nan",
+    "m": "ekmek, genel olarak yemek",
+    "ex": "نانت خوارد؟",
+    "tag": "tricky",
+    "note": "“Nanit xward?” “yemek yedin mi?” demektir, “ekmek yedin mi?” değil!"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "سڵاو، بەخێربێیت",
+    "sayLat": "slaw, bexêrbêyt",
+    "reply": "بەخێر بمێنیت",
+    "replyLat": "bexêr bimênît",
+    "when": "misafiri karşılarken"
+   },
+   {
+    "say": "چۆنی؟",
+    "sayLat": "çonî?",
+    "reply": "باشم، سوپاس. تۆ چۆنی؟",
+    "replyLat": "başim, supas. to çonî?",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "جەژنت پیرۆز بێت",
+    "sayLat": "cejnit pîroz bêt",
+    "reply": "جەژنی تۆش پیرۆز بێت",
+    "replyLat": "cejnî toş pîroz bêt",
+    "when": "bayram tebriki"
+   },
+   {
+    "say": "نەورۆزت پیرۆز بێت",
+    "sayLat": "newrozit pîroz bêt",
+    "reply": "نەورۆزی تۆش پیرۆز بێت",
+    "replyLat": "newrozî toş pîroz bêt",
+    "when": "Nevruz’da"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "چیا بە چیا ناگات، مرۆڤ بە مرۆڤ دەگات",
+    "lat": "çiya be çiya nagat, mirov be mirov degat",
+    "m": "dağ dağa kavuşmaz, insan insana kavuşur"
+   },
+   {
+    "p": "دڵۆپ دڵۆپ دەبێتە دەریا",
+    "lat": "diłop diłop debête derya",
+    "m": "damla damla göl olur"
+   },
+   {
+    "p": "دەست دەست دەشوات، هەردووکیش دەموچاو",
+    "lat": "dest dest deşwat, herdûkîş demuçaw",
+    "m": "el eli yıkar, iki el yüzü yıkar"
+   },
+   {
+    "p": "ئاگر لە کوێ بکەوێت، ئەوێ دەسووتێنێت",
+    "lat": "agir le kwê bikewêt, ewê desûtênêt",
+    "m": "ateş düştüğü yeri yakar"
+   }
+  ]
+ }
+}

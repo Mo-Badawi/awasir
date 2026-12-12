@@ -12,6 +12,10 @@ export const STATS = {
   JO: { area: 89342, pop: 11.6e6, currency: cur('دينار أردني', 'Jordanian dinar', 'Ürdün dinarı', 'JOD'), dial: '+962', tz: '+3', day: '05-25', langs: AR },
   SY: { area: 185180, pop: 24.7e6, currency: cur('ليرة سورية', 'Syrian pound', 'Suriye lirası', 'SYP'), dial: '+963', tz: '+3', day: '04-17', langs: AR },
   LB: { area: 10452, pop: 5.8e6, currency: cur('ليرة لبنانية', 'Lebanese pound', 'Lübnan lirası', 'LBP'), dial: '+961', tz: '+2', day: '11-22', langs: AR },
+  // إقليم كردستان العراق: محافظات دهوك وأربيل والسليمانية وحلبجة (أرقام حكومة الإقليم، ٢٠٢٤ تقريبًا).
+  // لا يوم وطني له (يُحتفل بنوروز في ٢١ مارس عطلةً رسمية)، ونطاقه على الإنترنت ‎.krd
+  XR: { area: 46862, pop: 6.4e6, currency: cur('دينار عراقي', 'Iraqi dinar', 'Irak dinarı', 'IQD'), dial: '+964', tz: '+3', domain: 'krd',
+        langs: L('الكردية والعربية', 'Kurdish and Arabic', 'Kürtçe ve Arapça') },
   IQ: { area: 438317, pop: 46.1e6, currency: cur('دينار عراقي', 'Iraqi dinar', 'Irak dinarı', 'IQD'), dial: '+964', tz: '+3', day: '10-03', langs: L('العربية والكردية', 'Arabic and Kurdish', 'Arapça ve Kürtçe') },
   EG: { area: 1002450, pop: 116.5e6, currency: cur('جنيه مصري', 'Egyptian pound', 'Mısır lirası', 'EGP'), dial: '+20', tz: '+2', day: '07-23', langs: AR },
   YE: { area: 527968, pop: 40.6e6, currency: cur('ريال يمني', 'Yemeni rial', 'Yemen riyali', 'YER'), dial: '+967', tz: '+3', day: '05-22', langs: AR },

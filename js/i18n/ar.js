@@ -86,6 +86,8 @@ export default {
   cardMissingHelp: 'إن كنت من {name} فأنت أفضل من يعرّفنا بها: أكلها وعاداتها وكلماتها الغريبة. أخبر المنظمين في المجموعة.',
 
   countryNotFound: 'لم نجد هذا البلد.',
+  partOf: 'إقليم في {name}',
+  parentCountry: 'البلد',
   backToMap: 'عودة إلى الخريطة',
   backArrowMap: '→ الخريطة',
   countrySections: 'أقسام البلد',
