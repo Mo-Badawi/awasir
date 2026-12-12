@@ -22,6 +22,7 @@ export async function render(el) {
       <div class="segs langs" role="group" aria-label="${esc(t('language'))}">
         ${LANGS.map(l => `<button type="button" data-l="${l.code}" class="${l.code === lang() ? 'on' : ''}" lang="${l.code}">${esc(l.label)}</button>`).join('')}
       </div>
+      <img class="w-logo" src="assets/icons/icon-192.png" width="96" height="96" alt="${esc(t('appName'))}">
       <h1>${esc(t('welcomeTitle'))}</h1>
       <p>${esc(t('welcomeLead'))}</p>
       <button class="btn gold" id="skip-top" style="margin-top:8px">${esc(t('skipNow'))}</button>
