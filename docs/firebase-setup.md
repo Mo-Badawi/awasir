@@ -57,3 +57,11 @@
 ## الاختبار المحلي
 - قواعد الحماية: `cd tools && npm install && npm run test:rules` (يشغّل محاكي Firestore ويحتاج Java).
 - التطبيق على المحاكي: `npx firebase-tools emulators:start --only auth,firestore --project demo-awasir`، ثم افتح الموقع على `localhost` مع `?emu` في الرابط، و`BACKEND = 'firebase'`.
+
+## نشر القواعد آليًا من GitHub
+`.github/workflows/firestore-rules.yml` ينشر `firestore.rules` كلما تغيّر على الفرع main، ويمكن تشغيله يدويًا من تبويب Actions. يحتاج مرة واحدة:
+1. Google Cloud Console للمشروع ← IAM & Admin ← Service Accounts ← Create service account، باسم مثل `rules-deployer`.
+2. أعطه الدورين: **Firebase Rules Admin** و**Service Usage Consumer** فقط، فلا يستطيع قراءة البيانات ولا حذفها.
+3. افتحه ← Keys ← Add key ← Create new key ← JSON، فيُنزَّل ملف المفتاح.
+4. في المستودع: Settings ← Secrets and variables ← Actions ← New repository secret، الاسم `FIREBASE_SERVICE_ACCOUNT` والقيمة محتوى الملف كله. ثم احذف الملف من جهازك.
+دون السر يتخطى سير العمل النشر بملاحظة ولا يفشل.
