@@ -1,0 +1,282 @@
+{
+ "tagline": "Afrika Boynuzu: Afrika kıtasının en uzun kıyısı ve şairler ülkesi",
+ "intro": [
+  "Somali, Afrika Boynuzu’ndadır; kıyısı Aden Körfezi ve Hint Okyanusu boyunca 3.000 km’yi aşar, ovalarından ve platolarından Şebelle ve Cuba nehirleri geçer.",
+  "İslam kıyılarına çok erken ulaştı; Mogadişu ve Zeyla büyük ticaret limanlarıydı. Somali’ye “şairler milleti” denir: şiir gündelik hayattır, develer zenginlik ve gururdur."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Etli baharatlı pilav (bariis iskukaris)"
+  },
+  {
+   "k": "Diller",
+   "v": "Somalice ve Arapça"
+  },
+  {
+   "k": "Amblem",
+   "v": "Mavi üzerinde beyaz yıldız"
+  },
+  {
+   "k": "Develer",
+   "v": "Dünyanın en büyük deve sürülerinden"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Mogadişu ve güney",
+   "desc": "Okyanus kıyısındaki başkent ve iki nehir arasındaki tarım toprakları."
+  },
+  {
+   "name": "Kuzey",
+   "desc": "Aden Körfezi’nde Hargeysa ve Berbera; dağlar ve antik mağaralar."
+  },
+  {
+   "name": "Puntland",
+   "desc": "Boynuzun doğu ucu; Ras Asir Afrika’nın en doğu noktasıdır."
+  }
+ ],
+ "places": [
+  {
+   "name": "Laas Geel",
+   "city": "Hargeysa yakını",
+   "desc": "Binlerce yıllık renkli inek ve insan resimleri olan mağaralar."
+  },
+  {
+   "name": "Lido Plajı",
+   "city": "Mogadişu",
+   "desc": "Ailelerin cuma akşamları toplandığı başkent plajı."
+  },
+  {
+   "name": "Fahreddin Camii",
+   "city": "Mogadişu",
+   "desc": "Doğu Afrika’nın en eski camilerinden; 13. yüzyılda yapıldı."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammed Abdullah Hasan",
+   "years": "1856–1920",
+   "desc": "Yirmi yıl sömürgeye direnen şair ve önder; Somali’nin en büyük şairlerinden.",
+   "initial": "M"
+  },
+  {
+   "name": "Hadravi",
+   "years": "1943–2022",
+   "desc": "“Somali’nin Shakespeare’i” denen, barış ve birlik üzerine yazan modern şair.",
+   "initial": "H"
+  }
+ ],
+ "foodIntro": "Somali mutfağı Afrika, Arabistan, Hindistan ve İtalya’yı buluşturur: baharatlı pilav, lahoh ekmeği ve her tabakta bir muz.",
+ "food": [
+  {
+   "name": "Somali pilavı",
+   "region": "Her yer",
+   "desc": "Keçi ya da deve etli baharatlı pilav; muzla yenir."
+  },
+  {
+   "name": "Lahoh",
+   "region": "Her yer",
+   "when": "kahvaltı",
+   "desc": "Sade yağ ve şekerle ya da yahniyle yenen süngerimsi ince ekmek."
+  },
+  {
+   "name": "Sambusa",
+   "region": "Her yer",
+   "when": "Ramazan",
+   "desc": "Baharatlı etle dolu kızarmış üçgenler."
+  },
+  {
+   "name": "Halvo",
+   "region": "Her yer",
+   "when": "düğün ve bayram",
+   "desc": "Şeker, sade yağ ve kakuleli yapışkan tatlı."
+  },
+  {
+   "name": "Şah çayı",
+   "region": "Her yer",
+   "desc": "Sütlü, kakuleli, tarçınlı ve zencefilli çay."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Her vesileye şiir",
+   "body": "Düğünlerde ve kabile barışmalarında şiir doğaçlanır; bir anlaşmazlık bir şiirle çözülebilir."
+  },
+  {
+   "title": "Develer",
+   "body": "Somalicede develer için yüzlerce kelime vardır; mehir ve diyet olarak verilir, göçebelerin gururudur."
+  },
+  {
+   "title": "Cömertlik",
+   "body": "Misafire en iyi yemek ve deve sütü sunulur; yemeden önce derdi sorulmaz."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Gabay",
+   "desc": "Somali şiirinin en yüksek türü: uzun ve ağır anlamlı kasideler."
+  },
+  {
+   "name": "Danto",
+   "desc": "Gençlerin düğünlerde yaptığı zıplamalı, alkışlı halk dansı."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Şairler milleti",
+   "place": "Her yer",
+   "desc": "Somalililer binlerce dizeyi ezberler ve ağızdan aktarır."
+  },
+  {
+   "name": "Develer ve sütü",
+   "place": "Kırsal",
+   "desc": "Dünyanın en büyük deve sürülerinden."
+  },
+  {
+   "name": "Günlük ve mür",
+   "place": "Kuzey",
+   "desc": "Mısırlıların tütsü getirdiği antik Punt ülkesi."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Somalililer Somalice konuşur; Arapça ikinci resmî dil ve din dilidir, Somaliceye pek çok Arapça kelime girmiştir."
+  ],
+  "variants": [
+   {
+    "name": "Somalice",
+    "say": "إسكا وارن؟",
+    "lat": "iska warran?",
+    "desc": "“Ne haber?”, gündelik selam."
+   },
+   {
+    "name": "Somali Arapçası",
+    "say": "كيف حالك؟",
+    "lat": "kayf haalak?",
+    "desc": "Fasihe yakın Arapça; çocuklar onu dugsi’de (Kuran okulunda) öğrenir."
+   }
+  ],
+  "funFact": "Arapça “sahib” Somalicede “saahib” (arkadaş), “vakt” ise “vakti” oldu.",
+  "words": [
+   {
+    "w": "سلام",
+    "lat": "salaan",
+    "m": "selam",
+    "ex": "سلام عليكم",
+    "tag": "daily"
+   },
+   {
+    "w": "ها",
+    "lat": "haa",
+    "m": "evet",
+    "ex": "ها، وا رن",
+    "tag": "daily"
+   },
+   {
+    "w": "مَيا",
+    "lat": "maya",
+    "m": "hayır",
+    "ex": "مَيا، مهدسنيد",
+    "tag": "daily"
+   },
+   {
+    "w": "مهدسنيد",
+    "lat": "mahadsanid",
+    "m": "teşekkürler",
+    "ex": "مهدسنيد، ساحب",
+    "tag": "daily"
+   },
+   {
+    "w": "ساحب",
+    "lat": "saaxib",
+    "m": "arkadaş",
+    "ex": "ساحبكاي",
+    "tag": "family"
+   },
+   {
+    "w": "هويو",
+    "lat": "hooyo",
+    "m": "anne",
+    "ex": "هويو، إسكا وارن؟",
+    "tag": "family"
+   },
+   {
+    "w": "آبو",
+    "lat": "aabo",
+    "m": "baba",
+    "ex": "آبو، سلام",
+    "tag": "family"
+   },
+   {
+    "w": "بريس",
+    "lat": "bariis",
+    "m": "pirinç",
+    "ex": "بريس إيو هيلب",
+    "tag": "food"
+   },
+   {
+    "w": "شاه",
+    "lat": "shaah",
+    "m": "çay",
+    "ex": "شاه كولول",
+    "tag": "food"
+   },
+   {
+    "w": "غوري",
+    "lat": "guri",
+    "m": "ev",
+    "ex": "غوريغا",
+    "tag": "home"
+   },
+   {
+    "w": "إنشاء الله",
+    "lat": "inshallah",
+    "m": "inşallah",
+    "ex": "بري إنشاء الله",
+    "tag": "tricky",
+    "note": "her Somali sohbetinde geçen Arapça kelimelerden"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "إسكا وارن؟",
+    "sayLat": "iska warran?",
+    "reply": "وا فيكان",
+    "replyLat": "waa fiican",
+    "when": "hatır sormak: “iyiyim”"
+   },
+   {
+    "say": "سو دهوو",
+    "sayLat": "soo dhawoow",
+    "reply": "مهدسنيد",
+    "replyLat": "mahadsanid",
+    "when": "karşılama"
+   },
+   {
+    "say": "نبد غِيلْيو",
+    "sayLat": "nabad gelyo",
+    "reply": "نبد",
+    "replyLat": "nabad",
+    "when": "veda: “selametle git”"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "من لم يسافر فلا عينين له",
+    "lat": "Nin aan dhul marin dhaayo ma leh",
+    "m": "gezmeyen görmez"
+   },
+   {
+    "p": "الاتحاد قوة",
+    "lat": "Midnimo waa awood",
+    "m": "birlik güçtür"
+   },
+   {
+    "p": "من لا علم له لا نور له",
+    "lat": "Aqoon la’aan waa iftiin la’aan",
+    "m": "ilim yoksa ışık yoktur"
+   }
+  ]
+ }
+}

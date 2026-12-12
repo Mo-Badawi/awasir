@@ -1,0 +1,292 @@
+{
+ "tagline": "Arap Denizi kıyısında dağların, felec kanallarının ve günlüğün ülkesi",
+ "intro": [
+  "Umman, Arabistan’ın güneydoğusunda, Umman Körfezi ve Arap Denizi kıyısındadır. Yüksek Hacer Dağları, yeşil vadiler, Rub‘ el-Hali çölü ve yazın sis ve yağmurla örtülen Zufar buradadır.",
+  "Ummanlılar büyük denizcilerdi; gemileri Çin’e ve Doğu Afrika’ya ulaştı, bir dönem Zanzibar’ı yönettiler. Peygamber ﷺ zamanında İslam’ı gönüllü kabul ettiler; sakinlikleri, cömertlikleri ve Umman helvasıyla bilinirler."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Şuva"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Cebel Şems, yaklaşık 3.000 m"
+  },
+  {
+   "k": "Amblem",
+   "v": "Çapraz iki kılıç üzerinde hançer"
+  },
+  {
+   "k": "Sulama",
+   "v": "Felec: yüzyıllık su kanalları"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Maskat ve Batına",
+   "desc": "Dağlarla deniz arasındaki başkent ve hurmalıklı kıyı ovası."
+  },
+  {
+   "name": "Dahiliye",
+   "desc": "Nizva, Cebel Ahdar, Cebel Şems ve eski kaleler."
+  },
+  {
+   "name": "Zufar",
+   "desc": "Güneyde Salala; günlük ve yağmurlu hareef mevsiminin toprağı."
+  },
+  {
+   "name": "Şarkiye",
+   "desc": "Şarkiye kumları, Beni Halid Vadisi ve gemi yapımı kenti Sur."
+  }
+ ],
+ "places": [
+  {
+   "name": "Nizva Kalesi",
+   "city": "Nizva",
+   "desc": "Dev yuvarlak bir kule ve hançer, helva ve hayvan satılan eski çarşı."
+  },
+  {
+   "name": "Sultan Kabus Ulu Camii",
+   "city": "Maskat",
+   "desc": "Dünyanın en büyük el dokuması halılarından birine sahip görkemli cami."
+  },
+  {
+   "name": "Şab Vadisi",
+   "city": "Şarkiye",
+   "desc": "Yüksek kayalar arasında turkuaz havuzlar ve mağarada şelale."
+  },
+  {
+   "name": "Hareef’te Salala",
+   "city": "Zufar",
+   "desc": "Arap yazının ortasında yeşil tepeler, sis ve şelaleler."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ahmed bin Mâcid",
+   "years": "15. yüzyıl",
+   "desc": "Culfar’a nispet edilen Arap denizci; Umman ve Körfez’de “denizlerin aslanı” diye anılır.",
+   "initial": "A"
+  },
+  {
+   "name": "Halil bin Ahmed el-Ferahidi",
+   "years": "718–786",
+   "desc": "Umman asıllı dilci; aruz ilmini kurdu ve ilk Arapça sözlük olan Kitâbu’l-Ayn’ı yazdı.",
+   "initial": "H"
+  }
+ ],
+ "foodIntro": "Umman mutfağı sade ve kokuludur: toprak altında pişen et, pilav, balık ve kahveyle sunulan helva.",
+ "food": [
+  {
+   "name": "Şuva",
+   "region": "Tüm Umman",
+   "when": "bayram",
+   "desc": "Hurma yapraklarına sarılıp bir iki gün kor çukurunda gömülen baharatlı et."
+  },
+  {
+   "name": "Umman helvası",
+   "region": "Tüm Umman",
+   "desc": "Esmer şeker, sade yağ, safran ve gül suyuyla yapılan, her misafire sunulan yapışkan tatlı."
+  },
+  {
+   "name": "Medbi",
+   "region": "Dahiliye",
+   "desc": "Kızgın taşta pişen et."
+  },
+  {
+   "name": "Arsiye",
+   "region": "Tüm Umman",
+   "when": "Ramazan ve düğünler",
+   "desc": "Sade yağla pişirilip ezilen pilav ve et."
+  },
+  {
+   "name": "Mişkak",
+   "region": "Maskat",
+   "when": "akşamları",
+   "desc": "Sahilde satılan ızgara et şişleri."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Kahve ve helva",
+   "body": "Misafir kakuleli kahve, hurma ve helvayla karşılanır; yeterince içince fincanı sallar."
+  },
+  {
+   "title": "Hançer",
+   "body": "Erkeklerin törenlerde beline taktığı eğri hançer; onur simgesi."
+  },
+  {
+   "title": "Felecler",
+   "body": "Köylülerin suyunu kesin bir düzenle saat saat paylaştığı eski kanallar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Razha",
+   "desc": "Kılıç, doğaçlama şiir ve davullu erkek sanatı."
+  },
+  {
+   "name": "Deniz şarkıları",
+   "desc": "Sur ve Matrah’ta halat çekerken yorgunluğu atan gemici şarkıları."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Günlük",
+   "place": "Zufar",
+   "desc": "Dünyanın en iyi günlüğü; kervanlarla Roma’ya ve Şam’a taşınırdı."
+  },
+  {
+   "name": "Sur gemileri",
+   "place": "Sur",
+   "desc": "Ahşap gemilerin eski usulle yapıldığı tersaneler."
+  },
+  {
+   "name": "Kaleler",
+   "place": "Tüm Umman",
+   "desc": "Beş yüzü aşkın kale; aralarında Dünya Mirası’ndaki Behla Kalesi."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Umman’da pek çok lehçe vardır: Maskat ve iç bölge, Zufar; ayrıca Şehri ve Mehri gibi eski diller de konuşulur."
+  ],
+  "variants": [
+   {
+    "name": "Maskat",
+    "say": "كيف حالك؟ ايش الأخبار؟",
+    "lat": "kaif halak? aish el-akhbar?",
+    "desc": "Umman lehçesi birçok kelimede fasih Arapçaya yakındır."
+   },
+   {
+    "name": "İç bölge",
+    "say": "ويش الحال؟",
+    "lat": "waish el-hal?",
+    "desc": "“Veyş” ne demektir."
+   }
+  ],
+  "funFact": "Ummanlılar “değil” için “mob”, “yok” için “maşi” der; “maşi hubz” ekmek yok demektir!",
+  "words": [
+   {
+    "w": "كيف حالك",
+    "lat": "kaif halak",
+    "m": "nasılsın",
+    "ex": "كيف حالك يا خوي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "çok",
+    "ex": "وايد زين",
+    "tag": "daily"
+   },
+   {
+    "w": "مب",
+    "lat": "mob",
+    "m": "değil",
+    "ex": "مب صح",
+    "tag": "daily"
+   },
+   {
+    "w": "ماشي",
+    "lat": "mashi",
+    "m": "yok",
+    "ex": "ماشي ماي",
+    "tag": "tricky",
+    "note": "Şam ve Mısır’da “tamam”, burada “yok” demektir"
+   },
+   {
+    "w": "ويش",
+    "lat": "waish",
+    "m": "ne",
+    "ex": "ويش تبا؟",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "şimdi",
+    "ex": "تعال الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "بغيت",
+    "lat": "baghait",
+    "m": "istedim",
+    "ex": "بغيت قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "سبلة",
+    "lat": "sabla",
+    "m": "erkek meclisi",
+    "ex": "في السبلة",
+    "tag": "home"
+   },
+   {
+    "w": "خوي",
+    "lat": "khuwi",
+    "m": "kardeşim",
+    "ex": "هلا خوي",
+    "tag": "family"
+   },
+   {
+    "w": "عيش",
+    "lat": "‘aish",
+    "m": "pirinç",
+    "ex": "عيش ولحم",
+    "tag": "food",
+    "note": "Mısır’da “ayş” ekmektir"
+   },
+   {
+    "w": "تراه",
+    "lat": "tarah",
+    "m": "bak, aslında",
+    "ex": "تراه زين",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف حالك؟",
+    "sayLat": "kaif halak?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "b-kheir, allah ysalmak",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "حيّاك",
+    "sayLat": "hayyak",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "karşılama"
+   },
+   {
+    "say": "ما قصّرت",
+    "sayLat": "ma gassart",
+    "reply": "واجبك",
+    "replyLat": "wajbak",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما يعرفك يجهلك",
+    "lat": "elli ma y‘arfak yijhalak",
+    "m": "seni tanımayan seni bilmez"
+   },
+   {
+    "p": "الصبر مفتاح الفرج",
+    "lat": "es-sabr miftah el-faraj",
+    "m": "sabır ferahlığın anahtarıdır"
+   },
+   {
+    "p": "يد وحدة ما تصفّق",
+    "lat": "yad wahda ma tsaffiq",
+    "m": "tek el şaklamaz"
+   }
+  ]
+ }
+}

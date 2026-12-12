@@ -1,0 +1,282 @@
+{
+ "tagline": "The Horn of Africa: the longest coastline in mainland Africa and a nation of poets",
+ "intro": [
+  "Somalia sits in the Horn of Africa; its coast runs more than 3,000 km along the Gulf of Aden and the Indian Ocean, and its plains and plateaus are crossed by the Shabelle and Juba rivers.",
+  "Islam reached its shores very early, and Mogadishu and Zeila were great trading ports. Somalia is called “a nation of poets”: poetry is daily life, and camels are wealth and pride."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Bariis iskukaris (spiced rice) with meat"
+  },
+  {
+   "k": "Languages",
+   "v": "Somali and Arabic"
+  },
+  {
+   "k": "Emblem",
+   "v": "The white star on blue"
+  },
+  {
+   "k": "Camels",
+   "v": "One of the largest camel herds in the world"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Mogadishu and the south",
+   "desc": "The capital on the ocean, and the farmland between the two rivers."
+  },
+  {
+   "name": "The north",
+   "desc": "Hargeisa and Berbera on the Gulf of Aden, with mountains and ancient caves."
+  },
+  {
+   "name": "Puntland",
+   "desc": "The eastern tip of the Horn; Ras Asir is Africa’s easternmost point."
+  }
+ ],
+ "places": [
+  {
+   "name": "Laas Geel",
+   "city": "Near Hargeisa",
+   "desc": "Caves with painted cattle and people thousands of years old."
+  },
+  {
+   "name": "Lido Beach",
+   "city": "Mogadishu",
+   "desc": "The capital’s beach where families gather on Friday evenings."
+  },
+  {
+   "name": "Fakr ad-Din Mosque",
+   "city": "Mogadishu",
+   "desc": "One of the oldest mosques in East Africa, built in the 13th century."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammad Abdullah Hassan",
+   "years": "1856–1920",
+   "desc": "A poet and leader who resisted colonial rule for twenty years, among the greatest Somali poets.",
+   "initial": "M"
+  },
+  {
+   "name": "Hadraawi",
+   "years": "1943–2022",
+   "desc": "A modern poet called “the Somali Shakespeare”, who wrote of peace and unity.",
+   "initial": "H"
+  }
+ ],
+ "foodIntro": "Somali food blends Africa, Arabia, India and Italy: spiced rice, laxoox flatbread, and a banana with every plate.",
+ "food": [
+  {
+   "name": "Bariis iskukaris",
+   "region": "Everywhere",
+   "desc": "Spiced rice with goat or camel meat, eaten with a banana."
+  },
+  {
+   "name": "Laxoox (lahoh)",
+   "region": "Everywhere",
+   "when": "breakfast",
+   "desc": "A spongy thin flatbread eaten with ghee and sugar or with stew."
+  },
+  {
+   "name": "Sambuusa",
+   "region": "Everywhere",
+   "when": "Ramadan",
+   "desc": "Fried triangles filled with spiced meat."
+  },
+  {
+   "name": "Xalwo",
+   "region": "Everywhere",
+   "when": "weddings and Eid",
+   "desc": "A sticky sweet of sugar, ghee and cardamom."
+  },
+  {
+   "name": "Shaah",
+   "region": "Everywhere",
+   "desc": "Tea with milk, cardamom, cinnamon and ginger."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Poetry for every occasion",
+   "body": "Poetry is improvised at weddings and tribal reconciliations; a dispute may be settled by a poem."
+  },
+  {
+   "title": "Camels",
+   "body": "Somali has hundreds of words for camels; they serve as bride-price and blood-money and are the pride of the nomads."
+  },
+  {
+   "title": "Generosity",
+   "body": "Guests receive the best food and camel milk, and are not asked their business before they eat."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Gabay",
+   "desc": "The highest form of Somali poetry: long, weighty poems."
+  },
+  {
+   "name": "Dhaanto",
+   "desc": "A folk dance of jumping and clapping performed by young people at weddings."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "A nation of poets",
+   "place": "Everywhere",
+   "desc": "Somalis memorise and pass on thousands of verses by mouth."
+  },
+  {
+   "name": "Camels and their milk",
+   "place": "The countryside",
+   "desc": "One of the biggest camel herds on earth."
+  },
+  {
+   "name": "Frankincense and myrrh",
+   "place": "The north",
+   "desc": "The ancient Land of Punt, where Egyptians fetched incense."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Somalis speak Somali; Arabic is a second official language and the language of faith, and many Arabic words entered Somali."
+  ],
+  "variants": [
+   {
+    "name": "Somali",
+    "say": "إسكا وارن؟",
+    "lat": "iska warran?",
+    "desc": "“What’s your news?”, the everyday greeting."
+   },
+   {
+    "name": "Somali Arabic",
+    "say": "كيف حالك؟",
+    "lat": "kayf haalak?",
+    "desc": "Arabic close to the standard, learned by children in the dugsi (Qur’an school)."
+   }
+  ],
+  "funFact": "The Arabic “sahib” became Somali “saaxib”, friend, and “waqt” became “waqti”.",
+  "words": [
+   {
+    "w": "سلام",
+    "lat": "salaan",
+    "m": "greeting",
+    "ex": "سلام عليكم",
+    "tag": "daily"
+   },
+   {
+    "w": "ها",
+    "lat": "haa",
+    "m": "yes",
+    "ex": "ها، وا رن",
+    "tag": "daily"
+   },
+   {
+    "w": "مَيا",
+    "lat": "maya",
+    "m": "no",
+    "ex": "مَيا، مهدسنيد",
+    "tag": "daily"
+   },
+   {
+    "w": "مهدسنيد",
+    "lat": "mahadsanid",
+    "m": "thank you",
+    "ex": "مهدسنيد، ساحب",
+    "tag": "daily"
+   },
+   {
+    "w": "ساحب",
+    "lat": "saaxib",
+    "m": "friend",
+    "ex": "ساحبكاي",
+    "tag": "family"
+   },
+   {
+    "w": "هويو",
+    "lat": "hooyo",
+    "m": "mum",
+    "ex": "هويو، إسكا وارن؟",
+    "tag": "family"
+   },
+   {
+    "w": "آبو",
+    "lat": "aabo",
+    "m": "dad",
+    "ex": "آبو، سلام",
+    "tag": "family"
+   },
+   {
+    "w": "بريس",
+    "lat": "bariis",
+    "m": "rice",
+    "ex": "بريس إيو هيلب",
+    "tag": "food"
+   },
+   {
+    "w": "شاه",
+    "lat": "shaah",
+    "m": "tea",
+    "ex": "شاه كولول",
+    "tag": "food"
+   },
+   {
+    "w": "غوري",
+    "lat": "guri",
+    "m": "house",
+    "ex": "غوريغا",
+    "tag": "home"
+   },
+   {
+    "w": "إنشاء الله",
+    "lat": "inshallah",
+    "m": "God willing",
+    "ex": "بري إنشاء الله",
+    "tag": "tricky",
+    "note": "one of the Arabic words heard in every Somali conversation"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "إسكا وارن؟",
+    "sayLat": "iska warran?",
+    "reply": "وا فيكان",
+    "replyLat": "waa fiican",
+    "when": "asking how someone is: “fine”"
+   },
+   {
+    "say": "سو دهوو",
+    "sayLat": "soo dhawoow",
+    "reply": "مهدسنيد",
+    "replyLat": "mahadsanid",
+    "when": "welcome"
+   },
+   {
+    "say": "نبد غِيلْيو",
+    "sayLat": "nabad gelyo",
+    "reply": "نبد",
+    "replyLat": "nabad",
+    "when": "farewell: “go in peace”"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "من لم يسافر فلا عينين له",
+    "lat": "Nin aan dhul marin dhaayo ma leh",
+    "m": "who has not travelled has no eyes"
+   },
+   {
+    "p": "الاتحاد قوة",
+    "lat": "Midnimo waa awood",
+    "m": "unity is strength"
+   },
+   {
+    "p": "من لا علم له لا نور له",
+    "lat": "Aqoon la’aan waa iftiin la’aan",
+    "m": "without knowledge there is no light"
+   }
+  ]
+ }
+}

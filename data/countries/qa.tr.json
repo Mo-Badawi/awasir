@@ -1,0 +1,287 @@
+{
+ "tagline": "Denize uzanan küçük bir yarımada; çöl mirası ile modern hayat arasında",
+ "intro": [
+  "Katar, Arabistan’ın doğusundan Körfez’e uzanan bir yarımadadır; toprakları düz çöl ve Hor el-Udeyd’de denizle buluşan kum tepeleridir.",
+  "Halkı incicilik, balıkçılık ve hayvancılıkla geçinirdi; Doha bugün müzeleri, kütüphaneleri ve stadyumlarıyla modern bir şehirdir ve 2022’de bir Arap ülkesindeki ilk Dünya Kupası’nı ağırladı."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Mecbus"
+  },
+  {
+   "k": "Amblem",
+   "v": "Armada iki kılıç, bir yelkenli ve iki hurma"
+  },
+  {
+   "k": "İklim",
+   "v": "Yazları sıcak ve nemli çöl; kışları ılıman"
+  },
+  {
+   "k": "Tarihî olay",
+   "v": "Arap ülkesindeki ilk Dünya Kupası (2022)"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Doha",
+   "desc": "Hilal biçimli koy kıyısındaki başkent; sahil yolu, kuleleri ve eski çarşısıyla."
+  },
+  {
+   "name": "Kuzey",
+   "desc": "Eski balıkçı köyleri, Zubare ve sakin kumsallar."
+  },
+  {
+   "name": "Güney",
+   "desc": "Kum tepeleri ve kumun denizle buluştuğu Hor el-Udeyd."
+  }
+ ],
+ "places": [
+  {
+   "name": "Vakıf Çarşısı",
+   "city": "Doha",
+   "desc": "Kerpiç sokaklı tarihî çarşı; baharat, şahin ve kahvehaneler."
+  },
+  {
+   "name": "İslam Sanatları Müzesi",
+   "city": "Doha",
+   "desc": "Denizdeki beyaz bir binada üç kıtadan İslam eserleri."
+  },
+  {
+   "name": "Zubare Kalesi",
+   "city": "Kuzey",
+   "desc": "Dünya Mirası listesindeki eski bir inci kasabasının yanındaki kale."
+  },
+  {
+   "name": "Hor el-Udeyd",
+   "city": "Güney",
+   "desc": "“İç deniz”; kum tepeleriyle çevrili koy, Körfez’in en güzel manzaralarından."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammed bin Useymin",
+   "years": "1854–1944",
+   "desc": "Katar ve Necd’de yaşamış, döneminin yarımadadaki en tanınmış klasik Arapça şairlerinden.",
+   "initial": "U"
+  },
+  {
+   "name": "Mutaz Barşim",
+   "years": "1991–",
+   "desc": "Yüksek atlama şampiyonu; Tokyo Olimpiyatı altınını herkesin sevdiği bir sportmenlikle paylaştı.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Katar mutfağı Körfez mutfağıdır: baharatlı pilav, herise ve hurmalı, safranlı tatlılar.",
+ "food": [
+  {
+   "name": "Mecbus",
+   "region": "Her ev",
+   "desc": "Kuru limonlu baharatlı pilav; et, tavuk ya da balıkla."
+  },
+  {
+   "name": "Herise",
+   "region": "Her ev",
+   "when": "Ramazan ve bayram",
+   "desc": "Saatlerce pişip dövülerek pürüzsüzleşen buğday ve et."
+  },
+  {
+   "name": "Serid",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Etli sebzeli suya batırılmış ince ekmek."
+  },
+  {
+   "name": "Belalit",
+   "region": "Her ev",
+   "when": "kahvaltı",
+   "desc": "Safranlı, kakuleli tatlı tel şehriye; üstünde yumurta."
+  },
+  {
+   "name": "Lukaymat",
+   "region": "Her ev",
+   "desc": "Hurma pekmezi dökülen kızarmış hamur topları."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Şahincilik",
+   "body": "Şahin yetiştirip onlarla avlanmak kuşaktan kuşağa geçen bir tutkudur; yıllık festivali ve şahin hastanesi vardır."
+  },
+  {
+   "title": "Meclis",
+   "body": "Arap kahvesi ve hurma ikram edilen, haberlerin paylaşıldığı açık misafir odası."
+  },
+  {
+   "title": "Garangao",
+   "body": "Ramazan ortası gecesi çocuklar torbalarıyla ev ev dolaşıp şarkı söyler, şeker toplar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Arda",
+   "desc": "Bayramlarda ve millî günde kılıç ve davullarla yapılan toplu dans."
+  },
+  {
+   "name": "Ficiri",
+   "desc": "Denizci ve inci dalgıçlarının alkış ve toprak küplerle söylenen şarkıları."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "2022 Dünya Kupası",
+   "place": "Doha",
+   "desc": "Bir Arap ülkesindeki ilk turnuva; stadyumlarından biri çadır biçimindedir."
+  },
+  {
+   "name": "Şahinler",
+   "place": "Vakıf Çarşısı",
+   "desc": "Şahinlere ve donanımlarına ayrılmış çarşı ve onları tedavi eden hastane."
+  },
+  {
+   "name": "Millî Kütüphane",
+   "place": "Doha",
+   "desc": "Nadir Arapça yazmalar ve haritalar barındıran büyük kütüphane."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Katar lehçesi Bahreyn ve Emirlik lehçelerine yakın bir Körfez lehçesidir; cim bazen “y”, kef “ç” olur."
+  ],
+  "variants": [
+   {
+    "name": "Şehir",
+    "say": "شلونك؟ شخبارك؟",
+    "lat": "shlonak? shakhbarak?",
+    "desc": "Hatır ve haber üzerine olağan soru."
+   },
+   {
+    "name": "Çöl",
+    "say": "وش لونك؟",
+    "lat": "wesh lonak?",
+    "desc": "“Veş” ne, “lonak” hâlin demektir."
+   }
+  ],
+  "funFact": "Katar’da “zeyn” hem iyi hem güzel demektir; onaylamak için de söylenir: “zeyn, yesir”.",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "nasılsın",
+    "ex": "شلونك اليوم؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "çok",
+    "ex": "حر وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "şimdi",
+    "ex": "تعال الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبا",
+    "lat": "aba",
+    "m": "istiyorum",
+    "ex": "أبا گهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "iyi",
+    "ex": "زين، يصير",
+    "tag": "daily"
+   },
+   {
+    "w": "شو",
+    "lat": "shu",
+    "m": "ne",
+    "ex": "شو تبا؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سيدا",
+    "lat": "seeda",
+    "m": "dümdüz",
+    "ex": "روح سيدا",
+    "tag": "daily"
+   },
+   {
+    "w": "گهوة",
+    "lat": "gahwa",
+    "m": "kahve",
+    "ex": "گهوة وتمر",
+    "tag": "food"
+   },
+   {
+    "w": "يدّي",
+    "lat": "yaddi",
+    "m": "dede",
+    "ex": "بيت يدّي",
+    "tag": "family"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "mahalle",
+    "ex": "عيال الفريج",
+    "tag": "home"
+   },
+   {
+    "w": "ريّال",
+    "lat": "rayyal",
+    "m": "adam",
+    "ex": "ريّال طيب",
+    "tag": "tricky",
+    "note": "para birimi değil; cimin “y”ye döndüğü “reccal”"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "بخير، الحمد لله",
+    "replyLat": "b-kheir, el-hamdilla",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "حيّاك الله",
+    "sayLat": "hayyak allah",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "misafiri karşılama"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "العفو",
+    "replyLat": "el-‘afu",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجار قبل الدار",
+    "lat": "el-yaar gabl ed-daar",
+    "m": "evden önce komşuyu seç"
+   },
+   {
+    "p": "اللي ما يطول العنب يقول عنه حامض",
+    "lat": "elli ma ytool el-‘enab ygool ‘anna hamedh",
+    "m": "uzanamadığı üzüme ekşi der"
+   },
+   {
+    "p": "كل طير يطير بجناحه",
+    "lat": "kil teir yteer b-yanaaha",
+    "m": "her kuş kendi kanadıyla uçar"
+   }
+  ]
+ }
+}

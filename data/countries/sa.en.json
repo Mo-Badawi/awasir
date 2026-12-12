@@ -1,0 +1,335 @@
+{
+ "tagline": "Land of the Two Holy Mosques, where revelation descended",
+ "intro": [
+  "Saudi Arabia covers most of the Arabian Peninsula: from the Hijaz and Asir mountains in the west to the Gulf coast in the east, and from the Nafud desert in the north to the Empty Quarter in the south, the largest continuous sand desert in the world.",
+  "It holds Mecca and the Sacred Mosque, the qibla of Muslims, and Medina with the Prophet’s ﷺ Mosque; millions of pilgrims arrive every year. Its people are known for coffee, dates and honouring guests."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Kabsa"
+  },
+  {
+   "k": "Emblem",
+   "v": "A palm tree and two crossed swords"
+  },
+  {
+   "k": "Climate",
+   "v": "Hot desert, mild in the Asir and Taif highlands"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jabal Sawda in Asir, about 3,000 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The Hijaz",
+   "desc": "Mecca, Medina, Jeddah on the Red Sea, and Taif, the mountain city of roses."
+  },
+  {
+   "name": "Najd",
+   "desc": "The heart of the peninsula: Riyadh the capital, palm-rich Qassim and old mud villages."
+  },
+  {
+   "name": "Asir and the south",
+   "desc": "Abha with its green misty mountains, and Jazan and Najran with their colourful houses."
+  },
+  {
+   "name": "The Eastern Province",
+   "desc": "Dammam and Khobar on the Gulf, and al-Ahsa, one of the largest palm oases."
+  },
+  {
+   "name": "The north",
+   "desc": "Ha’il and its mountains, Tabuk, and al-‘Ula with its rocks and oases."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Sacred Mosque",
+   "city": "Mecca",
+   "desc": "Home of the noble Ka‘ba, the qibla of Muslims and goal of every pilgrim."
+  },
+  {
+   "name": "The Prophet’s Mosque",
+   "city": "Medina",
+   "desc": "The Mosque of the Prophet ﷺ with the noble Rawda, surrounded by Medina and Mount Uhud."
+  },
+  {
+   "name": "Historic Jeddah",
+   "city": "Jeddah",
+   "desc": "The al-Balad district of coral-stone houses with wooden mashrabiya windows, the pilgrims’ gateway from the sea."
+  },
+  {
+   "name": "Rijal Alma‘",
+   "city": "Asir",
+   "desc": "A village of multi-storey stone houses in a mountain valley, with brightly painted windows."
+  }
+ ],
+ "people": [
+  {
+   "name": "Imam Malik ibn Anas",
+   "years": "93–179 AH",
+   "desc": "Imam of the Abode of Migration in Medina, author of al-Muwatta’.",
+   "initial": "M"
+  },
+  {
+   "name": "Hatim al-Ta’i",
+   "years": "before Islam",
+   "desc": "From Ha’il, his name became a proverb for generosity; his son ‘Adi and daughter Saffana embraced Islam.",
+   "initial": "H"
+  },
+  {
+   "name": "Imru’ al-Qays",
+   "years": "before Islam",
+   "desc": "A poet of Najd whose famous ode begins “Halt, my friends, let us weep for a loved one and a dwelling”.",
+   "initial": "I"
+  }
+ ],
+ "foodIntro": "Saudi food is generous: a large platter of rice topped with meat, with cardamom coffee and dates always on hand.",
+ "food": [
+  {
+   "name": "Kabsa",
+   "region": "Everywhere",
+   "when": "Friday lunch",
+   "desc": "Spiced rice with meat or chicken, garnished with almonds and raisins."
+  },
+  {
+   "name": "Jareesh",
+   "region": "Najd",
+   "desc": "Cracked wheat cooked with yoghurt and meat, served with caramelised onions."
+  },
+  {
+   "name": "Mutabbaq",
+   "region": "The Hijaz",
+   "desc": "Thin dough filled with meat, egg and leek, fried on a griddle."
+  },
+  {
+   "name": "Saleeg",
+   "region": "Taif and the Hijaz",
+   "desc": "Rice cooked in milk and broth until creamy, topped with roast chicken."
+  },
+  {
+   "name": "Haneeth",
+   "region": "Asir and Tihama",
+   "desc": "Meat slow-cooked for hours in a sealed stone oven over markh branches."
+  },
+  {
+   "name": "Coffee and dates",
+   "region": "Every home",
+   "desc": "Pale coffee with cardamom and saffron, poured from the dallah and served with dates."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Dallah and finjal",
+   "body": "The host serves coffee with the right hand, starting from the right, and the guest shakes the cup when he has had enough."
+  },
+  {
+   "title": "The majlis",
+   "body": "The guest room of every home where men gather to talk over coffee, its door open to visitors."
+  },
+  {
+   "title": "The bisht",
+   "body": "A men’s cloak with gold-thread trim, worn over the thobe at weddings and occasions."
+  },
+  {
+   "title": "Serving the pilgrims",
+   "body": "People of Mecca and Medina vie to give pilgrims water and food, counting it an honour."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Najdi ‘arda",
+   "desc": "The sword dance: lines of men holding swords to drums and stirring poems."
+  },
+  {
+   "name": "Hijazi mizmar",
+   "desc": "The Hijazi stick dance, where two men spar inside a circle of clapping and drums."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Dates",
+   "place": "Medina, Qassim and al-Ahsa",
+   "desc": "Medina’s ‘ajwa, sukkari, khalas: hundreds of varieties."
+  },
+  {
+   "name": "Taif roses",
+   "place": "Taif",
+   "desc": "Fragrant roses picked at dawn in spring and distilled into precious rose oil."
+  },
+  {
+   "name": "Khawlani coffee",
+   "place": "Jazan",
+   "desc": "Coffee grown on the terraces of the Jazan mountains for centuries."
+  },
+  {
+   "name": "Oud and incense",
+   "place": "Every home",
+   "desc": "Guests are perfumed with incense as they leave, and the majlis is scented with oud smoke."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Saudi dialects are many, Najdi, Hijazi, southern, eastern and northern, all close to Standard Arabic, with old classical words in the desert speech."
+  ],
+  "variants": [
+   {
+    "name": "Najd",
+    "say": "وش تبي؟",
+    "lat": "wesh tabi?",
+    "desc": "“Wesh” is what, “tabi” is you want; qaf is sometimes g."
+   },
+   {
+    "name": "The Hijaz",
+    "say": "إيش تبغى؟",
+    "lat": "eish tibgha?",
+    "desc": "“Eish” is what, “tibgha” is you want; closer to urban speech."
+   }
+  ],
+  "funFact": "Ask a Saudi for something and he says “abshir”: you’ll have it, rejoice in good news.",
+  "words": [
+   {
+    "w": "وش",
+    "lat": "wesh",
+    "m": "what",
+    "ex": "وش السالفة؟",
+    "tag": "daily"
+   },
+   {
+    "w": "إيش",
+    "lat": "eish",
+    "m": "what (Hijazi)",
+    "ex": "إيش اسمك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "أبغى",
+    "lat": "abgha",
+    "m": "I want",
+    "ex": "أبغى قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-hin",
+    "m": "now",
+    "ex": "الحين جاي",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "good",
+    "ex": "زين، اتفقنا",
+    "tag": "daily"
+   },
+   {
+    "w": "أبشر",
+    "lat": "abshir",
+    "m": "sure, gladly",
+    "ex": "أبشر، أبجيبها لك",
+    "tag": "feelings"
+   },
+   {
+    "w": "تكفى",
+    "lat": "takfa",
+    "m": "please, I beg you",
+    "ex": "تكفى ساعدني",
+    "tag": "feelings"
+   },
+   {
+    "w": "السالفة",
+    "lat": "as-salfa",
+    "m": "the story, the matter",
+    "ex": "علّمني السالفة",
+    "tag": "daily"
+   },
+   {
+    "w": "حيّاك",
+    "lat": "hayyak",
+    "m": "welcome",
+    "ex": "حيّاك الله",
+    "tag": "daily"
+   },
+   {
+    "w": "يبه",
+    "lat": "yuba",
+    "m": "dad",
+    "ex": "يبه وين المفتاح؟",
+    "tag": "family"
+   },
+   {
+    "w": "قاعد",
+    "lat": "ga‘id",
+    "m": "is (doing) now",
+    "ex": "قاعد أكتب",
+    "tag": "daily"
+   },
+   {
+    "w": "مرّة",
+    "lat": "marra",
+    "m": "very (Hijazi)",
+    "ex": "حلو مرّة",
+    "tag": "tricky",
+    "note": "not “once” but “very”"
+   },
+   {
+    "w": "خويّ",
+    "lat": "khuwayy",
+    "m": "my friend, buddy",
+    "ex": "هذا خويّ من الجامعة",
+    "tag": "tricky",
+    "note": "not “my brother” but “my mate”"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "حيّاك الله",
+    "sayLat": "hayyak allah",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "welcome"
+   },
+   {
+    "say": "كيف حالك؟ عساك طيب",
+    "sayLat": "keif halak? ‘asak tayyib",
+    "reply": "الحمد لله، بخير",
+    "replyLat": "el-hamdu lillah, bkhair",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "تفضّل القهوة",
+    "sayLat": "tfaddal al-gahwa",
+    "reply": "الله يكثّر خيرك",
+    "replyLat": "allah ykaththir khairak",
+    "when": "when coffee is served"
+   },
+   {
+    "say": "تكفى",
+    "sayLat": "takfa",
+    "reply": "أبشر",
+    "replyLat": "abshir",
+    "when": "asking a favour"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "ما كل بيضاء شحمة، ولا كل سوداء تمرة",
+    "lat": "ma kull baida shahma, wala kull sauda tamra",
+    "m": "not every white thing is fat, nor every black thing a date"
+   },
+   {
+    "p": "اللي ما له أوّل ما له تالي",
+    "lat": "elli ma lah awwal ma lah tali",
+    "m": "whoever has no past has no future"
+   },
+   {
+    "p": "يا غريب كن أديب",
+    "lat": "ya gharib kun adib",
+    "m": "stranger, be well-mannered"
+   }
+  ]
+ }
+}

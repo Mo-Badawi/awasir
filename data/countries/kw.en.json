@@ -1,0 +1,290 @@
+{
+ "tagline": "Pearl of the Gulf, land of the boom dhow and the diwaniya",
+ "intro": [
+  "Kuwait is a small country in the north-west of the Gulf, wrapped around Kuwait Bay; its land is flat desert, with islands such as Failaka and Bubiyan.",
+  "Kuwaitis once lived from the sea: building boom dhows, diving for pearls and trading with India and Africa. A cherished custom is the diwaniya where men gather every evening, and Kuwaiti theatre and TV drama are famous across the Gulf."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Machboos"
+  },
+  {
+   "k": "Emblem",
+   "v": "A traditional sailing dhow on the state emblem"
+  },
+  {
+   "k": "Climate",
+   "v": "Desert, with one of the hottest summers on earth"
+  },
+  {
+   "k": "Highest point",
+   "v": "The Mutla Ridge, about 300 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The capital",
+   "desc": "Kuwait City on the bay, with its towers and old markets."
+  },
+  {
+   "name": "Al-Jahra",
+   "desc": "North-west of the bay, with the Red Fort, farms and open desert."
+  },
+  {
+   "name": "Ahmadi and the south",
+   "desc": "The oil towns and southern beaches down to al-Khiran."
+  },
+  {
+   "name": "The islands",
+   "desc": "Failaka with its ancient ruins, and Bubiyan, the largest island."
+  }
+ ],
+ "places": [
+  {
+   "name": "Kuwait Towers",
+   "city": "Kuwait City",
+   "desc": "Three towers on the sea with spheres covered in coloured discs, the country’s symbol."
+  },
+  {
+   "name": "Souq al-Mubarakiya",
+   "city": "Kuwait City",
+   "desc": "Kuwait’s oldest market: dates, spices, perfumes and popular restaurants."
+  },
+  {
+   "name": "Failaka Island",
+   "city": "The Gulf",
+   "desc": "An island with remains from many ancient eras and an old seaside village."
+  },
+  {
+   "name": "The Grand Mosque",
+   "city": "Kuwait City",
+   "desc": "Kuwait’s largest mosque, with a dome decorated in Arabic calligraphy."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fahad al-‘Askar",
+   "years": "1917–1951",
+   "desc": "A tender Kuwaiti poet who wrote of longing, sorrow and everyday life.",
+   "initial": "F"
+  },
+  {
+   "name": "Ahmad Mishari al-‘Adwani",
+   "years": "1923–1990",
+   "desc": "Poet and educator who wrote the words of Kuwait’s national anthem.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Kuwaiti food is Gulf cooking with a taste of the sea and India: spiced rice, fish and stews with thin bread.",
+ "food": [
+  {
+   "name": "Machboos",
+   "region": "Every home",
+   "desc": "Spiced rice with dried lime and chicken, meat or fish."
+  },
+  {
+   "name": "Zubaidi fish",
+   "region": "The coast",
+   "desc": "Kuwaitis’ favourite fish, fried or grilled and eaten with rice."
+  },
+  {
+   "name": "Marqouq",
+   "region": "Every home",
+   "when": "winter",
+   "desc": "A vegetable and meat stew with thin sheets of dough cooked in it."
+  },
+  {
+   "name": "Gabout",
+   "region": "Every home",
+   "desc": "Dough balls stuffed with meat, cooked in tomato broth."
+  },
+  {
+   "name": "Darabeel",
+   "region": "Every home",
+   "when": "Ramadan and Eid",
+   "desc": "Crisp rolled wafers served with coffee."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The diwaniya",
+   "body": "An open sitting room where men gather in the evening for talk, coffee and news."
+  },
+  {
+   "title": "Gergee‘an",
+   "body": "In mid-Ramadan children in traditional dress go door to door singing and are given sweets and nuts."
+  },
+  {
+   "title": "The ghabqa",
+   "body": "A late-night Ramadan meal between iftar and suhur, shared with family and friends."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Sawt",
+   "desc": "Kuwaiti song with oud and the mirwas drum, among the oldest arts of the Gulf."
+  },
+  {
+   "name": "Sea songs",
+   "desc": "Songs of the pearl-diving crews, led by the nahham with his long-drawn voice."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Boom dhows",
+   "place": "The coast",
+   "desc": "Large wooden ships that sailed to India and Zanzibar, still built as heritage."
+  },
+  {
+   "name": "Theatre and drama",
+   "place": "Kuwait City",
+   "desc": "Kuwaiti series and plays that made the whole Gulf laugh for decades."
+  },
+  {
+   "name": "The diwaniya",
+   "place": "Every home",
+   "desc": "It is said Kuwait runs on its diwaniyas, where people consult on everything."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Kuwaiti is a Gulf dialect where kaf is sometimes ch and jim y, full of old words of the sea and trade."
+  ],
+  "variants": [
+   {
+    "name": "Kuwaiti",
+    "say": "شلونك؟ شخبارك؟",
+    "lat": "shlonak? shakhbarak?",
+    "desc": "Two questions about health and news in one breath."
+   },
+   {
+    "name": "The desert",
+    "say": "وش علومك؟",
+    "lat": "wesh ‘lumak?",
+    "desc": "“‘Lumak” means your news, an old Bedouin word."
+   }
+  ],
+  "funFact": "“Chithi” in Kuwait means “like this”, from kadha with the kaf turned into ch.",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "how are you",
+    "ex": "شلونك يا بو فلان؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "a lot",
+    "ex": "زين وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "now",
+    "ex": "الحين يايين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبي",
+    "lat": "abi",
+    "m": "I want",
+    "ex": "أبي ماي",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "what",
+    "ex": "شنو تبي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "چذي",
+    "lat": "chithi",
+    "m": "like this",
+    "ex": "سوّها چذي",
+    "tag": "daily"
+   },
+   {
+    "w": "إمبلى",
+    "lat": "imbala",
+    "m": "of course",
+    "ex": "إمبلى أعرفه",
+    "tag": "daily"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "neighbourhood",
+    "ex": "عيال الفريج",
+    "tag": "home"
+   },
+   {
+    "w": "يبا",
+    "lat": "yuba",
+    "m": "dad",
+    "ex": "يبا تعال",
+    "tag": "family"
+   },
+   {
+    "w": "ماي",
+    "lat": "mai",
+    "m": "water",
+    "ex": "گلاس ماي",
+    "tag": "home"
+   },
+   {
+    "w": "يهّال",
+    "lat": "yahhal",
+    "m": "kids",
+    "ex": "اليهال يلعبون",
+    "tag": "tricky",
+    "note": "from jahhal with jim turned to y; it means little ones"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "زين، الحمد لله",
+    "replyLat": "zein, el-hamdilla",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "هلا والله",
+    "sayLat": "hala wallah",
+    "reply": "هلا بيك",
+    "replyLat": "hala bik",
+    "when": "welcome"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "ما سوّيت شي",
+    "replyLat": "ma sawweit shay",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "طقّ الحديد وهو حامي",
+    "lat": "tigg el-hadid w-hu hami",
+    "m": "strike the iron while it’s hot"
+   },
+   {
+    "p": "إذا فات الفوت ما ينفع الصوت",
+    "lat": "itha faat el-fout ma yinfa‘ es-sout",
+    "m": "once the moment has gone, shouting won’t help"
+   },
+   {
+    "p": "اللي ما يعرفك ما يثمّنك",
+    "lat": "elli ma y‘arfak ma ythamminak",
+    "m": "whoever doesn’t know you can’t value you"
+   }
+  ]
+ }
+}

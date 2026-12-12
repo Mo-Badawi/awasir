@@ -1,0 +1,335 @@
+{
+ "tagline": "İki Harem’in ve vahyin indiği toprakların ülkesi",
+ "intro": [
+  "Suudi Arabistan Arap Yarımadası’nın çoğunu kaplar: batıda Hicaz ve Asir dağlarından doğuda Körfez kıyısına, kuzeyde Nefud çölünden güneyde dünyanın en büyük kesintisiz kum çölü Rubülhali’ye kadar.",
+  "Müslümanların kıblesi Mescid-i Haram ile Mekke ve Peygamber’in ﷺ mescidiyle Medine buradadır; her yıl milyonlarca hacı ve umreci gelir. Halkı kahve, hurma ve misafire ikramıyla bilinir."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Kabsa"
+  },
+  {
+   "k": "Amblem",
+   "v": "Bir hurma ağacı ve çapraz iki kılıç"
+  },
+  {
+   "k": "İklim",
+   "v": "Sıcak çöl; Asir ve Taif yaylalarında ılıman"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Asir’de Sevda Dağı, yaklaşık 3.000 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Hicaz",
+   "desc": "Mekke, Medine, Kızıldeniz kıyısında Cidde ve dağdaki güller şehri Taif."
+  },
+  {
+   "name": "Necid",
+   "desc": "Yarımadanın kalbi: başkent Riyad, hurmalarıyla Kasım ve eski kerpiç köyler."
+  },
+  {
+   "name": "Asir ve güney",
+   "desc": "Sisli yeşil dağlarıyla Ebha; renkli evleriyle Cizan ve Necran."
+  },
+  {
+   "name": "Doğu Bölgesi",
+   "desc": "Körfez kıyısında Dammam ve Hubar; en büyük hurma vahalarından Ahsa."
+  },
+  {
+   "name": "Kuzey",
+   "desc": "Dağlarıyla Hail, Tebük ve kayaları, vahalarıyla Ula."
+  }
+ ],
+ "places": [
+  {
+   "name": "Mescid-i Haram",
+   "city": "Mekke",
+   "desc": "Müslümanların kıblesi ve hacıların, umrecilerin yöneldiği Kâbe buradadır."
+  },
+  {
+   "name": "Mescid-i Nebevî",
+   "city": "Medine",
+   "desc": "Peygamber’in ﷺ mescidi; Ravza-i Mutahhara buradadır, çevresinde Medine ve Uhud Dağı."
+  },
+  {
+   "name": "Tarihî Cidde",
+   "city": "Cidde",
+   "desc": "Mercan taşı evleri ve ahşap cumbalı pencereleriyle el-Beled mahallesi; hacıların denizden giriş kapısı."
+  },
+  {
+   "name": "Ricâl Elma",
+   "city": "Asir",
+   "desc": "Dağ vadisinde çok katlı taş evli, pencereleri renkli boyalı bir köy."
+  }
+ ],
+ "people": [
+  {
+   "name": "İmam Mâlik bin Enes",
+   "years": "h. 93–179",
+   "desc": "Medine’de Dârü’l-Hicre imamı; el-Muvatta’nın yazarı.",
+   "initial": "M"
+  },
+  {
+   "name": "Hâtim et-Tâî",
+   "years": "İslam öncesi",
+   "desc": "Hailli; adı cömertlikte darbımesel oldu; oğlu Adî ve kızı Seffâne Müslüman oldu.",
+   "initial": "H"
+  },
+  {
+   "name": "İmruülkays",
+   "years": "İslam öncesi",
+   "desc": "Necidli şair; en ünlü muallakası “Durun, ağlayalım bir sevgili ve bir yurt anısına” diye başlar.",
+   "initial": "İ"
+  }
+ ],
+ "foodIntro": "Suudi yemekleri cömerttir: üstünde et olan büyük bir pilav tepsisi; kakuleli kahve ve hurma hiç eksik olmaz.",
+ "food": [
+  {
+   "name": "Kabsa",
+   "region": "Her yer",
+   "when": "cuma öğle yemeği",
+   "desc": "Et ya da tavuklu baharatlı pilav; badem ve kuru üzümle süslenir."
+  },
+  {
+   "name": "Cerîş",
+   "region": "Necid",
+   "desc": "Yoğurt ve etle pişirilmiş kırma buğday; kızarmış soğanla sunulur."
+  },
+  {
+   "name": "Mutabbak",
+   "region": "Hicaz",
+   "desc": "Et, yumurta ve pırasayla doldurulmuş ince hamur; saçta kızartılır."
+  },
+  {
+   "name": "Selîk",
+   "region": "Taif ve Hicaz",
+   "desc": "Süt ve et suyunda yumuşayana kadar pişen pirinç; üstünde kızarmış tavuk."
+  },
+  {
+   "name": "Haniz",
+   "region": "Asir ve Tihame",
+   "desc": "Kapalı taş fırında merh dalları üzerinde saatlerce pişen et."
+  },
+  {
+   "name": "Kahve ve hurma",
+   "region": "Her ev",
+   "desc": "Kakule ve safranlı açık renk kahve; dallahtan dökülür ve hurmayla sunulur."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Dallah ve fincan",
+   "body": "Ev sahibi kahveyi sağ eliyle ve sağdan başlayarak sunar; misafir yetince fincanı sallar."
+  },
+  {
+   "title": "Meclis",
+   "body": "Her evdeki misafir odası; erkekler kahve içip sohbet eder, kapısı ziyaretçilere açıktır."
+  },
+  {
+   "title": "Bişt",
+   "body": "Düğünlerde ve özel günlerde thobe üstüne giyilen, altın iplik işlemeli erkek cüppesi."
+  },
+  {
+   "title": "Hacılara hizmet",
+   "body": "Mekke ve Medine halkı hacılara su ve yemek vermek için yarışır, bunu şeref sayar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Necid ardası",
+   "desc": "Kılıç dansı: davullar ve coşkulu şiirler eşliğinde kılıç taşıyan erkek sıraları."
+  },
+  {
+   "name": "Hicaz mizmarı",
+   "desc": "Hicaz değnek dansı; alkış ve davul çemberinin ortasında iki kişi atışır."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Hurma",
+   "place": "Medine, Kasım ve Ahsa",
+   "desc": "Medine acvesi, sükkerî, halas… yüzlerce çeşit."
+  },
+  {
+   "name": "Taif gülü",
+   "place": "Taif",
+   "desc": "Baharda şafakta toplanan kokulu güller; değerli gül yağı çıkarılır."
+  },
+  {
+   "name": "Havlani kahvesi",
+   "place": "Cizan",
+   "desc": "Yüzyıllardır Cizan dağlarının teraslarında yetişen kahve."
+  },
+  {
+   "name": "Ud ağacı ve tütsü",
+   "place": "Her ev",
+   "desc": "Misafir uğurlanırken tütsülenir, meclis ud dumanıyla kokulandırılır."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Suudi lehçeleri çoktur: Necid, Hicaz, güney, doğu ve kuzey; hepsi fasihe yakındır, çöl ağızlarında eski fasih kelimeler vardır."
+  ],
+  "variants": [
+   {
+    "name": "Necid",
+    "say": "وش تبي؟",
+    "lat": "wesh tabi?",
+    "desc": "“Veş” ne, “tabi” istiyorsun; kaf bazen “g” olur."
+   },
+   {
+    "name": "Hicaz",
+    "say": "إيش تبغى؟",
+    "lat": "eish tibgha?",
+    "desc": "“Eyş” ne, “tibğa” istiyorsun; şehir ağızlarına daha yakın."
+   }
+  ],
+  "funFact": "Bir Suudiden bir şey isteyin, “ebşir” der: istediğin olacak, müjdelen.",
+  "words": [
+   {
+    "w": "وش",
+    "lat": "wesh",
+    "m": "ne",
+    "ex": "وش السالفة؟",
+    "tag": "daily"
+   },
+   {
+    "w": "إيش",
+    "lat": "eish",
+    "m": "ne (Hicaz)",
+    "ex": "إيش اسمك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "أبغى",
+    "lat": "abgha",
+    "m": "istiyorum",
+    "ex": "أبغى قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-hin",
+    "m": "şimdi",
+    "ex": "الحين جاي",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "iyi",
+    "ex": "زين، اتفقنا",
+    "tag": "daily"
+   },
+   {
+    "w": "أبشر",
+    "lat": "abshir",
+    "m": "baş üstüne",
+    "ex": "أبشر، أبجيبها لك",
+    "tag": "feelings"
+   },
+   {
+    "w": "تكفى",
+    "lat": "takfa",
+    "m": "ne olur, rica ederim",
+    "ex": "تكفى ساعدني",
+    "tag": "feelings"
+   },
+   {
+    "w": "السالفة",
+    "lat": "as-salfa",
+    "m": "mesele, hikâye",
+    "ex": "علّمني السالفة",
+    "tag": "daily"
+   },
+   {
+    "w": "حيّاك",
+    "lat": "hayyak",
+    "m": "hoş geldin",
+    "ex": "حيّاك الله",
+    "tag": "daily"
+   },
+   {
+    "w": "يبه",
+    "lat": "yuba",
+    "m": "baba",
+    "ex": "يبه وين المفتاح؟",
+    "tag": "family"
+   },
+   {
+    "w": "قاعد",
+    "lat": "ga‘id",
+    "m": "şu an yapıyor",
+    "ex": "قاعد أكتب",
+    "tag": "daily"
+   },
+   {
+    "w": "مرّة",
+    "lat": "marra",
+    "m": "çok (Hicaz)",
+    "ex": "حلو مرّة",
+    "tag": "tricky",
+    "note": "“bir kez” değil, “çok”"
+   },
+   {
+    "w": "خويّ",
+    "lat": "khuwayy",
+    "m": "arkadaşım",
+    "ex": "هذا خويّ من الجامعة",
+    "tag": "tricky",
+    "note": "“kardeşim” değil, “arkadaşım”"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "حيّاك الله",
+    "sayLat": "hayyak allah",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "karşılama"
+   },
+   {
+    "say": "كيف حالك؟ عساك طيب",
+    "sayLat": "keif halak? ‘asak tayyib",
+    "reply": "الحمد لله، بخير",
+    "replyLat": "el-hamdu lillah, bkhair",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "تفضّل القهوة",
+    "sayLat": "tfaddal al-gahwa",
+    "reply": "الله يكثّر خيرك",
+    "replyLat": "allah ykaththir khairak",
+    "when": "kahve ikram edilince"
+   },
+   {
+    "say": "تكفى",
+    "sayLat": "takfa",
+    "reply": "أبشر",
+    "replyLat": "abshir",
+    "when": "bir iyilik istemek"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "ما كل بيضاء شحمة، ولا كل سوداء تمرة",
+    "lat": "ma kull baida shahma, wala kull sauda tamra",
+    "m": "her beyaz şey iç yağı, her siyah şey hurma değildir"
+   },
+   {
+    "p": "اللي ما له أوّل ما له تالي",
+    "lat": "elli ma lah awwal ma lah tali",
+    "m": "geçmişi olmayanın geleceği olmaz"
+   },
+   {
+    "p": "يا غريب كن أديب",
+    "lat": "ya gharib kun adib",
+    "m": "ey garip, edepli ol"
+   }
+  ]
+ }
+}
