@@ -327,4 +327,5 @@ export default {
   linkGenerated: "A new link was generated.",
   badLinkFor: "This doesn’t look like a {p} meeting link. Make sure you copied the full invite link.",
   joinVia: "Join on {p}",
+  liveNow: "The meeting is on now",
 };

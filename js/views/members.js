@@ -16,6 +16,7 @@ export async function render(el) {
   // تقييم كل عضو بحضوره منذ انضمامه
   for (const m of members) m.r = ratingFor(m.uid, m.at, meetings, attendance);
   const taken = Object.keys(attendance).length;
+  if (!el.isConnected) return;
   const names = Object.fromEntries(map.countries.map(c => [c.id, pick(c.n)]));
   const meId = auth.current()?.uid;
   // المشرفون أولًا ثم بالأسماء، والضيوف بلا أسماء في الآخر
@@ -45,7 +46,7 @@ export async function render(el) {
         ${m.country ? flagHtml(m.country) : '<span class="flag"></span>'}
         <div class="who"><b>${esc(m.name || t('guestNoName'))}${m.uid === meId ? ` <span class="tag">${esc(t('you'))}</span>` : ''}</b>
           <span class="small muted">${esc(names[m.country] || '')}</span>
-          <span class="rate">${starsHtml(m.r)} <span class="small muted">${esc(ratingText(m.r, num))}</span></span></div>
+          <span class="rate">${starsHtml(m.r)}${m.r.held ? ` <span class="small muted">${esc(ratingText(m.r, num))}</span>` : ''}</span></div>
         ${m.role === 'admin' ? `<span class="badge">${esc(t('adminBadge'))}</span>` : ''}
         <button class="chip${m.role === 'admin' ? ' danger' : ''}" data-uid="${esc(m.uid)}">${esc(t(m.role === 'admin' ? 'makeMember' : 'makeAdmin'))}</button>
       </div>`).join('');

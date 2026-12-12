@@ -67,6 +67,7 @@ test('الحضور: كلٌّ يسجّل حضوره هو فقط', async () => {
   await assertFails(setDoc(doc(as('ali'), 'meetings/m1/rsvps/admin1'), { going: true, country: 'TN' }));
   await assertFails(setDoc(doc(as('ali'), 'meetings/m1/rsvps/ali'), { going: 'yes', country: 'TN' }));
   await assertFails(setDoc(doc(as(null), 'meetings/m1/rsvps/x'), { going: true, country: 'TN' }));
+  await assertFails(setDoc(doc(as('ali'), 'meetings/nope/rsvps/ali'), { going: true, country: 'TN', at: serverTimestamp() }));
 });
 
 test('القاموس: الكلمة باسم صاحبها، ويحذفها هو أو مشرف، ولا تعديل', async () => {

@@ -22,7 +22,7 @@ export function validFor(id, link) {
 
 /** رابط جيتسي جديد باسم يصعب تخمينه، مثل https://meet.jit.si/Awasir-2027-01-k3f9q2xa7m */
 export function jitsiLink(ym = '') {
-  const bytes = crypto.getRandomValues(new Uint8Array(8));
+  const bytes = crypto.getRandomValues(new Uint8Array(10));
   const id = [...bytes].map(b => 'abcdefghjkmnpqrstuvwxyz23456789'[b % 31]).join('');
   return `https://meet.jit.si/Awasir-${ym ? ym + '-' : ''}${id}`;
 }

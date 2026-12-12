@@ -327,4 +327,5 @@ export default {
   linkGenerated: "Yeni bağlantı oluşturuldu.",
   badLinkFor: "Bu bir {p} buluşma bağlantısına benzemiyor. Davet bağlantısının tamamını kopyaladığınızdan emin olun.",
   joinVia: "{p} ile katıl",
+  liveNow: "Buluşma şu an sürüyor",
 };

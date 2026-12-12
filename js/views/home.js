@@ -60,6 +60,7 @@ export async function render(el) {
     const tm = until(next.start);
     const box = $('#count', el);
     if (!box) return;
+    if (Date.parse(next.start) <= Date.now()) { box.innerHTML = `<p class="live">● ${esc(t('liveNow'))}</p>`; return; }
     box.innerHTML = [['d', 'days'], ['h', 'hours'], ['m', 'minutes'], ['s', 'seconds']]
       .map(([k, l]) => `<div><b>${num(tm[k])}</b><span>${esc(t(l))}</span></div>`).join('');
   };
@@ -70,6 +71,7 @@ export async function render(el) {
   const btn = $('#rsvp', el);
   let going = await data.getRsvp(next.id, user?.uid);
   const paint = () => {
+    if (!btn.isConnected) return; // انتقل المستخدم إلى صفحة أخرى
     btn.textContent = going ? t('attendingYes') : t('attending');
     btn.className = going ? 'btn block' : 'btn gold block';
     btn.setAttribute('aria-pressed', going);
