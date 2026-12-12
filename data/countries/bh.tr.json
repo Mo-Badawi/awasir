@@ -1,0 +1,286 @@
+{
+ "tagline": "Körfez’in kalbinde inci ve tatlı su kaynakları takımadası",
+ "intro": [
+  "Bahreyn, Körfez’de küçük adalardan oluşur; en büyüğü Bahreyn Adası’dır ve Suudi Arabistan’a uzun bir köprüyle bağlanır. Adı “iki deniz” demektir: tuzlu deniz ve altında fışkıran tatlı su kaynakları.",
+  "Antik Dilmun toprağıdır ve yüzyıllarca inci ticaretinin merkezi oldu. Halkı iyiliği ve misafirperverliğiyle bilinir; Körfez’in en eski modern okulları buradadır."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Mecbus"
+  },
+  {
+   "k": "Eski adı",
+   "v": "Dilmun"
+  },
+  {
+   "k": "Ada sayısı",
+   "v": "Otuzdan fazla"
+  },
+  {
+   "k": "Karaya bağlantı",
+   "v": "Suudi Arabistan’a Kral Fahd Köprüsü, yaklaşık 25 km"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Manama",
+   "desc": "Eski çarşısı, Bahreyn Kapısı ve kuleleriyle başkent."
+  },
+  {
+   "name": "Muharrak",
+   "desc": "Eski şehir, inci tüccarlarının evleri ve İnci Yolu."
+  },
+  {
+   "name": "Güney",
+   "desc": "“Hayat Ağacı” ve yarış pistinin bulunduğu çöl."
+  }
+ ],
+ "places": [
+  {
+   "name": "Bahreyn Kalesi",
+   "city": "Kuzey",
+   "desc": "4.000 yıl yerleşim görmüş, bir zamanlar Dilmun’un başkenti olan höyük."
+  },
+  {
+   "name": "İnci Yolu",
+   "city": "Muharrak",
+   "desc": "Eski incicilik evlerini birleştiren, Dünya Mirası listesindeki yol."
+  },
+  {
+   "name": "Hayat Ağacı",
+   "city": "Güney",
+   "desc": "Yaklaşık 400 yıldır çölde tek başına yaşayan ağaç."
+  },
+  {
+   "name": "Bahreyn Kapısı",
+   "city": "Manama",
+   "desc": "Eski çarşının kapısı; bir zamanlar deniz kıyısındaydı."
+  }
+ ],
+ "people": [
+  {
+   "name": "İbrahim el-Urayyid",
+   "years": "1908–2002",
+   "desc": "Bahreynli şair ve edip; Körfez’de modern şiirin öncülerinden.",
+   "initial": "U"
+  },
+  {
+   "name": "Muhammed bin Faris",
+   "years": "1895–1947",
+   "desc": "“Savt” sanatının en ünlü şarkıcısı; adını taşıyan bir ev bu sanatı yaşatır.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Bahreyn yemekleri deniz ve Körfez tadındadır: balık ve pilav, bir de ziyaretçilerin hediye olarak götürdüğü ünlü helva.",
+ "food": [
+  {
+   "name": "Mecbus",
+   "region": "Her ev",
+   "desc": "Balık ya da tavuklu baharatlı pilav; cuma yemeği."
+  },
+  {
+   "name": "Bahreyn helvası",
+   "region": "Muharrak",
+   "desc": "Nişasta, şeker, safran, gül suyu ve kuruyemişle yapılan yumuşak helva."
+  },
+  {
+   "name": "Muhammer",
+   "region": "Her ev",
+   "desc": "Hurma pekmezi ya da şekerle pişen tatlı pilav; balıkla yenir."
+  },
+  {
+   "name": "Rakak ekmeği",
+   "region": "Çarşılar",
+   "when": "kahvaltı",
+   "desc": "Sacda yumurta ya da peynirle pişen kâğıt inceliğinde ekmek."
+  },
+  {
+   "name": "Sago",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Şeker, kakule ve safranlı sago tanesi tatlısı."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Hiya Biya",
+   "body": "Arefe günü çocuklar küçük sepetlerde tohum yeşertir, sonra “Hiya Biya” söyleyerek denize atarlar."
+  },
+  {
+   "title": "Gargaun",
+   "body": "Ramazan ortasında geleneksel kıyafetli çocuklar kuruyemiş ve şeker toplar."
+  },
+  {
+   "title": "Meclisler",
+   "body": "Özellikle Ramazan’da ziyaretçilere açık, kahve ve tatlı ikram edilen evler."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Savt",
+   "desc": "Ud ve mirvas davuluyla şarkı; Bahreyn onun en eski yurtlarından."
+  },
+  {
+   "name": "İnci dalgıcı şarkıları",
+   "desc": "Nehhamın yönettiği gemici şarkıları."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Doğal inci",
+   "place": "Muharrak",
+   "desc": "Dünyanın en kaliteli incilerinden; onlar için dalmak hâlâ bir uğraştır."
+  },
+  {
+   "name": "Helva",
+   "place": "Muharrak",
+   "desc": "Bahreyn’den dönen her yolcunun hediyesi."
+  },
+  {
+   "name": "Tatlı su kaynakları",
+   "place": "Deniz",
+   "desc": "Deniz tabanından fışkıran, dalgıçların içtiği tatlı su."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Bahreyn lehçesinin iki rengi vardır: eski Baharna konuşması ve şehir konuşması; ikisi de kulağa yumuşaktır."
+  ],
+  "variants": [
+   {
+    "name": "Şehir",
+    "say": "شلونك؟",
+    "lat": "shlonak?",
+    "desc": "Olağan Körfez hatır sorusu."
+   },
+   {
+    "name": "Baharna",
+    "say": "شلونش؟",
+    "lat": "shlonish?",
+    "desc": "Kadına söylenir, “-iş” ile biter."
+   }
+  ],
+  "funFact": "Bahreynliler şaşırınca “Ya hafız!” der; “Aman Allah’ım!” gibi.",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "nasılsın",
+    "ex": "شلونك يا خوي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "çok",
+    "ex": "شكرًا وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "şimdi",
+    "ex": "وصلت الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبي",
+    "lat": "abi",
+    "m": "istiyorum",
+    "ex": "أبي حلوى",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "ne",
+    "ex": "شنو صار؟",
+    "tag": "daily"
+   },
+   {
+    "w": "خوش",
+    "lat": "khosh",
+    "m": "iyi, güzel",
+    "ex": "خوش ريّال",
+    "tag": "daily"
+   },
+   {
+    "w": "دريشة",
+    "lat": "dirisha",
+    "m": "pencere",
+    "ex": "افتح الدريشة",
+    "tag": "home"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "mahalle",
+    "ex": "فريج الفاضل",
+    "tag": "home"
+   },
+   {
+    "w": "أمايا",
+    "lat": "umaya",
+    "m": "anne",
+    "ex": "أمايا تسلّم عليك",
+    "tag": "family"
+   },
+   {
+    "w": "يا حافظ",
+    "lat": "ya hafidh",
+    "m": "aman Allah’ım!",
+    "ex": "يا حافظ شهالحر!",
+    "tag": "feelings"
+   },
+   {
+    "w": "زعلان",
+    "lat": "za‘lan",
+    "m": "kırgın",
+    "ex": "ليش زعلان؟",
+    "tag": "tricky",
+    "note": "Körfez’de sadece üzgün değil, kızgın ve kırgın demektir"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "b-kheir, allah ysalmak",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "هلا وغلا",
+    "sayLat": "hala w-ghala",
+    "reply": "هلا بيك",
+    "replyLat": "hala bik",
+    "when": "karşılama"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "ما سوّينا شي",
+    "replyLat": "ma sawwena shay",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما يعرف الصقر يشويه",
+    "lat": "elli ma y‘arf es-sagr yishwih",
+    "m": "şahini tanımayan onu kızartır"
+   },
+   {
+    "p": "الصيت ولا الغنى",
+    "lat": "es-seet wala el-ghina",
+    "m": "iyi ad zenginlikten iyidir"
+   },
+   {
+    "p": "من صبر ظفر",
+    "lat": "man sabar dhafar",
+    "m": "sabreden zafere ulaşır"
+   }
+  ]
+ }
+}

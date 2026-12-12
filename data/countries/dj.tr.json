@@ -1,0 +1,267 @@
+{
+ "tagline": "Kızıldeniz’in kapısı; tuz gölleri ve volkanlar ülkesi",
+ "intro": [
+  "Cibuti, Kızıldeniz’in Aden Körfezi’yle buluştuğu Babülmendep Boğazı’nda küçük bir ülkedir. Toprakları sıcak ve volkaniktir; Afrika’nın en alçak noktası Asal Gölü buradadır.",
+  "Halkı başlıca Afar ve Somalilerden oluşur, ikisi de Müslümandır; resmî dilleri Arapça ve Fransızcadır, limanı Afrika’nın en önemlilerindendir."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Skudehkaris (baharatlı etli pilav)"
+  },
+  {
+   "k": "En alçak nokta",
+   "v": "Asal Gölü, deniz seviyesinin 155 m altında"
+  },
+  {
+   "k": "Halklar",
+   "v": "Afarlar ve Somaliler"
+  },
+  {
+   "k": "Konum",
+   "v": "Babülmendep Boğazı’nda"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Cibuti şehri",
+   "desc": "Çarşıları ve eski Avrupa mahallesiyle başkent ve liman."
+  },
+  {
+   "name": "Tacura",
+   "desc": "Mavi bir körfezdeki beyaz evleriyle en eski kent."
+  },
+  {
+   "name": "İç kesim",
+   "desc": "Asal ve Abbe gölleri ile lav çölleri."
+  }
+ ],
+ "places": [
+  {
+   "name": "Asal Gölü",
+   "city": "Orta",
+   "desc": "Lut Gölü’nden tuzlu, beyaz tuz düzlükleriyle çevrili göl."
+  },
+  {
+   "name": "Abbe Gölü",
+   "city": "Güneybatı",
+   "desc": "Buhar tüten kireçtaşı bacaları; başka bir gezegen gibi."
+  },
+  {
+   "name": "Muşa Adaları",
+   "city": "Tacura Körfezi",
+   "desc": "Mercan resifleri; kışın balina köpekbalıkları gelir."
+  }
+ ],
+ "people": [
+  {
+   "name": "Hasan Guled Aptidon",
+   "years": "1916–2006",
+   "desc": "1977’deki bağımsızlıktan sonra Cibuti’nin ilk cumhurbaşkanı.",
+   "initial": "H"
+  },
+  {
+   "name": "Abdurrahman Waberi",
+   "years": "1965–",
+   "desc": "Ülkesini ve Afrika’yı yazan, pek çok dile çevrilmiş Cibutili romancı.",
+   "initial": "W"
+  }
+ ],
+ "foodIntro": "Cibuti mutfağı Afar, Somali, Yemen ve Hint tatlarını birleştirir: baharatlı et ve pilav, lahoh ekmeği ve sütlü çay.",
+ "food": [
+  {
+   "name": "Skudehkaris",
+   "region": "Her yer",
+   "desc": "Kuzu eti, baharat ve domatesle pişen pilav."
+  },
+  {
+   "name": "Lahoh",
+   "region": "Her yer",
+   "when": "kahvaltı",
+   "desc": "Bal ya da sade yağla süngerimsi ince ekmek."
+  },
+  {
+   "name": "Fah-fah",
+   "region": "Her yer",
+   "desc": "Sebzeli, acı biberli keçi eti çorbası."
+  },
+  {
+   "name": "Izgara balık",
+   "region": "Kıyı",
+   "desc": "Yarılıp baharatlanan, tandırda pişen balık; “Yemenî” denir."
+  },
+  {
+   "name": "Helva",
+   "region": "Her yer",
+   "when": "bayram",
+   "desc": "Şeker, sade yağ ve kakuleli yapışkan tatlı."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Çay ve sohbet",
+   "body": "Öğleden sonra sütlü çay ve sohbet için toplanılır; sıcak öğle vakti işi durdurur."
+  },
+  {
+   "title": "Kıyafet",
+   "body": "Erkekler renkli futa sarar, kadınlar geniş ve canlı elbise ve başörtüsü giyer."
+  },
+  {
+   "title": "Düğünler",
+   "body": "Büyük aileleri bir araya getiren şarkı, dans ve ziyafet günleri."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Afar şarkıları",
+   "desc": "Develeri ve çölü anlatan alkışlı toplu şarkılar."
+  },
+  {
+   "name": "Modern Somali şarkısı",
+   "desc": "Ud ve kemanla; aşk ve vatan şiirleri."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Tuz",
+   "place": "Asal Gölü",
+   "desc": "Afar kervanları tuz kalıplarını Habeşistan’a taşırdı."
+  },
+  {
+   "name": "Balina köpekbalıkları",
+   "place": "Tacura Körfezi",
+   "desc": "Kışın gelirler, ziyaretçiler onlarla yüzer."
+  },
+  {
+   "name": "Liman",
+   "place": "Cibuti şehri",
+   "desc": "Etiyopya’nın ve Boynuz’un denize kapısı."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Cibutililer Afarca ve Somalice konuşur, yanında Arapça ve Fransızca; çoğu dört dili de bilir."
+  ],
+  "variants": [
+   {
+    "name": "Afarca",
+    "say": "نغا؟",
+    "lat": "nagaa?",
+    "desc": "“Esenlik?”, Afar selamı."
+   },
+   {
+    "name": "Somalice",
+    "say": "إسكا وارن؟",
+    "lat": "iska warran?",
+    "desc": "“Ne haber?”"
+   }
+  ],
+  "funFact": "Cibutili gençler tek cümlede dilleri karıştırır: Somalice başlar, Fransızcayla sürdürür, “inşallah” ile bitirir.",
+  "words": [
+   {
+    "w": "نغا",
+    "lat": "nagaa",
+    "m": "selam (Afarca)",
+    "ex": "نغا، نغا",
+    "tag": "daily"
+   },
+   {
+    "w": "ها",
+    "lat": "haa",
+    "m": "evet (Somalice)",
+    "ex": "ها، وا رن",
+    "tag": "daily"
+   },
+   {
+    "w": "مَيا",
+    "lat": "maya",
+    "m": "hayır (Somalice)",
+    "ex": "مَيا، مهدسنيد",
+    "tag": "daily"
+   },
+   {
+    "w": "مهدسنيد",
+    "lat": "mahadsanid",
+    "m": "teşekkürler (Somalice)",
+    "ex": "مهدسنيد، ساحب",
+    "tag": "daily"
+   },
+   {
+    "w": "شاه",
+    "lat": "shaah",
+    "m": "çay",
+    "ex": "شاه كولول",
+    "tag": "food"
+   },
+   {
+    "w": "بريس",
+    "lat": "bariis",
+    "m": "pirinç",
+    "ex": "بريس إيو هيلب",
+    "tag": "food"
+   },
+   {
+    "w": "هويو",
+    "lat": "hooyo",
+    "m": "anne (Somalice)",
+    "ex": "هويو، إسكا وارن؟",
+    "tag": "family"
+   },
+   {
+    "w": "غوري",
+    "lat": "guri",
+    "m": "ev (Somalice)",
+    "ex": "غوريغا",
+    "tag": "home"
+   },
+   {
+    "w": "بونجور",
+    "lat": "bonjour",
+    "m": "günaydın (Fransızca)",
+    "ex": "بونجور، إسكا وارن؟",
+    "tag": "tricky",
+    "note": "Fransızca sokakta Somalice ve Arapçayla karışık duyulur"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم",
+    "sayLat": "as-salaamu ‘alaykum",
+    "reply": "وعليكم السلام",
+    "replyLat": "wa ‘alaykum as-salaam",
+    "when": "her dilde selam"
+   },
+   {
+    "say": "إسكا وارن؟",
+    "sayLat": "iska warran?",
+    "reply": "وا فيكان",
+    "replyLat": "waa fiican",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "نبد غِيلْيو",
+    "sayLat": "nabad gelyo",
+    "reply": "نبد",
+    "replyLat": "nabad",
+    "when": "veda"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الاتحاد قوة",
+    "lat": "Midnimo waa awood",
+    "m": "birlik güçtür"
+   },
+   {
+    "p": "من لم يسافر فلا عينين له",
+    "lat": "Nin aan dhul marin dhaayo ma leh",
+    "m": "gezmeyen görmez"
+   },
+   {
+    "p": "من لا علم له لا نور له",
+    "lat": "Aqoon la’aan waa iftiin la’aan",
+    "m": "ilim yoksa ışık yoktur"
+   }
+  ]
+ }
+}

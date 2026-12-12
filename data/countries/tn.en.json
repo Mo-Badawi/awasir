@@ -1,0 +1,354 @@
+{
+ "tagline": "Green Tunisia, land of al-Zaytuna, Kairouan and jasmine",
+ "intro": [
+  "Tunisia sits at the northern tip of Africa with the sea to its north and east, stretching from northern forests and coastal olive groves to southern oases and desert dunes.",
+  "It has Kairouan, founded by ‘Uqba ibn Nafi‘ as the first Muslim city in the Maghreb, and the Zaytuna Mosque, which trained scholars for centuries. Tunisians are known for love of learning and refined taste; men tuck a mashmoum of jasmine behind the ear."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Couscous"
+  },
+  {
+   "k": "Symbolic tree",
+   "v": "The olive; Tunisia is among the largest oil producers"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean in the north, desert in the south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jebel Chambi, about 1,544 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "The capital and the north",
+   "desc": "Tunis and its medina, Carthage and Sidi Bou Said, and the forests of Tabarka and Bizerte."
+  },
+  {
+   "name": "The Sahel",
+   "desc": "Sousse, Monastir and Mahdia: beaches, olives and old towns on the sea."
+  },
+  {
+   "name": "The centre",
+   "desc": "Kairouan and its plains, Sbeitla and the mountains of Kasserine."
+  },
+  {
+   "name": "Sfax and Djerba",
+   "desc": "Sfax, city of trade and olives, and the island of Djerba with its small white mosques."
+  },
+  {
+   "name": "The south",
+   "desc": "Tozeur, Douz and Kebili: palm oases, the salt flat of Chott el-Djerid and the gateway to the Sahara."
+  }
+ ],
+ "places": [
+  {
+   "name": "Al-Zaytuna Mosque",
+   "city": "Tunis",
+   "desc": "The heart of the old medina and one of the oldest universities of the Muslim world."
+  },
+  {
+   "name": "The Mosque of ‘Uqba",
+   "city": "Kairouan",
+   "desc": "The oldest mosque of the Maghreb, with its vast courtyard and massive square minaret."
+  },
+  {
+   "name": "Sidi Bou Said",
+   "city": "Tunis",
+   "desc": "A white village of blue doors and windows on a hill above the sea."
+  },
+  {
+   "name": "El Jem amphitheatre",
+   "city": "Mahdia",
+   "desc": "A huge Roman amphitheatre, among the largest still standing."
+  }
+ ],
+ "people": [
+  {
+   "name": "Imam Sahnun",
+   "years": "160–240 AH",
+   "desc": "Judge of Kairouan who compiled al-Mudawwana, the foundation of Maliki law in the Maghreb.",
+   "initial": "S"
+  },
+  {
+   "name": "Ibn Khaldun",
+   "years": "732–808 AH",
+   "desc": "Born in Tunis, he wrote the Muqaddimah and founded the study of society.",
+   "initial": "K"
+  },
+  {
+   "name": "Al-Tahir ibn ‘Ashur",
+   "years": "1879–1973",
+   "desc": "Sheikh of al-Zaytuna, author of the great Qur’an commentary al-Tahrir wa al-Tanwir.",
+   "initial": "A"
+  },
+  {
+   "name": "Abu al-Qasim al-Shabbi",
+   "years": "1909–1934",
+   "desc": "A poet from Tozeur who lived only twenty-five years; his line “If a people one day wills to live” is famous.",
+   "initial": "S"
+  }
+ ],
+ "foodIntro": "Tunisian food is fiery with harissa and rich in olive oil and fish; every city has its own couscous.",
+ "food": [
+  {
+   "name": "Couscous",
+   "region": "All Tunisia, with fish in Sfax",
+   "when": "Fridays",
+   "desc": "Hand-rolled semolina steamed and soaked in a spicy red broth with meat or fish."
+  },
+  {
+   "name": "Lablabi",
+   "region": "Tunis",
+   "when": "winter mornings",
+   "desc": "Chickpea soup poured over torn bread with cumin, harissa and olive oil."
+  },
+  {
+   "name": "Brik",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "A thin fried pastry with an egg, tuna and parsley, eaten by hand without spilling the yolk."
+  },
+  {
+   "name": "Tunisian tajine",
+   "region": "The Sahel",
+   "desc": "Unlike the Moroccan one: baked eggs with cheese, meat and parsley, like a savoury cake."
+  },
+  {
+   "name": "Makroudh",
+   "region": "Kairouan",
+   "desc": "Semolina pastry filled with dates, fried and dipped in honey."
+  },
+  {
+   "name": "Harissa",
+   "region": "Nabeul",
+   "desc": "A hot red pepper paste with garlic and caraway, on every table."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The ‘awla",
+   "body": "In summer women prepare the year’s stores: hand-rolled couscous, dried peppers and tomato paste."
+  },
+  {
+   "title": "The chechia",
+   "body": "A red felted-wool cap handmade for centuries in the Souk ech-Chaouachine in Tunis."
+  },
+  {
+   "title": "The sefseri",
+   "body": "A white silk or cotton wrap worn by women in the old cities."
+  },
+  {
+   "title": "The mashmoum",
+   "body": "A tiny jasmine posy sold by young men in summer, worn behind the ear or given as a gift."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malouf",
+   "desc": "Tunisia’s Andalusian music, preserved by the Rachidia institute since the 1930s."
+  },
+  {
+   "name": "Mezoued",
+   "desc": "Folk music on the bagpipe and darbuka, played at weddings."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Olive oil",
+   "place": "Sfax and the Sahel",
+   "desc": "Millions of trees and Tunisian oil exported worldwide."
+  },
+  {
+   "name": "Harissa",
+   "place": "Nabeul",
+   "desc": "Recognised by UNESCO as Tunisian heritage and made at home every summer."
+  },
+  {
+   "name": "Pottery",
+   "place": "Nabeul",
+   "desc": "Dishes decorated in blue, green and yellow."
+  },
+  {
+   "name": "Deglet Nour dates",
+   "place": "Tozeur and Kebili",
+   "desc": "A translucent, honey-like date whose name means “finger of light”."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Tunisian is a Maghrebi dialect with Amazigh, French, Italian and Turkish words, and it often drops the first vowel: kitab becomes ktab."
+  ],
+  "variants": [
+   {
+    "name": "Tunis city",
+    "say": "شنوّة حوالك؟",
+    "lat": "shnowwa hwalek?",
+    "desc": "Keeps the qaf and uses many French words."
+   },
+   {
+    "name": "Countryside and south",
+    "say": "ڨال لي يجي",
+    "lat": "gaal li yji",
+    "desc": "Qaf is g as among Bedouin, and “yasser” means a lot."
+   }
+  ],
+  "funFact": "Instead of “thank you” Tunisians say “y‘ayshek”: may God give you long life.",
+  "words": [
+   {
+    "w": "شنوّة",
+    "lat": "shnowwa",
+    "m": "what",
+    "ex": "شنوّة تحب؟",
+    "tag": "daily"
+   },
+   {
+    "w": "توّا",
+    "lat": "tawwa",
+    "m": "now",
+    "ex": "توّا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "باهي",
+    "lat": "baahi",
+    "m": "good, okay",
+    "ex": "باهي برشا",
+    "tag": "daily"
+   },
+   {
+    "w": "برشا",
+    "lat": "barsha",
+    "m": "a lot",
+    "ex": "نحبّك برشا",
+    "tag": "daily"
+   },
+   {
+    "w": "يعيشك",
+    "lat": "y‘ayshek",
+    "m": "thank you",
+    "ex": "يعيشك خويا",
+    "tag": "daily"
+   },
+   {
+    "w": "نحب",
+    "lat": "nheb",
+    "m": "I want",
+    "ex": "نحب قهوة",
+    "tag": "tricky",
+    "note": "not “I love” but “I want”"
+   },
+   {
+    "w": "فيسع",
+    "lat": "fissa‘",
+    "m": "quickly",
+    "ex": "إيجا فيسع",
+    "tag": "daily"
+   },
+   {
+    "w": "بالحق",
+    "lat": "bil-haqq",
+    "m": "really?",
+    "ex": "بالحق؟ ما صدّقتش",
+    "tag": "daily"
+   },
+   {
+    "w": "شبيك",
+    "lat": "shbik",
+    "m": "what’s wrong with you?",
+    "ex": "شبيك ساكت؟",
+    "tag": "feelings"
+   },
+   {
+    "w": "لاباس",
+    "lat": "labaas",
+    "m": "fine",
+    "ex": "لاباس الحمد لله",
+    "tag": "daily"
+   },
+   {
+    "w": "زادة",
+    "lat": "zaada",
+    "m": "also",
+    "ex": "وأنا زادة",
+    "tag": "daily"
+   },
+   {
+    "w": "بنين",
+    "lat": "bnin",
+    "m": "delicious",
+    "ex": "الكسكسي بنين برشا",
+    "tag": "food"
+   },
+   {
+    "w": "دبّوزة",
+    "lat": "dabbouza",
+    "m": "bottle",
+    "ex": "دبّوزة ماء",
+    "tag": "home"
+   },
+   {
+    "w": "خويا",
+    "lat": "khouya",
+    "m": "my brother",
+    "ex": "يا خويا",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "عسلامة",
+    "sayLat": "‘aslema",
+    "reply": "عسلامة، أهلا",
+    "replyLat": "‘aslema, ahla",
+    "when": "greeting"
+   },
+   {
+    "say": "لاباس؟",
+    "sayLat": "labaas?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labaas, el-hamdulillah",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "يعيشك",
+    "sayLat": "y‘ayshek",
+    "reply": "يعيشك، بالسلامة",
+    "replyLat": "y‘ayshek, bis-salama",
+    "when": "thanks"
+   },
+   {
+    "say": "صحّة",
+    "sayLat": "sahha",
+    "reply": "يعطيك الصحّة",
+    "replyLat": "ya‘tik es-sahha",
+    "when": "after a bath, haircut or new clothes"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كيف الحوت، ياكل ويتشكّى",
+    "lat": "kif el-hout, yakel w-yetshakka",
+    "m": "like the fish, it eats and still complains"
+   },
+   {
+    "p": "شدّ مشومك لا يجيك ما أشوم منّو",
+    "lat": "shedd mashoumek la yjik ma ashwem minnou",
+    "m": "hold on to your bad lot lest a worse one come"
+   },
+   {
+    "p": "يا مزوّق من برّا آش حالك من داخل؟",
+    "lat": "ya mzawweq men barra ash halek men dakhel?",
+    "m": "you who are painted outside, how are you inside?"
+   },
+   {
+    "p": "كلمة الحق ما خلّات صاحب",
+    "lat": "kelmet el-haqq ma khallat saheb",
+    "m": "the word of truth leaves you no friends"
+   }
+  ]
+ }
+}

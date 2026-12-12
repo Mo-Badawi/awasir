@@ -1,1011 +1,996 @@
 {
-  "intro": [
-    "Palestine is small in size but great in presence, stretching between the Mediterranean Sea in the west and the Jordan River in the east. It is home to Al-Aqsa Mosque: the first qibla, the third of the mosques to which Muslims set out on journey after the Sacred Mosque in Makkah and the Prophet’s Mosque in Madinah, and the destination of the Prophet’s ﷺ Night Journey (al-Isra wal-Miraj).",
-    "In a small area it brings together a coastline, mountains, a valley and a desert: from Jaffa oranges by the sea, to the olives of the Nablus and Hebron hills, to the palms of Jericho in the Jordan Valley, to the Naqab desert in the south. Every region has its own dialect, dish and embroidered dress.",
-    "Millions of Palestinians live abroad, in Jordan, Lebanon, Syria, the Gulf, Europe and the Americas, and they carried their cuisine, embroidery, dialect and proverbs with them. A Palestinian home is recognised wherever it is by the smell of zaatar and olive oil."
-  ],
-  "facts": [
-    {
-      "k": "Capital",
-      "v": "Jerusalem (al-Quds)"
-    },
-    {
-      "k": "Language",
-      "v": "Arabic"
-    },
-    {
-      "k": "Palestinians worldwide",
-      "v": "Over 14 million (2023 estimates)"
-    },
-    {
-      "k": "National dish",
-      "v": "Musakhan"
-    },
-    {
-      "k": "Symbolic tree",
-      "v": "The olive"
-    },
-    {
-      "k": "Climate",
-      "v": "Mediterranean: dry summers, rainy winters"
-    },
-    {
-      "k": "Calling code",
-      "v": "+970"
-    },
-    {
-      "k": "Lowest point",
-      "v": "Dead Sea shore, about 430 m below sea level"
-    }
-  ],
-  "regions": [
-    {
-      "name": "Galilee",
-      "desc": "The green north: mountains, springs and the Sea of Galilee (Lake Tiberias). Its towns include Nazareth, Safed and Tiberias, and its villages are known for figs, olives and pomegranates."
-    },
-    {
-      "name": "The coast",
-      "desc": "Jaffa, Haifa, Akka (Acre) and Gaza: sea, fishing and orange groves. Old trading towns with a soft urban dialect."
-    },
-    {
-      "name": "Central highlands",
-      "desc": "Jerusalem, Ramallah, Nablus, Hebron and Bethlehem: white stone, vineyards and olive groves, and old covered markets."
-    },
-    {
-      "name": "Jordan Valley",
-      "desc": "Jericho and the valley: the warmest part of the land in winter, with palms, bananas and early vegetables."
-    },
-    {
-      "name": "The Naqab",
-      "desc": "The desert south and its city, Beersheba (Bir al-Saba): Bedouin life, tents and camels, Bedouin coffee and unforgettable generosity."
-    }
-  ],
-  "places": [
-    {
-      "name": "The Blessed Al-Aqsa Mosque",
-      "city": "Jerusalem",
-      "desc": "It includes the golden Dome of the Rock and the Qibli Mosque. Friday prayers and Taraweeh gather tens of thousands of worshippers."
-    },
-    {
-      "name": "The Old City of Jerusalem",
-      "city": "Jerusalem",
-      "desc": "Stone alleys inside an Ottoman wall with famous gates such as Damascus Gate and the Lions’ Gate. A UNESCO World Heritage Site."
-    },
-    {
-      "name": "The Ibrahimi Mosque",
-      "city": "Hebron",
-      "desc": "An ancient mosque holding the shrines of Prophet Ibrahim (Abraham), peace be upon him, and his family. The city takes its Arabic name from him: al-Khalil, “the Friend of the Most Merciful”."
-    },
-    {
-      "name": "Church of the Nativity",
-      "city": "Bethlehem",
-      "desc": "One of the oldest churches still standing, built over the place where Jesus (Isa), peace be upon him, is believed to have been born."
-    },
-    {
-      "name": "Jericho",
-      "city": "Jordan Valley",
-      "desc": "One of the oldest inhabited cities in history, home to Tell es-Sultan and the Umayyad Hisham’s Palace with its famous mosaics."
-    },
-    {
-      "name": "The Dead Sea",
-      "city": "Jordan Valley",
-      "desc": "The lowest place on land. Its water is so salty that you float without any effort."
-    },
-    {
-      "name": "Old Akka (Acre)",
-      "city": "Galilee",
-      "desc": "A coastal city whose sea wall withstood Napoleon’s siege, with the al-Jazzar Mosque and Khan al-Umdan. A UNESCO World Heritage Site."
-    },
-    {
-      "name": "Old Jaffa",
-      "city": "The coast",
-      "desc": "One of the oldest ports in the world, famous for shipping Jaffa oranges to Europe."
-    },
-    {
-      "name": "The Old City of Nablus",
-      "city": "Nablus",
-      "desc": "Lanes, old soap factories and Turkish baths, and the most famous shops of Nabulsi knafeh."
-    }
-  ],
-  "people": [
-    {
-      "name": "Imam al-Shafi’i",
-      "years": "150–204 AH",
-      "desc": "Imam, jurist and poet, born in Gaza. He wrote of missing it: “I truly long for the land of Gaza, even if my silence betrays me after parting.”",
-      "initial": "S"
-    },
-    {
-      "name": "Ibrahim Tuqan",
-      "years": "1905–1941",
-      "desc": "Poet from Nablus who wrote the anthem “Mawtini” (My Homeland), sung by Arabs everywhere."
-    },
-    {
-      "name": "Fadwa Tuqan",
-      "years": "1917–2003",
-      "desc": "Poet from Nablus and Ibrahim’s sister, known as “the poet of Palestine”. She wrote the memoir “A Mountainous Journey”."
-    },
-    {
-      "name": "Mahmoud Darwish",
-      "years": "1941–2008",
-      "desc": "Poet born in the village of al-Birwa in Galilee. Among his best-known poems is “To My Mother”: “I long for my mother’s bread, and my mother’s coffee…”."
-    },
-    {
-      "name": "Ghassan Kanafani",
-      "years": "1936–1972",
-      "desc": "Writer born in Akka. His novels include “Men in the Sun” and “Returning to Haifa”."
-    },
-    {
-      "name": "Edward Said",
-      "years": "1935–2003",
-      "desc": "Thinker and critic born in Jerusalem, author of “Orientalism”, which changed how universities look at images of the East."
-    },
-    {
-      "name": "Khalil al-Sakakini",
-      "years": "1878–1953",
-      "desc": "Jerusalem educator and writer, a pioneer of modern education whose reading books taught generations."
-    }
-  ],
-  "foodIntro": "A table with olive oil in almost every dish, taboon bread, and a generosity that sends guests home having eaten three times over.",
-  "food": [
-    {
-      "name": "Musakhan",
-      "region": "Central and northern villages",
-      "when": "The new oil season",
-      "desc": "The national dish: taboon bread soaked in olive oil, covered with plenty of onions cooked with sumac, and topped with roasted chicken. Eaten by hand, and made to celebrate the new olive oil."
-    },
-    {
-      "name": "Maqluba",
-      "region": "Everywhere",
-      "when": "Friday lunch",
-      "desc": "Rice with meat or chicken and fried aubergine or cauliflower, cooked in a pot that is flipped onto the tray in front of everyone. The flip is a ritual, with applause if it comes out in one piece."
-    },
-    {
-      "name": "Maftoul",
-      "region": "Everywhere",
-      "when": "Winter",
-      "desc": "Wheat pearls rolled by hand, steamed, and served with chicken broth, chickpeas, small onions and pumpkin."
-    },
-    {
-      "name": "Nabulsi knafeh",
-      "region": "Nablus",
-      "when": "Any time",
-      "desc": "A sweet of fine or coarse dough over white, salty Nabulsi cheese soaked to remove the salt, baked, soaked in syrup and topped with pistachios. Nablus is its undisputed capital."
-    },
-    {
-      "name": "Qidra Khalili",
-      "region": "Hebron",
-      "when": "Feasts and Fridays",
-      "desc": "Rice, meat, chickpeas and whole heads of garlic, slow-cooked in a copper or clay pot inside a taboon oven, then flipped and served."
-    },
-    {
-      "name": "Summaqiyya",
-      "region": "Gaza",
-      "when": "Eid al-Fitr",
-      "desc": "A Gaza dish of sumac, tahini, chard, meat and chickpeas, eaten cold with bread on the Eid table."
-    },
-    {
-      "name": "Zaatar and oil",
-      "region": "Every home",
-      "when": "Breakfast",
-      "desc": "Bread dipped in olive oil and then in zaatar mixed with sumac and sesame. People say zaatar sharpens the memory, so students eat it on exam mornings."
-    },
-    {
-      "name": "Friday breakfast",
-      "region": "Everywhere",
-      "when": "Friday morning",
-      "desc": "Hummus, ful and hot falafel from the nearby shop, with bread, onions, chillies and pickles, the whole family around the table."
-    },
-    {
-      "name": "Jerusalem ka’ak",
-      "region": "Jerusalem",
-      "when": "Breakfast",
-      "desc": "Long oval sesame bread bought from vendors in the Old City, eaten with eggs, falafel and zaatar."
-    },
-    {
-      "name": "Stuffed vine leaves and mahashi",
-      "region": "Everywhere",
-      "when": "Family gatherings",
-      "desc": "Vine leaves rolled around rice and meat, with stuffed courgettes and aubergines, layered in the pot over pieces of meat."
-    },
-    {
-      "name": "Ma’moul and Eid ka’ak",
-      "region": "Everywhere",
-      "when": "Eid",
-      "desc": "The women of the family gather before Eid to make them: filled with dates, walnuts or pistachios and pressed in wooden moulds. Their smell in the house means Eid is near."
-    },
-    {
-      "name": "Qatayef",
-      "region": "Everywhere",
-      "when": "Ramadan",
-      "desc": "Small pancakes filled with walnuts or cheese, fried or baked and soaked in syrup. You rarely see their sellers outside Ramadan."
-    },
-    {
-      "name": "Akkoub and khubeizeh",
-      "region": "Villages",
-      "when": "Spring",
-      "desc": "Wild plants families gather from the hills in spring: thorny akkoub is patiently cleaned and cooked with yoghurt or eggs, and khubeizeh (mallow) is cooked like spinach."
-    },
-    {
-      "name": "Tea with sage (maramiyya)",
-      "region": "Everywhere",
-      "when": "After meals",
-      "desc": "Tea with sage leaves added, giving it a truly Palestinian taste. Served after lunch, and to guests before they ask."
-    },
-    {
-      "name": "Qahwa sada",
-      "region": "Everywhere",
-      "when": "Hospitality and occasions",
-      "desc": "Bitter Arabic coffee with cardamom, poured in small amounts into tiny cups, with special etiquette at weddings, jaha visits and funerals."
-    }
-  ],
-  "traditions": [
-    {
-      "title": "The olive harvest",
-      "body": "In October and November the whole family goes out to the land: adults pick, children gather fallen olives, and lunch is eaten on the soil under the trees. Then the new oil goes to the press, and is celebrated with musakhan."
-    },
-    {
-      "title": "Al-Awneh (helping hands)",
-      "body": "A tradition of cooperation: when someone builds a house or the harvest comes, neighbours and relatives rush to help for free, and the host feeds them. It is still alive in the villages."
-    },
-    {
-      "title": "The jaha: asking for the bride",
-      "body": "The elders of the groom’s family visit the bride’s home. Bitter coffee is poured, but they do not drink until their leader states the request: “We have come seeking to become your relatives.” When the reply is “Drink your coffee”, the matter is settled."
-    },
-    {
-      "title": "Henna night and the sahra",
-      "body": "The night before the wedding, henna is drawn for the bride amid songs and ululation, while the men gather for the groom’s evening with sahja chanting and dabke, sometimes for several days in villages."
-    },
-    {
-      "title": "Zaffa and dabke",
-      "body": "The groom is sometimes carried on shoulders in the procession, and dabke circles form: a line of linked hands stamping the ground in one rhythm, led by the “lawweeh” waving a handkerchief."
-    },
-    {
-      "title": "The embroidered thob",
-      "body": "Every region has its own colours and patterns: the Ramallah thob with red on white, and the Bethlehem “royal” thob with gold and silver qasab threads. Women can tell which town a dress comes from. The art of Palestinian embroidery has been on UNESCO’s Intangible Cultural Heritage list since 2021."
-    },
-    {
-      "title": "The keffiyeh",
-      "body": "The black-and-white patterned hatta was the head cover of farmers and Bedouins against sun and cold, and became a symbol known around the world."
-    },
-    {
-      "title": "The folk tale (al-Hikaye)",
-      "body": "On winter nights the grandmother begins: “Kan ya ma kan…” (once upon a time), telling of the ghoula, Jbeineh and clever Hassan. The Palestinian Hikaye has been on UNESCO’s list since 2008."
-    },
-    {
-      "title": "Ramadan",
-      "body": "The musaharati walks with his drum before dawn, lanterns decorate the lanes, and qatayef are on every table. Breaking the fast in the courtyards of Al-Aqsa is every Palestinian’s wish."
-    },
-    {
-      "title": "Eid",
-      "body": "Eid ka’ak and ma’moul are baked days before, children wear new clothes, men visit relatives’ homes, and children collect Eidiyya money from every uncle."
-    },
-    {
-      "title": "A plate never goes back empty",
-      "body": "If your neighbour sends you a plate of food, never return it empty: fill it with something you cooked or a sweet. That is how plates travel between homes all through Ramadan."
-    },
-    {
-      "title": "The diwan and madafa",
-      "body": "Every large family has a diwan where its men meet on occasions and in mourning, where disputes are settled and guests are welcomed with coffee."
-    }
-  ],
-  "songs": [
-    {
-      "name": "Dhareef al-Tool",
-      "desc": "A song about a tall, handsome young man who leaves his village while the girls ask about him. One of the most famous wedding songs."
-    },
-    {
-      "name": "Jafra",
-      "desc": "“Jafra, ya hal-rab’…”: a love song whose verses are improvised; every folk poet has his own Jafra."
-    },
-    {
-      "name": "Ala Dal’ona",
-      "desc": "The first dabke song, sung at weddings and during the olive harvest, with endless verses."
-    },
-    {
-      "name": "Wein a Ramallah",
-      "desc": "A joyful folk song about the road to Ramallah, sung by young and old."
-    }
-  ],
-  "famousFor": [
-    {
-      "name": "Olive oil",
-      "place": "Central highlands and Galilee",
-      "desc": "Some villages have olive trees said to be thousands of years old, and each village’s oil has a taste its people recognise."
-    },
-    {
-      "name": "Jaffa oranges",
-      "place": "The coast",
-      "desc": "Large, sweet, thick-skinned oranges once exported to Europe; the name became a brand."
-    },
-    {
-      "name": "Hebron grapes",
-      "place": "Hebron",
-      "desc": "Hebron’s vineyards produce many grape varieties, made into dibs (grape molasses), raisins and malban."
-    },
-    {
-      "name": "Nabulsi soap",
-      "place": "Nablus",
-      "desc": "Olive oil soap made in old soap factories and stacked in towers inside them to dry."
-    },
-    {
-      "name": "Hebron glass and ceramics",
-      "place": "Hebron",
-      "desc": "Hand-blown glass in blues and greens, and blue-patterned ceramics, passed down in families for centuries."
-    },
-    {
-      "name": "Olive wood and mother-of-pearl",
-      "place": "Bethlehem",
-      "desc": "Prayer beads and crafts carved from olive wood, some inlaid with mother-of-pearl."
-    },
-    {
-      "name": "Village embroidery",
-      "place": "Everywhere",
-      "desc": "Tiny cross-stitches forming stars, cypresses and trees on dresses, cushions and shawls."
-    },
-    {
-      "name": "The keffiyeh",
-      "place": "Hebron",
-      "desc": "Hebron has the last traditional keffiyeh factory in Palestine, still running old looms."
-    },
-    {
-      "name": "Nabulsi cheese",
-      "place": "Nablus",
-      "desc": "A salty white cheese boiled with mahlab and mastic, the base of knafeh."
-    },
-    {
-      "name": "Jericho dates",
-      "place": "Jordan Valley",
-      "desc": "Jericho’s palms produce large, soft Medjool dates."
-    }
-  ],
-  "dialect": {
-    "intro": [
-      "The Palestinian dialect is one of the Levantine (Shami) dialects, so people from Jordan, Syria and Lebanon understand it easily. But it is not one dialect: just listen to how the letter qaf is pronounced and you’ll know where the speaker comes from.",
-      "Common features: “shu” for “what”, “biddi” for “I want”, “hassa” for “now”, and a “b-” before present-tense verbs: “bahki” (I speak), “bokel” (I eat), “bruuh” (I go)."
-    ],
-    "variants": [
-      {
-        "name": "Urban",
-        "say": "ألب",
-        "desc": "Qaf becomes a glottal stop: “qalb” (heart) becomes “alb”, and “qal” (he said) becomes “aal”. In Jerusalem, Jaffa, Akka and Nablus.",
-        "lat": "alb"
-      },
-      {
-        "name": "Rural (fellahi)",
-        "say": "كلب",
-        "desc": "Qaf becomes kaf, and kaf becomes “ch”: “qalb” becomes “kalb”, and “kifak” (how are you) becomes “chifak”. In the villages of the centre and Galilee.",
-        "lat": "kalb"
-      },
-      {
-        "name": "Bedouin",
-        "say": "گلب",
-        "desc": "Qaf becomes a hard “g”: “qalb” becomes “galb”. In the Naqab and among Bedouins.",
-        "lat": "galb"
-      }
-    ],
-    "funFact": "So you may hear the same word “qalb” (heart) said three ways in Palestine: alb, kalb and galb. And since “kalb” also means “dog” in Arabic, if a villager calls you “ya kalbi”, he is saying “my heart”, not insulting you!",
-    "words": [
-      {
-        "w": "زاكي",
-        "m": "delicious",
-        "ex": "تسلم إيدك، الأكل كتير زاكي",
-        "tag": "food",
-        "lat": "zaaki"
-      },
-      {
-        "w": "شو",
-        "m": "what",
-        "ex": "شو بدك تاكل؟",
-        "tag": "daily",
-        "lat": "shu"
-      },
-      {
-        "w": "بدّي",
-        "m": "I want",
-        "ex": "بدّي أروح ع البيت",
-        "tag": "daily",
-        "lat": "biddi"
-      },
-      {
-        "w": "هسّا",
-        "m": "now",
-        "ex": "هسّا جاي، استنّاني",
-        "tag": "daily",
-        "lat": "hassa",
-        "note": "Also said: halla’"
-      },
-      {
-        "w": "منيح",
-        "m": "good, fine",
-        "ex": "كيفك؟ منيح الحمد لله",
-        "tag": "daily",
-        "lat": "mnih"
-      },
-      {
-        "w": "كتير",
-        "m": "a lot, very",
-        "ex": "مبسوط كتير",
-        "tag": "daily",
-        "lat": "ktiir"
-      },
-      {
-        "w": "إشي",
-        "m": "thing",
-        "ex": "بدك إشي من الدكان؟",
-        "tag": "daily",
-        "lat": "ishi",
-        "note": "“wala ishi” means “nothing”"
-      },
-      {
-        "w": "قدّيش",
-        "m": "how much",
-        "ex": "قدّيش حقها؟",
-        "tag": "daily",
-        "lat": "addeish"
-      },
-      {
-        "w": "وين",
-        "m": "where",
-        "ex": "وين رايح؟",
-        "tag": "daily",
-        "lat": "wein"
-      },
-      {
-        "w": "ليش",
-        "m": "why",
-        "ex": "ليش زعلان؟",
-        "tag": "daily",
-        "lat": "leish"
-      },
-      {
-        "w": "هيك",
-        "m": "like this, so",
-        "ex": "مش هيك بنعملها",
-        "tag": "daily",
-        "lat": "heik"
-      },
-      {
-        "w": "بلّش",
-        "m": "he started",
-        "ex": "بلّش الدرس؟",
-        "tag": "daily",
-        "lat": "ballash"
-      },
-      {
-        "w": "عبين ما",
-        "m": "until, while (waiting)",
-        "ex": "استنى عبين ما أخلّص",
-        "tag": "daily",
-        "lat": "abein ma",
-        "note": "Also: labein ma, abal ma"
-      },
-      {
-        "w": "خلص",
-        "m": "it’s over, enough",
-        "ex": "خلص، فهمت عليك",
-        "tag": "daily",
-        "lat": "khalas"
-      },
-      {
-        "w": "دغري",
-        "m": "straight, directly",
-        "ex": "امشي دغري وبعدين يمين",
-        "tag": "daily",
-        "lat": "doghri",
-        "note": "From Turkish “doğru”"
-      },
-      {
-        "w": "بلكي",
-        "m": "maybe, perhaps",
-        "ex": "بلكي بيجي بكرا",
-        "tag": "daily",
-        "lat": "balki"
-      },
-      {
-        "w": "عنجد",
-        "m": "really? seriously",
-        "ex": "عنجد؟ ما صدقت!",
-        "tag": "daily",
-        "lat": "anjad",
-        "note": "From “an jidd”: in earnest"
-      },
-      {
-        "w": "منشان",
-        "m": "for (the sake of)",
-        "ex": "عملتها منشانك",
-        "tag": "daily",
-        "lat": "minshan"
-      },
-      {
-        "w": "مزبوط",
-        "m": "correct, exactly",
-        "ex": "كلامك مزبوط",
-        "tag": "daily",
-        "lat": "mazbout"
-      },
-      {
-        "w": "سيدي",
-        "m": "my grandfather",
-        "ex": "سيدي بحكيلنا قصص زمان",
-        "tag": "tricky",
-        "lat": "siidi",
-        "note": "In the Maghreb “sidi” means “sir”, a title of respect"
-      },
-      {
-        "w": "ستّي",
-        "m": "my grandmother",
-        "ex": "ستّي بتعمل أطيب مقلوبة",
-        "tag": "family",
-        "lat": "sitti"
-      },
-      {
-        "w": "يمّا ويابا",
-        "m": "mum and dad (when calling them)",
-        "ex": "يمّا، وين المفتاح؟",
-        "tag": "family",
-        "lat": "yamma w yaba"
-      },
-      {
-        "w": "زلمة",
-        "m": "man",
-        "ex": "هاد زلمة طيب",
-        "tag": "family",
-        "lat": "zalame",
-        "note": "“Ya zalame!” is also an exclamation"
-      },
-      {
-        "w": "ختيار",
-        "m": "old man",
-        "ex": "الختيار قاعد ع باب الدار",
-        "tag": "family",
-        "lat": "khityar",
-        "note": "Feminine: khityara"
-      },
-      {
-        "w": "حجّة",
-        "m": "respectful title for an older woman",
-        "ex": "تفضلي يا حجّة",
-        "tag": "family",
-        "lat": "hajje",
-        "note": "Said even if she hasn’t performed Hajj"
-      },
-      {
-        "w": "بِسّة",
-        "m": "cat",
-        "ex": "البسّة أكلت السمكة",
-        "tag": "tricky",
-        "lat": "bisse",
-        "note": "With a fatha, “bass” means “only”"
-      },
-      {
-        "w": "زهرة",
-        "m": "cauliflower",
-        "ex": "اليوم مقلوبة زهرة",
-        "tag": "tricky",
-        "lat": "zahra",
-        "note": "Not a flower!"
-      },
-      {
-        "w": "سكّر",
-        "m": "close (the door)",
-        "ex": "سكّر الباب وراك",
-        "tag": "tricky",
-        "lat": "sakker",
-        "note": "Sugar is also called “sukkar”"
-      },
-      {
-        "w": "بندورة",
-        "m": "tomato",
-        "ex": "سلطة بندورة وخيار",
-        "tag": "food",
-        "lat": "bandoora"
-      },
-      {
-        "w": "فقّوس",
-        "m": "a long kind of cucumber",
-        "ex": "فقّوس بلدي من الأرض",
-        "tag": "food",
-        "lat": "faqqous"
-      },
-      {
-        "w": "صحن",
-        "m": "plate",
-        "ex": "جيب صحن ثاني للضيف",
-        "tag": "home",
-        "lat": "sahn"
-      },
-      {
-        "w": "طنجرة",
-        "m": "cooking pot",
-        "ex": "الطنجرة ع النار",
-        "tag": "home",
-        "lat": "tanjara"
-      },
-      {
-        "w": "كبّاية",
-        "m": "glass, cup",
-        "ex": "كبّاية مي لو سمحت",
-        "tag": "home",
-        "lat": "kubbaye"
-      },
-      {
-        "w": "بزبوز",
-        "m": "water tap",
-        "ex": "سكّر البزبوز",
-        "tag": "home",
-        "lat": "bazbouz"
-      },
-      {
-        "w": "شبّاك",
-        "m": "window",
-        "ex": "افتح الشبّاك شوي",
-        "tag": "home",
-        "lat": "shubbak"
-      },
-      {
-        "w": "تخت",
-        "m": "bed",
-        "ex": "رتّب تختك",
-        "tag": "home",
-        "lat": "takht"
-      },
-      {
-        "w": "كندرة",
-        "m": "shoe",
-        "ex": "اشلح كندرتك ع الباب",
-        "tag": "home",
-        "lat": "kundara"
-      },
-      {
-        "w": "جزدان",
-        "m": "wallet",
-        "ex": "نسيت جزداني بالسيارة",
-        "tag": "home",
-        "lat": "jizdan"
-      },
-      {
-        "w": "شنتة",
-        "m": "bag",
-        "ex": "حطّ الكتب بالشنتة",
-        "tag": "home",
-        "lat": "shante"
-      },
-      {
-        "w": "شوب",
-        "m": "very hot weather",
-        "ex": "اليوم شوب كتير",
-        "tag": "daily",
-        "lat": "shoob"
-      },
-      {
-        "w": "شلبي",
-        "m": "smart, handsome",
-        "ex": "شو هالشلبي اليوم!",
-        "tag": "feelings",
-        "lat": "shalabi"
-      },
-      {
-        "w": "مبسوط",
-        "m": "happy, pleased",
-        "ex": "أنا مبسوط إنك إجيت",
-        "tag": "feelings",
-        "lat": "mabsout"
-      },
-      {
-        "w": "زعلان",
-        "m": "sad or upset",
-        "ex": "ليش زعلان مني؟",
-        "tag": "feelings",
-        "lat": "zaalan"
-      },
-      {
-        "w": "طقّ حنك",
-        "m": "idle chatter",
-        "ex": "خلّينا من طقّ الحنك",
-        "tag": "feelings",
-        "lat": "ta’ hanak"
-      },
-      {
-        "w": "دشّر",
-        "m": "leave (it)",
-        "ex": "دشّرني بحالي",
-        "tag": "daily",
-        "lat": "dashshir"
-      },
-      {
-        "w": "يخزي العين",
-        "m": "a compliment that wards off envy, like “mashallah”",
-        "ex": "يخزي العين، ابنك كبر",
-        "tag": "feelings",
-        "lat": "yikhzi el-ein"
-      }
-    ],
-    "phrases": [
-      {
-        "say": "مرحبا",
-        "reply": "مرحبتين، أهلين",
-        "when": "A normal greeting at any time",
-        "sayLat": "marhaba",
-        "replyLat": "marhabtein, ahlein"
-      },
-      {
-        "say": "صباح الخير",
-        "reply": "صباح النور، صباح الفل",
-        "when": "In the morning",
-        "sayLat": "sabah el-kheir",
-        "replyLat": "sabah en-nour, sabah el-full"
-      },
-      {
-        "say": "يعطيك العافية",
-        "reply": "الله يعافيك",
-        "when": "To someone working or tired from something",
-        "sayLat": "yaatiik el-aafye",
-        "replyLat": "allah yaafiik"
-      },
-      {
-        "say": "صحتين",
-        "reply": "على قلبك",
-        "when": "To someone who has just finished eating",
-        "sayLat": "sahtein",
-        "replyLat": "ala albak"
-      },
-      {
-        "say": "دايمة",
-        "reply": "دايم الله",
-        "when": "Said by a guest after the meal: may your table always be full",
-        "sayLat": "dayme",
-        "replyLat": "dayem allah"
-      },
-      {
-        "say": "الله يسلّم إيديكي",
-        "reply": "وإيديكي، بالهنا",
-        "when": "Thanking the person who cooked",
-        "sayLat": "allah ysallem ideiki",
-        "replyLat": "w ideiki, bil-hana"
-      },
-      {
-        "say": "نعيمًا",
-        "reply": "الله ينعم عليك",
-        "when": "To someone after a shower or a haircut",
-        "sayLat": "naiiman",
-        "replyLat": "allah yinaam aleik"
-      },
-      {
-        "say": "مبروك",
-        "reply": "الله يبارك فيك، عقبالك",
-        "when": "At happy occasions and success",
-        "sayLat": "mabrouk",
-        "replyLat": "allah ybarek fiik, uqbalak"
-      },
-      {
-        "say": "تفضّل",
-        "reply": "الله يزيد فضلك",
-        "when": "When someone invites you in or offers you food",
-        "sayLat": "tfaddal",
-        "replyLat": "allah yzid fadlak"
-      },
-      {
-        "say": "بدّي منك خدمة",
-        "reply": "ع راسي",
-        "when": "When someone asks you a favour: “on my head”, gladly",
-        "sayLat": "biddi minnak khidme",
-        "replyLat": "ala raasi"
-      }
-    ],
-    "proverbs": [
-      {
-        "p": "الجار قبل الدار",
-        "m": "Literally: “the neighbour before the house”. Choose your neighbour before you choose your home.",
-        "lat": "el-jaar abl ed-daar"
-      },
-      {
-        "p": "إيد لحالها ما بتسقّف",
-        "m": "Literally: “one hand alone can’t clap”. Nothing succeeds without cooperation.",
-        "lat": "iid la-haalha ma bitsaqqif"
-      },
-      {
-        "p": "الزيت عمود البيت",
-        "m": "Literally: “oil is the pillar of the house”. A home with olive oil never goes hungry.",
-        "lat": "ez-zeit amoud el-beit"
-      },
-      {
-        "p": "اللي ما بيعرف الصقر بيشويه",
-        "m": "Literally: “whoever doesn’t know the falcon grills it”. Those who don’t know a thing’s value waste it.",
-        "lat": "illi ma byaaref es-saqr byishwiih"
-      },
-      {
-        "p": "على قدّ لحافك مدّ إجريك",
-        "m": "Literally: “stretch your legs as far as your blanket”. Spend within your means.",
-        "lat": "ala add lhaafak midd ijreik"
-      },
-      {
-        "p": "بكرا بيذوب التلج وبيبان المرج",
-        "m": "Literally: “tomorrow the snow melts and the meadow appears”. The truth comes out with time.",
-        "lat": "bukra bidoub et-talj w bibaan el-marj"
-      },
-      {
-        "p": "اسأل مجرّب ولا تسأل حكيم",
-        "m": "Literally: “ask someone experienced, not someone wise”. Experience beats theory.",
-        "lat": "isal mjarrib wala tisal hakiim"
-      },
-      {
-        "p": "القرد بعين أمه غزال",
-        "m": "Literally: “in his mother’s eyes, the monkey is a gazelle”. Every mother thinks her child is the most beautiful.",
-        "lat": "el-ird b-ein immo ghazaal"
-      },
-      {
-        "p": "اللي بيدري بيدري، واللي ما بيدري بيقول كف عدس",
-        "m": "Literally: “those who know, know; those who don’t say it was a handful of lentils”. People judge by appearances without knowing the whole story.",
-        "lat": "illi bidri bidri, w illi ma bidri biqoul kaff adas"
-      },
-      {
-        "p": "قيراط حظ ولا فدّان شطارة",
-        "m": "Literally: “a carat of luck rather than an acre of skill”. A little luck can beat a lot of skill.",
-        "lat": "qiraat hazz wala faddan shaatra"
-      },
-      {
-        "p": "كل ديك على مزبلته صيّاح",
-        "m": "Literally: “every rooster crows on its own dunghill”. Everyone is brave at home.",
-        "lat": "kull diik ala mazbalto sayyaah"
-      },
-      {
-        "p": "يا رايح كثّر ملايح",
-        "m": "Literally: “you who are leaving, do many kind deeds”. Leave well, so you are remembered well.",
-        "lat": "ya raayeh kaththir mlaayeh"
-      }
-    ]
+ "tagline": "Land of olives and oranges, and the destination of the Prophet’s ﷺ Night Journey",
+ "intro": [
+  "Palestine is small in size but great in presence, stretching between the Mediterranean Sea in the west and the Jordan River in the east. It is home to Al-Aqsa Mosque: the first qibla, the third of the mosques to which Muslims set out on journey after the Sacred Mosque in Makkah and the Prophet’s Mosque in Madinah, and the destination of the Prophet’s ﷺ Night Journey (al-Isra wal-Miraj).",
+  "In a small area it brings together a coastline, mountains, a valley and a desert: from Jaffa oranges by the sea, to the olives of the Nablus and Hebron hills, to the palms of Jericho in the Jordan Valley, to the Naqab desert in the south. Every region has its own dialect, dish and embroidered dress.",
+  "Millions of Palestinians live abroad, in Jordan, Lebanon, Syria, the Gulf, Europe and the Americas, and they carried their cuisine, embroidery, dialect and proverbs with them. A Palestinian home is recognised wherever it is by the smell of zaatar and olive oil."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Musakhan"
   },
-  "lessons": [
-    {
-      "title": "Speak like a Palestinian in five minutes",
-      "minutes": 5,
-      "summary": "Five small rules that make your sentence sound Palestinian instantly.",
-      "body": [
-        "You don’t need to memorise a dictionary. These five rules are enough to start:",
-        {
-          "h": "1. Short questions",
-          "p": [
-            "What → shu. Where → wein. Why → leish. How much → addeish. When → imta.",
-            "“Shu ismak? Wein saakin?” (What’s your name? Where do you live?)"
-          ]
-        },
-        {
-          "h": "2. Wanting and time",
-          "p": [
-            "I want → biddi, you want → biddak. Now → hassa. Tomorrow → bukra. Yesterday → imbaareh.",
-            "“Biddi aruuh hassa, w bukra bashuufak” (I want to go now, see you tomorrow)"
-          ]
-        },
-        {
-          "h": "3. A “b-” before the verb",
-          "p": [
-            "Present-tense verbs take a “b-”: I speak → bahki, you eat → btokel, he goes → biruuh.",
-            "“Bahki ma’ sitti kull yom” (I talk with my grandmother every day)"
-          ]
-        },
-        {
-          "h": "4. Saying no",
-          "p": [
-            "“Ma” before a verb: ma ba’ref (I don’t know), ma biddi (I don’t want). “Mish” before a noun or adjective: mish zaaki (not tasty), mish hoon (not here)."
-          ]
-        },
-        {
-          "h": "5. Polite replies",
-          "p": [
-            "Learn just three: ya’tiik el-afye → allah ya’fiik. Sahtein → ala albak. Dayme → dayem allah. They will win you the heart of any Palestinian home."
-          ]
-        },
-        {
-          "h": "Try it now",
-          "p": [
-            "“Shu biddak tokel hassa?” — “Biddi musakhan, wallah zaaki!” (What do you want to eat now? — Musakhan, it’s delicious!)"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "The language of the thob: what do the stitches say?",
-      "minutes": 4,
-      "summary": "How to tell a woman’s town from her dress, and why UNESCO listed it.",
-      "body": [
-        "The embroidered Palestinian dress (thob) is not just clothing but an identity card. A woman would embroider her own thob by hand for months, choosing its colours and patterns in the style of her town.",
-        {
-          "h": "The cross-stitch",
-          "p": [
-            "The best-known stitch is the cross-stitch: two threads crossing like an X. Thousands of them come together to make a star, a cypress tree or a leaf."
-          ]
-        },
-        {
-          "h": "Every town has its colour",
-          "p": [
-            "The Ramallah thob: white linen with dense red embroidery.",
-            "The Bethlehem “royal” thob: dark fabric with gold and silver qasab threads couched onto it in curved patterns.",
-            "Hebron, Gaza and Beersheba have other colours and patterns that grandmothers recognise at first glance."
-          ]
-        },
-        {
-          "h": "The qabbeh",
-          "p": [
-            "The embroidered panel on the chest of the dress is called the “qabbeh”. It is the richest part of the embroidery, and was sometimes moved from an old dress to a new one."
-          ]
-        },
-        {
-          "h": "On the UNESCO list",
-          "p": [
-            "In 2021, “The art of embroidery in Palestine, practices, skills, knowledge and rituals” was inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity."
-          ]
-        },
-        {
-          "h": "A question for the group",
-          "p": [
-            "Does your country have a traditional dress that shows where its wearer comes from? Take a photo and share it in “A photo from my country”."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "The olive season: a festival with no fixed date",
-      "minutes": 3,
-      "summary": "Why Palestinians drop everything in autumn and head to the land.",
-      "body": [
-        "In autumn, usually after the first rain, the harvest begins. Some village schools give pupils days off to help their families, and everyone is out on the land from dawn.",
-        {
-          "h": "How does the harvest go?",
-          "p": [
-            "Sheets are spread under the tree, the olives are picked by hand or gently knocked down with sticks, then cleaned of leaves and packed into sacks."
-          ]
-        },
-        {
-          "h": "Al-Awneh",
-          "p": [
-            "Whoever finishes their own land helps their neighbour, and lunch is on the ground under the trees: bread, oil, zaatar, tomatoes and tea brewed over firewood."
-          ]
-        },
-        {
-          "h": "The press",
-          "p": [
-            "The sacks go to the olive press, where the owner waits for the first stream of green oil. Hot taboon bread is dipped in it, and musakhan is cooked to celebrate."
-          ]
-        },
-        {
-          "h": "A proverb that says it all",
-          "p": [
-            "“Ez-zeit amoud el-beit” (oil is the pillar of the house): a home with a jar of oil need not fear hunger."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Qahwa sada and its etiquette",
-      "minutes": 3,
-      "summary": "When to shake your cup, and why jaha guests don’t drink their coffee straight away.",
-      "body": [
-        "Qahwa sada is bitter Arabic coffee with cardamom, served at weddings, jaha visits and funerals, and in family diwans.",
-        {
-          "h": "How is it poured?",
-          "p": [
-            "The host holds the dallah (coffee pot) in the left hand and the cups in the right, pours a little into the bottom of the cup, and starts with the eldest or with whoever sits on his right."
-          ]
-        },
-        {
-          "h": "How do you say “enough”?",
-          "p": [
-            "The host keeps refilling your cup every time you empty it, until you shake it gently from side to side before handing it back. That means: enough for me, thank you."
-          ]
-        },
-        {
-          "h": "Coffee at the jaha",
-          "p": [
-            "When asking for a bride or making peace, coffee is poured for the guests, who place the cups in front of them without drinking until their leader states the request. When the hosts say “Drink your coffee”, the request is granted."
-          ]
-        },
-        {
-          "h": "A question for the group",
-          "p": [
-            "How is coffee or tea served to guests in your country? Is there a sign that means “enough”?"
-          ]
-        }
-      ]
-    }
+  {
+   "k": "Symbolic tree",
+   "v": "The olive"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean: dry summers, rainy winters"
+  },
+  {
+   "k": "Lowest point",
+   "v": "Dead Sea shore, about 430 m below sea level"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Galilee",
+   "desc": "The green north: mountains, springs and the Sea of Galilee (Lake Tiberias). Its towns include Nazareth, Safed and Tiberias, and its villages are known for figs, olives and pomegranates."
+  },
+  {
+   "name": "The coast",
+   "desc": "Jaffa, Haifa, Akka (Acre) and Gaza: sea, fishing and orange groves. Old trading towns with a soft urban dialect."
+  },
+  {
+   "name": "Central highlands",
+   "desc": "Jerusalem, Ramallah, Nablus, Hebron and Bethlehem: white stone, vineyards and olive groves, and old covered markets."
+  },
+  {
+   "name": "Jordan Valley",
+   "desc": "Jericho and the valley: the warmest part of the land in winter, with palms, bananas and early vegetables."
+  },
+  {
+   "name": "The Naqab",
+   "desc": "The desert south and its city, Beersheba (Bir al-Saba): Bedouin life, tents and camels, Bedouin coffee and unforgettable generosity."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Blessed Al-Aqsa Mosque",
+   "city": "Jerusalem",
+   "desc": "It includes the golden Dome of the Rock and the Qibli Mosque. Friday prayers and Taraweeh gather tens of thousands of worshippers."
+  },
+  {
+   "name": "The Old City of Jerusalem",
+   "city": "Jerusalem",
+   "desc": "Stone alleys inside an Ottoman wall with famous gates such as Damascus Gate and the Lions’ Gate. A UNESCO World Heritage Site."
+  },
+  {
+   "name": "The Ibrahimi Mosque",
+   "city": "Hebron",
+   "desc": "An ancient mosque holding the shrines of Prophet Ibrahim (Abraham), peace be upon him, and his family. The city takes its Arabic name from him: al-Khalil, “the Friend of the Most Merciful”."
+  },
+  {
+   "name": "Church of the Nativity",
+   "city": "Bethlehem",
+   "desc": "One of the oldest churches still standing, built over the place where Jesus (Isa), peace be upon him, is believed to have been born."
+  },
+  {
+   "name": "Jericho",
+   "city": "Jordan Valley",
+   "desc": "One of the oldest inhabited cities in history, home to Tell es-Sultan and the Umayyad Hisham’s Palace with its famous mosaics."
+  },
+  {
+   "name": "The Dead Sea",
+   "city": "Jordan Valley",
+   "desc": "The lowest place on land. Its water is so salty that you float without any effort."
+  },
+  {
+   "name": "Old Akka (Acre)",
+   "city": "Galilee",
+   "desc": "A coastal city whose sea wall withstood Napoleon’s siege, with the al-Jazzar Mosque and Khan al-Umdan. A UNESCO World Heritage Site."
+  },
+  {
+   "name": "Old Jaffa",
+   "city": "The coast",
+   "desc": "One of the oldest ports in the world, famous for shipping Jaffa oranges to Europe."
+  },
+  {
+   "name": "The Old City of Nablus",
+   "city": "Nablus",
+   "desc": "Lanes, old soap factories and Turkish baths, and the most famous shops of Nabulsi knafeh."
+  }
+ ],
+ "people": [
+  {
+   "name": "Imam al-Shafi’i",
+   "years": "150–204 AH",
+   "desc": "Imam, jurist and poet, born in Gaza. He wrote of missing it: “I truly long for the land of Gaza, even if my silence betrays me after parting.”",
+   "initial": "S"
+  },
+  {
+   "name": "Ibrahim Tuqan",
+   "years": "1905–1941",
+   "desc": "Poet from Nablus who wrote the anthem “Mawtini” (My Homeland), sung by Arabs everywhere."
+  },
+  {
+   "name": "Fadwa Tuqan",
+   "years": "1917–2003",
+   "desc": "Poet from Nablus and Ibrahim’s sister, known as “the poet of Palestine”. She wrote the memoir “A Mountainous Journey”."
+  },
+  {
+   "name": "Mahmoud Darwish",
+   "years": "1941–2008",
+   "desc": "Poet born in the village of al-Birwa in Galilee. Among his best-known poems is “To My Mother”: “I long for my mother’s bread, and my mother’s coffee…”."
+  },
+  {
+   "name": "Ghassan Kanafani",
+   "years": "1936–1972",
+   "desc": "Writer born in Akka. His novels include “Men in the Sun” and “Returning to Haifa”."
+  },
+  {
+   "name": "Edward Said",
+   "years": "1935–2003",
+   "desc": "Thinker and critic born in Jerusalem, author of “Orientalism”, which changed how universities look at images of the East."
+  },
+  {
+   "name": "Khalil al-Sakakini",
+   "years": "1878–1953",
+   "desc": "Jerusalem educator and writer, a pioneer of modern education whose reading books taught generations."
+  }
+ ],
+ "foodIntro": "A table with olive oil in almost every dish, taboon bread, and a generosity that sends guests home having eaten three times over.",
+ "food": [
+  {
+   "name": "Musakhan",
+   "region": "Central and northern villages",
+   "when": "The new oil season",
+   "desc": "The national dish: taboon bread soaked in olive oil, covered with plenty of onions cooked with sumac, and topped with roasted chicken. Eaten by hand, and made to celebrate the new olive oil."
+  },
+  {
+   "name": "Maqluba",
+   "region": "Everywhere",
+   "when": "Friday lunch",
+   "desc": "Rice with meat or chicken and fried aubergine or cauliflower, cooked in a pot that is flipped onto the tray in front of everyone. The flip is a ritual, with applause if it comes out in one piece."
+  },
+  {
+   "name": "Maftoul",
+   "region": "Everywhere",
+   "when": "Winter",
+   "desc": "Wheat pearls rolled by hand, steamed, and served with chicken broth, chickpeas, small onions and pumpkin."
+  },
+  {
+   "name": "Nabulsi knafeh",
+   "region": "Nablus",
+   "when": "Any time",
+   "desc": "A sweet of fine or coarse dough over white, salty Nabulsi cheese soaked to remove the salt, baked, soaked in syrup and topped with pistachios. Nablus is its undisputed capital."
+  },
+  {
+   "name": "Qidra Khalili",
+   "region": "Hebron",
+   "when": "Feasts and Fridays",
+   "desc": "Rice, meat, chickpeas and whole heads of garlic, slow-cooked in a copper or clay pot inside a taboon oven, then flipped and served."
+  },
+  {
+   "name": "Summaqiyya",
+   "region": "Gaza",
+   "when": "Eid al-Fitr",
+   "desc": "A Gaza dish of sumac, tahini, chard, meat and chickpeas, eaten cold with bread on the Eid table."
+  },
+  {
+   "name": "Zaatar and oil",
+   "region": "Every home",
+   "when": "Breakfast",
+   "desc": "Bread dipped in olive oil and then in zaatar mixed with sumac and sesame. People say zaatar sharpens the memory, so students eat it on exam mornings."
+  },
+  {
+   "name": "Friday breakfast",
+   "region": "Everywhere",
+   "when": "Friday morning",
+   "desc": "Hummus, ful and hot falafel from the nearby shop, with bread, onions, chillies and pickles, the whole family around the table."
+  },
+  {
+   "name": "Jerusalem ka’ak",
+   "region": "Jerusalem",
+   "when": "Breakfast",
+   "desc": "Long oval sesame bread bought from vendors in the Old City, eaten with eggs, falafel and zaatar."
+  },
+  {
+   "name": "Stuffed vine leaves and mahashi",
+   "region": "Everywhere",
+   "when": "Family gatherings",
+   "desc": "Vine leaves rolled around rice and meat, with stuffed courgettes and aubergines, layered in the pot over pieces of meat."
+  },
+  {
+   "name": "Ma’moul and Eid ka’ak",
+   "region": "Everywhere",
+   "when": "Eid",
+   "desc": "The women of the family gather before Eid to make them: filled with dates, walnuts or pistachios and pressed in wooden moulds. Their smell in the house means Eid is near."
+  },
+  {
+   "name": "Qatayef",
+   "region": "Everywhere",
+   "when": "Ramadan",
+   "desc": "Small pancakes filled with walnuts or cheese, fried or baked and soaked in syrup. You rarely see their sellers outside Ramadan."
+  },
+  {
+   "name": "Akkoub and khubeizeh",
+   "region": "Villages",
+   "when": "Spring",
+   "desc": "Wild plants families gather from the hills in spring: thorny akkoub is patiently cleaned and cooked with yoghurt or eggs, and khubeizeh (mallow) is cooked like spinach."
+  },
+  {
+   "name": "Tea with sage (maramiyya)",
+   "region": "Everywhere",
+   "when": "After meals",
+   "desc": "Tea with sage leaves added, giving it a truly Palestinian taste. Served after lunch, and to guests before they ask."
+  },
+  {
+   "name": "Qahwa sada",
+   "region": "Everywhere",
+   "when": "Hospitality and occasions",
+   "desc": "Bitter Arabic coffee with cardamom, poured in small amounts into tiny cups, with special etiquette at weddings, jaha visits and funerals."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The olive harvest",
+   "body": "In October and November the whole family goes out to the land: adults pick, children gather fallen olives, and lunch is eaten on the soil under the trees. Then the new oil goes to the press, and is celebrated with musakhan."
+  },
+  {
+   "title": "Al-Awneh (helping hands)",
+   "body": "A tradition of cooperation: when someone builds a house or the harvest comes, neighbours and relatives rush to help for free, and the host feeds them. It is still alive in the villages."
+  },
+  {
+   "title": "The jaha: asking for the bride",
+   "body": "The elders of the groom’s family visit the bride’s home. Bitter coffee is poured, but they do not drink until their leader states the request: “We have come seeking to become your relatives.” When the reply is “Drink your coffee”, the matter is settled."
+  },
+  {
+   "title": "Henna night and the sahra",
+   "body": "The night before the wedding, henna is drawn for the bride amid songs and ululation, while the men gather for the groom’s evening with sahja chanting and dabke, sometimes for several days in villages."
+  },
+  {
+   "title": "Zaffa and dabke",
+   "body": "The groom is sometimes carried on shoulders in the procession, and dabke circles form: a line of linked hands stamping the ground in one rhythm, led by the “lawweeh” waving a handkerchief."
+  },
+  {
+   "title": "The embroidered thob",
+   "body": "Every region has its own colours and patterns: the Ramallah thob with red on white, and the Bethlehem “royal” thob with gold and silver qasab threads. Women can tell which town a dress comes from. The art of Palestinian embroidery has been on UNESCO’s Intangible Cultural Heritage list since 2021."
+  },
+  {
+   "title": "The keffiyeh",
+   "body": "The black-and-white patterned hatta was the head cover of farmers and Bedouins against sun and cold, and became a symbol known around the world."
+  },
+  {
+   "title": "The folk tale (al-Hikaye)",
+   "body": "On winter nights the grandmother begins: “Kan ya ma kan…” (once upon a time), telling of the ghoula, Jbeineh and clever Hassan. The Palestinian Hikaye has been on UNESCO’s list since 2008."
+  },
+  {
+   "title": "Ramadan",
+   "body": "The musaharati walks with his drum before dawn, lanterns decorate the lanes, and qatayef are on every table. Breaking the fast in the courtyards of Al-Aqsa is every Palestinian’s wish."
+  },
+  {
+   "title": "Eid",
+   "body": "Eid ka’ak and ma’moul are baked days before, children wear new clothes, men visit relatives’ homes, and children collect Eidiyya money from every uncle."
+  },
+  {
+   "title": "A plate never goes back empty",
+   "body": "If your neighbour sends you a plate of food, never return it empty: fill it with something you cooked or a sweet. That is how plates travel between homes all through Ramadan."
+  },
+  {
+   "title": "The diwan and madafa",
+   "body": "Every large family has a diwan where its men meet on occasions and in mourning, where disputes are settled and guests are welcomed with coffee."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Dhareef al-Tool",
+   "desc": "A song about a tall, handsome young man who leaves his village while the girls ask about him. One of the most famous wedding songs."
+  },
+  {
+   "name": "Jafra",
+   "desc": "“Jafra, ya hal-rab’…”: a love song whose verses are improvised; every folk poet has his own Jafra."
+  },
+  {
+   "name": "Ala Dal’ona",
+   "desc": "The first dabke song, sung at weddings and during the olive harvest, with endless verses."
+  },
+  {
+   "name": "Wein a Ramallah",
+   "desc": "A joyful folk song about the road to Ramallah, sung by young and old."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Olive oil",
+   "place": "Central highlands and Galilee",
+   "desc": "Some villages have olive trees said to be thousands of years old, and each village’s oil has a taste its people recognise."
+  },
+  {
+   "name": "Jaffa oranges",
+   "place": "The coast",
+   "desc": "Large, sweet, thick-skinned oranges once exported to Europe; the name became a brand."
+  },
+  {
+   "name": "Hebron grapes",
+   "place": "Hebron",
+   "desc": "Hebron’s vineyards produce many grape varieties, made into dibs (grape molasses), raisins and malban."
+  },
+  {
+   "name": "Nabulsi soap",
+   "place": "Nablus",
+   "desc": "Olive oil soap made in old soap factories and stacked in towers inside them to dry."
+  },
+  {
+   "name": "Hebron glass and ceramics",
+   "place": "Hebron",
+   "desc": "Hand-blown glass in blues and greens, and blue-patterned ceramics, passed down in families for centuries."
+  },
+  {
+   "name": "Olive wood and mother-of-pearl",
+   "place": "Bethlehem",
+   "desc": "Prayer beads and crafts carved from olive wood, some inlaid with mother-of-pearl."
+  },
+  {
+   "name": "Village embroidery",
+   "place": "Everywhere",
+   "desc": "Tiny cross-stitches forming stars, cypresses and trees on dresses, cushions and shawls."
+  },
+  {
+   "name": "The keffiyeh",
+   "place": "Hebron",
+   "desc": "Hebron has the last traditional keffiyeh factory in Palestine, still running old looms."
+  },
+  {
+   "name": "Nabulsi cheese",
+   "place": "Nablus",
+   "desc": "A salty white cheese boiled with mahlab and mastic, the base of knafeh."
+  },
+  {
+   "name": "Jericho dates",
+   "place": "Jordan Valley",
+   "desc": "Jericho’s palms produce large, soft Medjool dates."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "The Palestinian dialect is one of the Levantine (Shami) dialects, so people from Jordan, Syria and Lebanon understand it easily. But it is not one dialect: just listen to how the letter qaf is pronounced and you’ll know where the speaker comes from.",
+   "Common features: “shu” for “what”, “biddi” for “I want”, “hassa” for “now”, and a “b-” before present-tense verbs: “bahki” (I speak), “bokel” (I eat), “bruuh” (I go)."
+  ],
+  "variants": [
+   {
+    "name": "Urban",
+    "say": "ألب",
+    "desc": "Qaf becomes a glottal stop: “qalb” (heart) becomes “alb”, and “qal” (he said) becomes “aal”. In Jerusalem, Jaffa, Akka and Nablus.",
+    "lat": "alb"
+   },
+   {
+    "name": "Rural (fellahi)",
+    "say": "كلب",
+    "desc": "Qaf becomes kaf, and kaf becomes “ch”: “qalb” becomes “kalb”, and “kifak” (how are you) becomes “chifak”. In the villages of the centre and Galilee.",
+    "lat": "kalb"
+   },
+   {
+    "name": "Bedouin",
+    "say": "گلب",
+    "desc": "Qaf becomes a hard “g”: “qalb” becomes “galb”. In the Naqab and among Bedouins.",
+    "lat": "galb"
+   }
+  ],
+  "funFact": "So you may hear the same word “qalb” (heart) said three ways in Palestine: alb, kalb and galb. And since “kalb” also means “dog” in Arabic, if a villager calls you “ya kalbi”, he is saying “my heart”, not insulting you!",
+  "words": [
+   {
+    "w": "زاكي",
+    "m": "delicious",
+    "ex": "تسلم إيدك، الأكل كتير زاكي",
+    "tag": "food",
+    "lat": "zaaki"
+   },
+   {
+    "w": "شو",
+    "m": "what",
+    "ex": "شو بدك تاكل؟",
+    "tag": "daily",
+    "lat": "shu"
+   },
+   {
+    "w": "بدّي",
+    "m": "I want",
+    "ex": "بدّي أروح ع البيت",
+    "tag": "daily",
+    "lat": "biddi"
+   },
+   {
+    "w": "هسّا",
+    "m": "now",
+    "ex": "هسّا جاي، استنّاني",
+    "tag": "daily",
+    "lat": "hassa",
+    "note": "Also said: halla’"
+   },
+   {
+    "w": "منيح",
+    "m": "good, fine",
+    "ex": "كيفك؟ منيح الحمد لله",
+    "tag": "daily",
+    "lat": "mnih"
+   },
+   {
+    "w": "كتير",
+    "m": "a lot, very",
+    "ex": "مبسوط كتير",
+    "tag": "daily",
+    "lat": "ktiir"
+   },
+   {
+    "w": "إشي",
+    "m": "thing",
+    "ex": "بدك إشي من الدكان؟",
+    "tag": "daily",
+    "lat": "ishi",
+    "note": "“wala ishi” means “nothing”"
+   },
+   {
+    "w": "قدّيش",
+    "m": "how much",
+    "ex": "قدّيش حقها؟",
+    "tag": "daily",
+    "lat": "addeish"
+   },
+   {
+    "w": "وين",
+    "m": "where",
+    "ex": "وين رايح؟",
+    "tag": "daily",
+    "lat": "wein"
+   },
+   {
+    "w": "ليش",
+    "m": "why",
+    "ex": "ليش زعلان؟",
+    "tag": "daily",
+    "lat": "leish"
+   },
+   {
+    "w": "هيك",
+    "m": "like this, so",
+    "ex": "مش هيك بنعملها",
+    "tag": "daily",
+    "lat": "heik"
+   },
+   {
+    "w": "بلّش",
+    "m": "he started",
+    "ex": "بلّش الدرس؟",
+    "tag": "daily",
+    "lat": "ballash"
+   },
+   {
+    "w": "عبين ما",
+    "m": "until, while (waiting)",
+    "ex": "استنى عبين ما أخلّص",
+    "tag": "daily",
+    "lat": "abein ma",
+    "note": "Also: labein ma, abal ma"
+   },
+   {
+    "w": "خلص",
+    "m": "it’s over, enough",
+    "ex": "خلص، فهمت عليك",
+    "tag": "daily",
+    "lat": "khalas"
+   },
+   {
+    "w": "دغري",
+    "m": "straight, directly",
+    "ex": "امشي دغري وبعدين يمين",
+    "tag": "daily",
+    "lat": "doghri",
+    "note": "From Turkish “doğru”"
+   },
+   {
+    "w": "بلكي",
+    "m": "maybe, perhaps",
+    "ex": "بلكي بيجي بكرا",
+    "tag": "daily",
+    "lat": "balki"
+   },
+   {
+    "w": "عنجد",
+    "m": "really? seriously",
+    "ex": "عنجد؟ ما صدقت!",
+    "tag": "daily",
+    "lat": "anjad",
+    "note": "From “an jidd”: in earnest"
+   },
+   {
+    "w": "منشان",
+    "m": "for (the sake of)",
+    "ex": "عملتها منشانك",
+    "tag": "daily",
+    "lat": "minshan"
+   },
+   {
+    "w": "مزبوط",
+    "m": "correct, exactly",
+    "ex": "كلامك مزبوط",
+    "tag": "daily",
+    "lat": "mazbout"
+   },
+   {
+    "w": "سيدي",
+    "m": "my grandfather",
+    "ex": "سيدي بحكيلنا قصص زمان",
+    "tag": "tricky",
+    "lat": "siidi",
+    "note": "In the Maghreb “sidi” means “sir”, a title of respect"
+   },
+   {
+    "w": "ستّي",
+    "m": "my grandmother",
+    "ex": "ستّي بتعمل أطيب مقلوبة",
+    "tag": "family",
+    "lat": "sitti"
+   },
+   {
+    "w": "يمّا ويابا",
+    "m": "mum and dad (when calling them)",
+    "ex": "يمّا، وين المفتاح؟",
+    "tag": "family",
+    "lat": "yamma w yaba"
+   },
+   {
+    "w": "زلمة",
+    "m": "man",
+    "ex": "هاد زلمة طيب",
+    "tag": "family",
+    "lat": "zalame",
+    "note": "“Ya zalame!” is also an exclamation"
+   },
+   {
+    "w": "ختيار",
+    "m": "old man",
+    "ex": "الختيار قاعد ع باب الدار",
+    "tag": "family",
+    "lat": "khityar",
+    "note": "Feminine: khityara"
+   },
+   {
+    "w": "حجّة",
+    "m": "respectful title for an older woman",
+    "ex": "تفضلي يا حجّة",
+    "tag": "family",
+    "lat": "hajje",
+    "note": "Said even if she hasn’t performed Hajj"
+   },
+   {
+    "w": "بِسّة",
+    "m": "cat",
+    "ex": "البسّة أكلت السمكة",
+    "tag": "tricky",
+    "lat": "bisse",
+    "note": "With a fatha, “bass” means “only”"
+   },
+   {
+    "w": "زهرة",
+    "m": "cauliflower",
+    "ex": "اليوم مقلوبة زهرة",
+    "tag": "tricky",
+    "lat": "zahra",
+    "note": "Not a flower!"
+   },
+   {
+    "w": "سكّر",
+    "m": "close (the door)",
+    "ex": "سكّر الباب وراك",
+    "tag": "tricky",
+    "lat": "sakker",
+    "note": "Sugar is also called “sukkar”"
+   },
+   {
+    "w": "بندورة",
+    "m": "tomato",
+    "ex": "سلطة بندورة وخيار",
+    "tag": "food",
+    "lat": "bandoora"
+   },
+   {
+    "w": "فقّوس",
+    "m": "a long kind of cucumber",
+    "ex": "فقّوس بلدي من الأرض",
+    "tag": "food",
+    "lat": "faqqous"
+   },
+   {
+    "w": "صحن",
+    "m": "plate",
+    "ex": "جيب صحن ثاني للضيف",
+    "tag": "home",
+    "lat": "sahn"
+   },
+   {
+    "w": "طنجرة",
+    "m": "cooking pot",
+    "ex": "الطنجرة ع النار",
+    "tag": "home",
+    "lat": "tanjara"
+   },
+   {
+    "w": "كبّاية",
+    "m": "glass, cup",
+    "ex": "كبّاية مي لو سمحت",
+    "tag": "home",
+    "lat": "kubbaye"
+   },
+   {
+    "w": "بزبوز",
+    "m": "water tap",
+    "ex": "سكّر البزبوز",
+    "tag": "home",
+    "lat": "bazbouz"
+   },
+   {
+    "w": "شبّاك",
+    "m": "window",
+    "ex": "افتح الشبّاك شوي",
+    "tag": "home",
+    "lat": "shubbak"
+   },
+   {
+    "w": "تخت",
+    "m": "bed",
+    "ex": "رتّب تختك",
+    "tag": "home",
+    "lat": "takht"
+   },
+   {
+    "w": "كندرة",
+    "m": "shoe",
+    "ex": "اشلح كندرتك ع الباب",
+    "tag": "home",
+    "lat": "kundara"
+   },
+   {
+    "w": "جزدان",
+    "m": "wallet",
+    "ex": "نسيت جزداني بالسيارة",
+    "tag": "home",
+    "lat": "jizdan"
+   },
+   {
+    "w": "شنتة",
+    "m": "bag",
+    "ex": "حطّ الكتب بالشنتة",
+    "tag": "home",
+    "lat": "shante"
+   },
+   {
+    "w": "شوب",
+    "m": "very hot weather",
+    "ex": "اليوم شوب كتير",
+    "tag": "daily",
+    "lat": "shoob"
+   },
+   {
+    "w": "شلبي",
+    "m": "smart, handsome",
+    "ex": "شو هالشلبي اليوم!",
+    "tag": "feelings",
+    "lat": "shalabi"
+   },
+   {
+    "w": "مبسوط",
+    "m": "happy, pleased",
+    "ex": "أنا مبسوط إنك إجيت",
+    "tag": "feelings",
+    "lat": "mabsout"
+   },
+   {
+    "w": "زعلان",
+    "m": "sad or upset",
+    "ex": "ليش زعلان مني؟",
+    "tag": "feelings",
+    "lat": "zaalan"
+   },
+   {
+    "w": "طقّ حنك",
+    "m": "idle chatter",
+    "ex": "خلّينا من طقّ الحنك",
+    "tag": "feelings",
+    "lat": "ta’ hanak"
+   },
+   {
+    "w": "دشّر",
+    "m": "leave (it)",
+    "ex": "دشّرني بحالي",
+    "tag": "daily",
+    "lat": "dashshir"
+   },
+   {
+    "w": "يخزي العين",
+    "m": "a compliment that wards off envy, like “mashallah”",
+    "ex": "يخزي العين، ابنك كبر",
+    "tag": "feelings",
+    "lat": "yikhzi el-ein"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "مرحبا",
+    "reply": "مرحبتين، أهلين",
+    "when": "A normal greeting at any time",
+    "sayLat": "marhaba",
+    "replyLat": "marhabtein, ahlein"
+   },
+   {
+    "say": "صباح الخير",
+    "reply": "صباح النور، صباح الفل",
+    "when": "In the morning",
+    "sayLat": "sabah el-kheir",
+    "replyLat": "sabah en-nour, sabah el-full"
+   },
+   {
+    "say": "يعطيك العافية",
+    "reply": "الله يعافيك",
+    "when": "To someone working or tired from something",
+    "sayLat": "yaatiik el-aafye",
+    "replyLat": "allah yaafiik"
+   },
+   {
+    "say": "صحتين",
+    "reply": "على قلبك",
+    "when": "To someone who has just finished eating",
+    "sayLat": "sahtein",
+    "replyLat": "ala albak"
+   },
+   {
+    "say": "دايمة",
+    "reply": "دايم الله",
+    "when": "Said by a guest after the meal: may your table always be full",
+    "sayLat": "dayme",
+    "replyLat": "dayem allah"
+   },
+   {
+    "say": "الله يسلّم إيديكي",
+    "reply": "وإيديكي، بالهنا",
+    "when": "Thanking the person who cooked",
+    "sayLat": "allah ysallem ideiki",
+    "replyLat": "w ideiki, bil-hana"
+   },
+   {
+    "say": "نعيمًا",
+    "reply": "الله ينعم عليك",
+    "when": "To someone after a shower or a haircut",
+    "sayLat": "naiiman",
+    "replyLat": "allah yinaam aleik"
+   },
+   {
+    "say": "مبروك",
+    "reply": "الله يبارك فيك، عقبالك",
+    "when": "At happy occasions and success",
+    "sayLat": "mabrouk",
+    "replyLat": "allah ybarek fiik, uqbalak"
+   },
+   {
+    "say": "تفضّل",
+    "reply": "الله يزيد فضلك",
+    "when": "When someone invites you in or offers you food",
+    "sayLat": "tfaddal",
+    "replyLat": "allah yzid fadlak"
+   },
+   {
+    "say": "بدّي منك خدمة",
+    "reply": "ع راسي",
+    "when": "When someone asks you a favour: “on my head”, gladly",
+    "sayLat": "biddi minnak khidme",
+    "replyLat": "ala raasi"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجار قبل الدار",
+    "m": "Literally: “the neighbour before the house”. Choose your neighbour before you choose your home.",
+    "lat": "el-jaar abl ed-daar"
+   },
+   {
+    "p": "إيد لحالها ما بتسقّف",
+    "m": "Literally: “one hand alone can’t clap”. Nothing succeeds without cooperation.",
+    "lat": "iid la-haalha ma bitsaqqif"
+   },
+   {
+    "p": "الزيت عمود البيت",
+    "m": "Literally: “oil is the pillar of the house”. A home with olive oil never goes hungry.",
+    "lat": "ez-zeit amoud el-beit"
+   },
+   {
+    "p": "اللي ما بيعرف الصقر بيشويه",
+    "m": "Literally: “whoever doesn’t know the falcon grills it”. Those who don’t know a thing’s value waste it.",
+    "lat": "illi ma byaaref es-saqr byishwiih"
+   },
+   {
+    "p": "على قدّ لحافك مدّ إجريك",
+    "m": "Literally: “stretch your legs as far as your blanket”. Spend within your means.",
+    "lat": "ala add lhaafak midd ijreik"
+   },
+   {
+    "p": "بكرا بيذوب التلج وبيبان المرج",
+    "m": "Literally: “tomorrow the snow melts and the meadow appears”. The truth comes out with time.",
+    "lat": "bukra bidoub et-talj w bibaan el-marj"
+   },
+   {
+    "p": "اسأل مجرّب ولا تسأل حكيم",
+    "m": "Literally: “ask someone experienced, not someone wise”. Experience beats theory.",
+    "lat": "isal mjarrib wala tisal hakiim"
+   },
+   {
+    "p": "القرد بعين أمه غزال",
+    "m": "Literally: “in his mother’s eyes, the monkey is a gazelle”. Every mother thinks her child is the most beautiful.",
+    "lat": "el-ird b-ein immo ghazaal"
+   },
+   {
+    "p": "اللي بيدري بيدري، واللي ما بيدري بيقول كف عدس",
+    "m": "Literally: “those who know, know; those who don’t say it was a handful of lentils”. People judge by appearances without knowing the whole story.",
+    "lat": "illi bidri bidri, w illi ma bidri biqoul kaff adas"
+   },
+   {
+    "p": "قيراط حظ ولا فدّان شطارة",
+    "m": "Literally: “a carat of luck rather than an acre of skill”. A little luck can beat a lot of skill.",
+    "lat": "qiraat hazz wala faddan shaatra"
+   },
+   {
+    "p": "كل ديك على مزبلته صيّاح",
+    "m": "Literally: “every rooster crows on its own dunghill”. Everyone is brave at home.",
+    "lat": "kull diik ala mazbalto sayyaah"
+   },
+   {
+    "p": "يا رايح كثّر ملايح",
+    "m": "Literally: “you who are leaving, do many kind deeds”. Leave well, so you are remembered well.",
+    "lat": "ya raayeh kaththir mlaayeh"
+   }
   ]
+ },
+ "lessons": [
+  {
+   "title": "Speak like a Palestinian in five minutes",
+   "minutes": 5,
+   "summary": "Five small rules that make your sentence sound Palestinian instantly.",
+   "body": [
+    "You don’t need to memorise a dictionary. These five rules are enough to start:",
+    {
+     "h": "1. Short questions",
+     "p": [
+      "What → shu. Where → wein. Why → leish. How much → addeish. When → imta.",
+      "“Shu ismak? Wein saakin?” (What’s your name? Where do you live?)"
+     ]
+    },
+    {
+     "h": "2. Wanting and time",
+     "p": [
+      "I want → biddi, you want → biddak. Now → hassa. Tomorrow → bukra. Yesterday → imbaareh.",
+      "“Biddi aruuh hassa, w bukra bashuufak” (I want to go now, see you tomorrow)"
+     ]
+    },
+    {
+     "h": "3. A “b-” before the verb",
+     "p": [
+      "Present-tense verbs take a “b-”: I speak → bahki, you eat → btokel, he goes → biruuh.",
+      "“Bahki ma’ sitti kull yom” (I talk with my grandmother every day)"
+     ]
+    },
+    {
+     "h": "4. Saying no",
+     "p": [
+      "“Ma” before a verb: ma ba’ref (I don’t know), ma biddi (I don’t want). “Mish” before a noun or adjective: mish zaaki (not tasty), mish hoon (not here)."
+     ]
+    },
+    {
+     "h": "5. Polite replies",
+     "p": [
+      "Learn just three: ya’tiik el-afye → allah ya’fiik. Sahtein → ala albak. Dayme → dayem allah. They will win you the heart of any Palestinian home."
+     ]
+    },
+    {
+     "h": "Try it now",
+     "p": [
+      "“Shu biddak tokel hassa?” — “Biddi musakhan, wallah zaaki!” (What do you want to eat now? — Musakhan, it’s delicious!)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The language of the thob: what do the stitches say?",
+   "minutes": 4,
+   "summary": "How to tell a woman’s town from her dress, and why UNESCO listed it.",
+   "body": [
+    "The embroidered Palestinian dress (thob) is not just clothing but an identity card. A woman would embroider her own thob by hand for months, choosing its colours and patterns in the style of her town.",
+    {
+     "h": "The cross-stitch",
+     "p": [
+      "The best-known stitch is the cross-stitch: two threads crossing like an X. Thousands of them come together to make a star, a cypress tree or a leaf."
+     ]
+    },
+    {
+     "h": "Every town has its colour",
+     "p": [
+      "The Ramallah thob: white linen with dense red embroidery.",
+      "The Bethlehem “royal” thob: dark fabric with gold and silver qasab threads couched onto it in curved patterns.",
+      "Hebron, Gaza and Beersheba have other colours and patterns that grandmothers recognise at first glance."
+     ]
+    },
+    {
+     "h": "The qabbeh",
+     "p": [
+      "The embroidered panel on the chest of the dress is called the “qabbeh”. It is the richest part of the embroidery, and was sometimes moved from an old dress to a new one."
+     ]
+    },
+    {
+     "h": "On the UNESCO list",
+     "p": [
+      "In 2021, “The art of embroidery in Palestine, practices, skills, knowledge and rituals” was inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity."
+     ]
+    },
+    {
+     "h": "A question for the group",
+     "p": [
+      "Does your country have a traditional dress that shows where its wearer comes from? Take a photo and share it in “A photo from my country”."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The olive season: a festival with no fixed date",
+   "minutes": 3,
+   "summary": "Why Palestinians drop everything in autumn and head to the land.",
+   "body": [
+    "In autumn, usually after the first rain, the harvest begins. Some village schools give pupils days off to help their families, and everyone is out on the land from dawn.",
+    {
+     "h": "How does the harvest go?",
+     "p": [
+      "Sheets are spread under the tree, the olives are picked by hand or gently knocked down with sticks, then cleaned of leaves and packed into sacks."
+     ]
+    },
+    {
+     "h": "Al-Awneh",
+     "p": [
+      "Whoever finishes their own land helps their neighbour, and lunch is on the ground under the trees: bread, oil, zaatar, tomatoes and tea brewed over firewood."
+     ]
+    },
+    {
+     "h": "The press",
+     "p": [
+      "The sacks go to the olive press, where the owner waits for the first stream of green oil. Hot taboon bread is dipped in it, and musakhan is cooked to celebrate."
+     ]
+    },
+    {
+     "h": "A proverb that says it all",
+     "p": [
+      "“Ez-zeit amoud el-beit” (oil is the pillar of the house): a home with a jar of oil need not fear hunger."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qahwa sada and its etiquette",
+   "minutes": 3,
+   "summary": "When to shake your cup, and why jaha guests don’t drink their coffee straight away.",
+   "body": [
+    "Qahwa sada is bitter Arabic coffee with cardamom, served at weddings, jaha visits and funerals, and in family diwans.",
+    {
+     "h": "How is it poured?",
+     "p": [
+      "The host holds the dallah (coffee pot) in the left hand and the cups in the right, pours a little into the bottom of the cup, and starts with the eldest or with whoever sits on his right."
+     ]
+    },
+    {
+     "h": "How do you say “enough”?",
+     "p": [
+      "The host keeps refilling your cup every time you empty it, until you shake it gently from side to side before handing it back. That means: enough for me, thank you."
+     ]
+    },
+    {
+     "h": "Coffee at the jaha",
+     "p": [
+      "When asking for a bride or making peace, coffee is poured for the guests, who place the cups in front of them without drinking until their leader states the request. When the hosts say “Drink your coffee”, the request is granted."
+     ]
+    },
+    {
+     "h": "A question for the group",
+     "p": [
+      "How is coffee or tea served to guests in your country? Is there a sign that means “enough”?"
+     ]
+    }
+   ]
+  }
+ ]
 }

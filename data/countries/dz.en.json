@@ -1,0 +1,348 @@
+{
+ "tagline": "Land of a million and a half martyrs, the largest Arab country",
+ "intro": [
+  "Algeria is the largest country in Africa and the Arab world. Most of it is desert reaching to the Hoggar mountains, while the north has the Atlas ranges and green plains on the Mediterranean.",
+  "Its people combine Arab and Amazigh roots with Islam, and gave more than a million martyrs in the war of liberation. Algeria gave the world Emir ‘Abd al-Qadir, scholar and fighter, and Sheikh Ibn Badis, who revived Arabic and the Qur’an in its schools."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Couscous"
+  },
+  {
+   "k": "National animal",
+   "v": "The fennec fox"
+  },
+  {
+   "k": "Climate",
+   "v": "Mediterranean in the north, hot desert in the south"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Mount Tahat in the Hoggar, about 2,918 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Algiers and the centre",
+   "desc": "Algiers “the white” on its bay, its old Casbah and the fertile Mitidja plain."
+  },
+  {
+   "name": "The west",
+   "desc": "Coastal Oran, and Tlemcen, city of mosques and Andalusian heritage."
+  },
+  {
+   "name": "The east",
+   "desc": "Constantine on its rock, Annaba, Sétif and the Aurès mountains."
+  },
+  {
+   "name": "Kabylie",
+   "desc": "The Djurdjura mountains with hilltop villages, where people speak Kabyle Amazigh."
+  },
+  {
+   "name": "The Sahara",
+   "desc": "Ghardaïa and the palm oases, Tamanrasset, and the volcanic Hoggar and Tassili mountains."
+  }
+ ],
+ "places": [
+  {
+   "name": "The Casbah",
+   "city": "Algiers",
+   "desc": "An old town of lanes stepping down to the sea, with courtyard houses and Ottoman mosques."
+  },
+  {
+   "name": "The bridges of Constantine",
+   "city": "Constantine",
+   "desc": "A city on a rock split by the Rhumel gorge, joined by bridges suspended over the abyss."
+  },
+  {
+   "name": "The M’zab valley",
+   "city": "Ghardaïa",
+   "desc": "Five fortified hill towns whose pastel houses step up around the mosque."
+  },
+  {
+   "name": "Tassili n’Ajjer",
+   "city": "Illizi",
+   "desc": "A rocky plateau with thousands of ancient paintings of animals and people."
+  }
+ ],
+ "people": [
+  {
+   "name": "Emir ‘Abd al-Qadir",
+   "years": "1808–1883",
+   "desc": "Scholar and poet who led the resistance for years, then lived in Damascus, where he protected people during the strife of 1860.",
+   "initial": "A"
+  },
+  {
+   "name": "‘Abd al-Hamid ibn Badis",
+   "years": "1889–1940",
+   "desc": "Pioneer of the revival who founded the Association of Muslim Scholars; he wrote “The people of Algeria are Muslim and to Arabism belong.”",
+   "initial": "B"
+  },
+  {
+   "name": "Malek Bennabi",
+   "years": "1905–1973",
+   "desc": "A thinker from Constantine who wrote on “the problems of civilisation” and the conditions of renewal.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Algerian cooking is rich and changes from coast to mountain to desert; every family has its couscous secret.",
+ "food": [
+  {
+   "name": "Couscous",
+   "region": "All Algeria",
+   "when": "Fridays and occasions",
+   "desc": "Rolled semolina with red or white broth, meat, vegetables and chickpeas."
+  },
+  {
+   "name": "Chakhchoukha",
+   "region": "Biskra and the Aurès",
+   "desc": "Torn flatbread soaked in spicy meat broth with chickpeas."
+  },
+  {
+   "name": "Rechta",
+   "region": "Algiers",
+   "desc": "Fine handmade noodles in a white broth with chicken, turnip and cinnamon."
+  },
+  {
+   "name": "Chorba frik",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "Soup of cracked green wheat with meat, tomato and coriander."
+  },
+  {
+   "name": "Mhajeb",
+   "region": "Streets and homes",
+   "desc": "Thin folded flatbreads stuffed with tomato, onion and pepper."
+  },
+  {
+   "name": "Qalb el-louz",
+   "region": "Algiers",
+   "when": "Ramadan evenings",
+   "desc": "Semolina cake with almonds and orange-blossom water, soaked in syrup."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Touiza",
+   "body": "An old tradition of collective help: villagers gather to harvest a field, build a house or pick olives for one of them."
+  },
+  {
+   "title": "Yennayer",
+   "body": "The Amazigh New Year in January, when traditional dishes are cooked and families gather."
+  },
+  {
+   "title": "The haik",
+   "body": "A white wrap once worn by city women, revived as a symbol of old Algerian elegance."
+  },
+  {
+   "title": "The Constantine gandoura",
+   "body": "The bride’s velvet gown embroidered with gold thread, passed down the generations."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Chaabi",
+   "desc": "The song of Algiers with mandole and banjo, pioneered by El Hadj M’hamed El Anka."
+  },
+  {
+   "name": "Constantine malouf",
+   "desc": "Andalusian song in the Constantine style, with oud, violin and darbuka."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Deglet Nour dates",
+   "place": "Biskra and El Oued",
+   "desc": "One of the world’s best-known dates, translucent and honey-coloured."
+  },
+  {
+   "name": "Zerbia rugs",
+   "place": "Ghardaïa and the Aurès",
+   "desc": "Handwoven wool rugs with colourful Amazigh patterns."
+  },
+  {
+   "name": "The fennec",
+   "place": "The Sahara",
+   "desc": "A small fox with huge ears; the national team is called “the Desert Warriors”."
+  },
+  {
+   "name": "The Hoggar",
+   "place": "Tamanrasset",
+   "desc": "Black volcanic mountains, with sunsets watched from Assekrem."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Algerian darja is Arabic with Amazigh, French, Turkish and Spanish words, and millions of Algerians speak Amazigh varieties such as Kabyle and Chaoui."
+  ],
+  "variants": [
+   {
+    "name": "Algiers and the cities",
+    "say": "واش راك؟ لاباس؟",
+    "lat": "wesh rak? labas?",
+    "desc": "“Wesh” is what, “rak” is you are; together: how are you?"
+   },
+   {
+    "name": "Kabylie",
+    "say": "أزول",
+    "lat": "azul",
+    "desc": "An Amazigh greeting meaning hello, used in Kabylie and the Aurès."
+   }
+  ],
+  "funFact": "“Wesh” is the best-known Algerian word: it means what, and works as a question, a greeting and an attention-getter.",
+  "words": [
+   {
+    "w": "واش",
+    "lat": "wesh",
+    "m": "what",
+    "ex": "واش تحب؟",
+    "tag": "daily"
+   },
+   {
+    "w": "راك",
+    "lat": "rak",
+    "m": "you are",
+    "ex": "كي راك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "بزّاف",
+    "lat": "bezzaf",
+    "m": "a lot",
+    "ex": "شكرا بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "دُرك",
+    "lat": "dork",
+    "m": "now",
+    "ex": "دُرك نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "كيفاش",
+    "lat": "kifash",
+    "m": "how",
+    "ex": "كيفاش درت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "شحال",
+    "lat": "shhal",
+    "m": "how much",
+    "ex": "شحال هاذي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "يزّي",
+    "lat": "yezzi",
+    "m": "enough",
+    "ex": "يزّي من الهدرة",
+    "tag": "daily"
+   },
+   {
+    "w": "مليح",
+    "lat": "mlih",
+    "m": "good",
+    "ex": "كلش مليح",
+    "tag": "daily"
+   },
+   {
+    "w": "صحّا",
+    "lat": "saha",
+    "m": "thanks, well done",
+    "ex": "صحّا خويا",
+    "tag": "daily"
+   },
+   {
+    "w": "سربي",
+    "lat": "serbi",
+    "m": "hurry up",
+    "ex": "سربي روحك",
+    "tag": "daily"
+   },
+   {
+    "w": "الهدرة",
+    "lat": "el-hadra",
+    "m": "talk",
+    "ex": "الهدرة بزّاف",
+    "tag": "daily"
+   },
+   {
+    "w": "يمّا",
+    "lat": "yemma",
+    "m": "mum",
+    "ex": "يمّا طيّبت الكسكس",
+    "tag": "family"
+   },
+   {
+    "w": "دار",
+    "lat": "dar",
+    "m": "house",
+    "ex": "رايح للدار",
+    "tag": "home"
+   },
+   {
+    "w": "عيّط",
+    "lat": "‘ayyet",
+    "m": "to call (on the phone)",
+    "ex": "عيّطلي غدوة",
+    "tag": "tricky",
+    "note": "in the Levant and Egypt it means to cry or shout"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "واش راك؟",
+    "sayLat": "wesh rak?",
+    "reply": "لاباس، الحمد لله، وأنت؟",
+    "replyLat": "labas, el-hamdulillah, w-enta?",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "مرحبا بيك",
+    "sayLat": "marhba bik",
+    "reply": "الله يبارك فيك",
+    "replyLat": "allah ybarek fik",
+    "when": "welcome"
+   },
+   {
+    "say": "صحّا",
+    "sayLat": "saha",
+    "reply": "يعطيك الصحّة",
+    "replyLat": "y‘atik es-saha",
+    "when": "thanks"
+   },
+   {
+    "say": "بالصحّة",
+    "sayLat": "bes-saha",
+    "reply": "الله يسلمك",
+    "replyLat": "allah ysalmek",
+    "when": "after eating or for new clothes"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل خنفوس عند يمّاه غزال",
+    "lat": "koll khanfous ‘and yemmah ghzal",
+    "m": "every beetle is a gazelle to its mother"
+   },
+   {
+    "p": "اللي تحسبو موسى يطلع فرعون",
+    "lat": "elli tehesbou mousa yetla‘ fer‘oun",
+    "m": "the one you take for Moses turns out to be Pharaoh"
+   },
+   {
+    "p": "المكتوب ما منّو هروب",
+    "lat": "el-mektoub ma mennou hroub",
+    "m": "there’s no running from what is written"
+   },
+   {
+    "p": "اللي يحب العسل يصبر لقريص النحل",
+    "lat": "elli yheb el-‘sel yesber l-qris en-nhel",
+    "m": "whoever loves honey endures the bee stings"
+   }
+  ]
+ }
+}

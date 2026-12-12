@@ -1,0 +1,363 @@
+{
+ "tagline": "Mother of the world, gift of the Nile and home of al-Azhar",
+ "intro": [
+  "Egypt is the most populous Arab country. Most of its people live along the Nile and in its delta, surrounded by vast desert. It has the pyramids of Giza and the temples of Luxor, and Cairo, “the city of a thousand minarets”.",
+  "Islam arrived with ‘Amr ibn al-‘As, and al-Azhar has taught students from all over the world for more than a thousand years. Every Arab understands the Egyptian dialect thanks to its films and songs, and Egyptians are famous for their sense of humour."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Koshari and ful medames"
+  },
+  {
+   "k": "Symbolic flower",
+   "v": "The lotus"
+  },
+  {
+   "k": "Climate",
+   "v": "Desert: hot summers, warm winters, little rain"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Mount Catherine in Sinai, about 2,629 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Greater Cairo",
+   "desc": "The capital and Giza: Islamic Cairo, al-Azhar and Khan al-Khalili, and the pyramids at the desert’s edge."
+  },
+  {
+   "name": "The Delta",
+   "desc": "Lower Egypt: cotton and rice fields, and the cities of Tanta, Mansoura and Damietta."
+  },
+  {
+   "name": "Upper Egypt",
+   "desc": "From Asyut to Luxor and Aswan: temples, palms and people known for their gallantry."
+  },
+  {
+   "name": "Alexandria and the coast",
+   "desc": "The bride of the Mediterranean with its corniche, and the north coast to Marsa Matruh."
+  },
+  {
+   "name": "Sinai and the Red Sea",
+   "desc": "Sinai’s mountains and Bedouin, and coral reefs at Hurghada, Sharm el-Sheikh and Dahab."
+  }
+ ],
+ "places": [
+  {
+   "name": "Al-Azhar Mosque",
+   "city": "Cairo",
+   "desc": "A mosque and university since the 4th century AH, its white courtyard full of study circles."
+  },
+  {
+   "name": "The Pyramids of Giza",
+   "city": "Giza",
+   "desc": "The three pyramids and the Sphinx, the last surviving wonder of the ancient world."
+  },
+  {
+   "name": "Karnak",
+   "city": "Luxor",
+   "desc": "A huge temple complex with a vast hall of columns; Luxor is called the largest open-air museum."
+  },
+  {
+   "name": "Khan al-Khalili",
+   "city": "Cairo",
+   "desc": "An old market by al-Azhar, with copper, silver, perfumes and centuries-old cafés."
+  },
+  {
+   "name": "Qaitbay Citadel",
+   "city": "Alexandria",
+   "desc": "A Mamluk fort on the sea where the ancient Lighthouse of Alexandria once stood."
+  }
+ ],
+ "people": [
+  {
+   "name": "Al-Layth ibn Sa‘d",
+   "years": "94–175 AH",
+   "desc": "The jurist and imam of Egypt; al-Shafi‘i said he was even more learned in fiqh than Malik.",
+   "initial": "L"
+  },
+  {
+   "name": "Ibn Hajar al-‘Asqalani",
+   "years": "773–852 AH",
+   "desc": "The hadith master of Cairo who explained Sahih al-Bukhari in Fath al-Bari.",
+   "initial": "H"
+  },
+  {
+   "name": "Ahmad Shawqi",
+   "years": "1868–1932",
+   "desc": "The Prince of Poets, author of Nahj al-Burda in praise of the Prophet ﷺ.",
+   "initial": "S"
+  },
+  {
+   "name": "Umm Kulthum",
+   "years": "1904–1975",
+   "desc": "“Star of the East”, who began singing religious chants in her village and became the most famous Arab voice.",
+   "initial": "U"
+  }
+ ],
+ "foodIntro": "Egyptian food is hearty street food: beans, rice and “‘eish” bread at every meal, and ful carts on every corner.",
+ "food": [
+  {
+   "name": "Koshari",
+   "region": "Cairo and every city",
+   "desc": "Rice, lentils, pasta and chickpeas topped with spicy tomato sauce and crispy onions."
+  },
+  {
+   "name": "Ful and ta‘miya",
+   "region": "All Egypt",
+   "when": "breakfast",
+   "desc": "Slow-cooked fava beans with oil and cumin, and green falafel made from fava instead of chickpeas."
+  },
+  {
+   "name": "Molokhia",
+   "region": "Every home",
+   "desc": "Minced green leaves cooked in broth, finished with a sizzling garlic-and-coriander “tasha”."
+  },
+  {
+   "name": "Mahshi",
+   "region": "Every home",
+   "when": "family gatherings",
+   "desc": "Courgettes, aubergines, peppers, vine and cabbage leaves stuffed with herbed rice."
+  },
+  {
+   "name": "Feteer meshaltet",
+   "region": "The countryside",
+   "desc": "Flaky layered pastry with country ghee, eaten with molasses and aged cheese."
+  },
+  {
+   "name": "Umm ‘Ali",
+   "region": "All Egypt",
+   "desc": "Baked pastry with milk, sugar and nuts, eaten hot."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The Ramadan lantern",
+   "body": "Children carry coloured lanterns on Ramadan nights, and decorations are hung across the lanes."
+  },
+  {
+   "title": "Tables of the Merciful",
+   "body": "Free iftar tables set up in the streets by benefactors for any fasting person or passer-by."
+  },
+  {
+   "title": "The sebou‘",
+   "body": "On the baby’s seventh day the family celebrates, and children circle the baby with candles, singing."
+  },
+  {
+   "title": "Eid kahk",
+   "body": "In the last days of Ramadan homes bake kahk, biscuits and ghorayeba to give to neighbours."
+  }
+ ],
+ "songs": [
+  {
+   "name": "The Hilali epic",
+   "desc": "The epic of the Banu Hilal, told by rababa poets in Upper Egypt over many long nights."
+  },
+  {
+   "name": "Tahtib",
+   "desc": "The stick dance of Upper Egypt: a graceful duel between two men to the mizmar and drum."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Qur’an reciters",
+   "place": "All Egypt",
+   "desc": "Al-Husary, al-Minshawi, ‘Abd al-Basit and Mustafa Isma‘il, whose voices are heard worldwide."
+  },
+  {
+   "name": "Egyptian cotton",
+   "place": "The Delta",
+   "desc": "Soft, long-staple cotton, among the finest in the world."
+  },
+  {
+   "name": "Film and drama",
+   "place": "Cairo",
+   "desc": "“Hollywood of the East”; its films and series taught Arabs the Egyptian dialect."
+  },
+  {
+   "name": "Egyptian jokes",
+   "place": "Everywhere",
+   "desc": "Egyptians laugh even in hardship; a joke is their quick comment on everything."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Egyptian is the best-known and most widely understood Arabic dialect. In Cairo jim is a hard g and qaf a glottal stop; in Upper Egypt qaf becomes g and jim stays j."
+  ],
+  "variants": [
+   {
+    "name": "Cairo",
+    "say": "إزيّك؟ عامل إيه؟",
+    "lat": "izzayyak? ‘amel eh?",
+    "desc": "“Jamil” is said gamil and “qalbi” is albi."
+   },
+   {
+    "name": "Upper Egypt",
+    "say": "كيفك يا وَلَد؟",
+    "lat": "keifak ya walad?",
+    "desc": "Qaf is g: qal becomes gal, with a heavier melody."
+   }
+  ],
+  "funFact": "“Pasha” was an Ottoman title; Egyptians now use it for any friend: “Izzayyak ya basha!”",
+  "words": [
+   {
+    "w": "إزيّك",
+    "lat": "izzayyak",
+    "m": "how are you",
+    "ex": "إزيّك يا صاحبي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عايز",
+    "lat": "‘aayez",
+    "m": "I want",
+    "ex": "عايز أشرب شاي",
+    "tag": "daily"
+   },
+   {
+    "w": "دلوقتي",
+    "lat": "dilwa’ti",
+    "m": "now",
+    "ex": "جاي دلوقتي",
+    "tag": "daily"
+   },
+   {
+    "w": "كده",
+    "lat": "keda",
+    "m": "like this",
+    "ex": "اعملها كده",
+    "tag": "daily"
+   },
+   {
+    "w": "أوي",
+    "lat": "awi",
+    "m": "very",
+    "ex": "حلو أوي",
+    "tag": "daily"
+   },
+   {
+    "w": "لسّه",
+    "lat": "lessa",
+    "m": "still, not yet",
+    "ex": "لسّه ما وصلش",
+    "tag": "daily"
+   },
+   {
+    "w": "فين",
+    "lat": "fein",
+    "m": "where",
+    "ex": "إنت فين؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ليه",
+    "lat": "leh",
+    "m": "why",
+    "ex": "ليه كده؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عشان",
+    "lat": "‘ashan",
+    "m": "because, for",
+    "ex": "عشان خاطرك",
+    "tag": "daily"
+   },
+   {
+    "w": "معلش",
+    "lat": "ma‘lesh",
+    "m": "never mind, sorry",
+    "ex": "معلش اتأخرت",
+    "tag": "feelings"
+   },
+   {
+    "w": "ماشي",
+    "lat": "maashi",
+    "m": "okay",
+    "ex": "ماشي، نتقابل بكرة",
+    "tag": "daily"
+   },
+   {
+    "w": "جدع",
+    "lat": "gada‘",
+    "m": "a good, reliable guy",
+    "ex": "ده راجل جدع",
+    "tag": "feelings"
+   },
+   {
+    "w": "يا باشا",
+    "lat": "ya basha",
+    "m": "buddy (playful respect)",
+    "ex": "تمام يا باشا",
+    "tag": "daily"
+   },
+   {
+    "w": "عيش",
+    "lat": "‘eish",
+    "m": "bread",
+    "ex": "هات رغيف عيش",
+    "tag": "tricky",
+    "note": "in Standard Arabic it means “life”; in Egypt, bread"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "إزيّك؟",
+    "sayLat": "izzayyak?",
+    "reply": "الحمد لله، تمام",
+    "replyLat": "el-hamdu lillah, tamam",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "صباح الخير",
+    "sayLat": "sabah el-kheir",
+    "reply": "صباح الفل، صباح الورد",
+    "replyLat": "sabah el-full, sabah el-ward",
+    "when": "in the morning"
+   },
+   {
+    "say": "تسلم إيدك",
+    "sayLat": "tislam idak",
+    "reply": "وإيدك",
+    "replyLat": "w-idak",
+    "when": "thanks for food or help"
+   },
+   {
+    "say": "كل سنة وإنت طيب",
+    "sayLat": "kull sana w-enta tayyeb",
+    "reply": "وإنت طيب",
+    "replyLat": "w-enta tayyeb",
+    "when": "on holidays and occasions"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي مالوش كبير يشتري له كبير",
+    "lat": "elli maloush kebir yeshteri-lo kebir",
+    "m": "whoever has no elder should buy one: the value of experienced advice"
+   },
+   {
+    "p": "الباب اللي يجيلك منه الريح سدّه واستريح",
+    "lat": "el-bab elli ygilak minno er-rih sidd-o w-istirayyah",
+    "m": "shut the door the wind comes through and rest: avoid the source of trouble"
+   },
+   {
+    "p": "يا بخت من بات مغلوب ولا بات غالب",
+    "lat": "ya bakht men bat maghloub wala bat ghaleb",
+    "m": "lucky is he who sleeps wronged, not having wronged"
+   },
+   {
+    "p": "اللي اختشوا ماتوا",
+    "lat": "elli ikhtashu matu",
+    "m": "“those with shame have died”: said of shameless behaviour"
+   },
+   {
+    "p": "اللي يعيش ياما يشوف",
+    "lat": "elli y‘eesh yama yshouf",
+    "m": "whoever lives long sees a lot"
+   }
+  ]
+ }
+}

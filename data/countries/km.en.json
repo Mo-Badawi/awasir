@@ -1,0 +1,266 @@
+{
+ "tagline": "Islands of the moon and perfume, between Africa and Madagascar",
+ "intro": [
+  "The Comoros is a volcanic archipelago in the Indian Ocean between Mozambique and Madagascar, made up of three islands: Grande Comore, Anjouan and Mohéli. It has the active Karthala volcano, beaches and green forests.",
+  "Islam came with traders from Arabia and East Africa centuries ago, and almost all its people are Muslim. Arabic is official alongside Comorian and French, and it is called “the perfume islands” for its many ylang-ylang flowers."
+ ],
+ "facts": [
+  {
+   "k": "The name",
+   "v": "From the Arabic al-qamar, the moon"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Mount Karthala volcano, about 2,360 m"
+  },
+  {
+   "k": "Islands",
+   "v": "Grande Comore, Anjouan and Mohéli"
+  },
+  {
+   "k": "Favourite dish",
+   "v": "Fish in coconut with rice"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Grande Comore (Ngazidja)",
+   "desc": "The largest island, with the capital Moroni and Mount Karthala."
+  },
+  {
+   "name": "Anjouan (Ndzuani)",
+   "desc": "The island of rivers, waterfalls and ylang-ylang and clove farms."
+  },
+  {
+   "name": "Mohéli (Mwali)",
+   "desc": "The smallest and calmest, a marine park where turtles nest."
+  }
+ ],
+ "places": [
+  {
+   "name": "Old Friday Mosque",
+   "city": "Moroni",
+   "desc": "A white mosque on the harbour built in the 17th century."
+  },
+  {
+   "name": "Mount Karthala",
+   "city": "Grande Comore",
+   "desc": "One of the largest active volcanoes, with a vast crater."
+  },
+  {
+   "name": "Old Mutsamudu",
+   "city": "Anjouan",
+   "desc": "Narrow lanes and carved wooden doors in Swahili style."
+  }
+ ],
+ "people": [
+  {
+   "name": "Said Mohamed Cheikh",
+   "years": "1904–1970",
+   "desc": "A doctor and politician, a leading figure of the islands before independence.",
+   "initial": "S"
+  },
+  {
+   "name": "Ahmed Abdallah",
+   "years": "1919–1989",
+   "desc": "He declared the independence of the Comoros in 1975 and served as its president.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Comorian food comes from the sea and fertile land: fish, coconut, plantain and cassava, scented with clove and vanilla.",
+ "food": [
+  {
+   "name": "Fish in coconut",
+   "region": "All islands",
+   "desc": "Fish cooked in coconut milk and spices, eaten with rice."
+  },
+  {
+   "name": "Mataba",
+   "region": "All islands",
+   "desc": "Pounded cassava leaves cooked in coconut, sometimes with fish."
+  },
+  {
+   "name": "Pilaou",
+   "region": "All islands",
+   "when": "weddings and Eid",
+   "desc": "Rice with meat, cinnamon, clove and cardamom."
+  },
+  {
+   "name": "Cooked plantain",
+   "region": "All islands",
+   "desc": "Green plantain boiled or fried, served with every meal."
+  },
+  {
+   "name": "Ginger tea",
+   "region": "All islands",
+   "desc": "Tea with ginger and lemongrass."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The Great Marriage",
+   "body": "The anda is a lavish wedding a man saves for over years; through it he gains standing as a notable of his village."
+  },
+  {
+   "title": "The beauty mask",
+   "body": "Women apply a yellow paste of sandalwood and coral to their faces, called msindzano."
+  },
+  {
+   "title": "Qur’an schools",
+   "body": "Children begin memorising the Qur’an young in Qur’an schools, before regular school."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Twarab",
+   "desc": "Song with oud, violin and percussion, close to Swahili taarab, heard at weddings."
+  },
+  {
+   "name": "Religious chant",
+   "desc": "Songs in praise of the Prophet ﷺ at mawlid and celebrations."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Ylang-ylang",
+   "place": "Anjouan",
+   "desc": "One of the largest producers of this flower’s oil, used in fine perfumes."
+  },
+  {
+   "name": "Vanilla and cloves",
+   "place": "All islands",
+   "desc": "Spices grown and exported worldwide."
+  },
+  {
+   "name": "Sea turtles",
+   "place": "Mohéli",
+   "desc": "They come to its beaches every year to lay their eggs."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Comorian (Shikomori) is close to Swahili, has many Arabic words, and each island has its own dialect."
+  ],
+  "variants": [
+   {
+    "name": "Shingazidja",
+    "say": "دجي؟",
+    "lat": "dje?",
+    "desc": "“How are things?” in one word."
+   },
+   {
+    "name": "Shindzuani",
+    "say": "هباري؟",
+    "lat": "habari?",
+    "desc": "“What news?”, from the Arabic akhbar."
+   }
+  ],
+  "funFact": "Comorians say “marhaba” to welcome and “salama” for safety: Arabic lives in their language.",
+  "words": [
+   {
+    "w": "مرهبا",
+    "lat": "marhaba",
+    "m": "welcome",
+    "ex": "مرهبا، كاريبو",
+    "tag": "daily"
+   },
+   {
+    "w": "إيوه",
+    "lat": "ewa",
+    "m": "yes",
+    "ex": "إيوه، ندجيما",
+    "tag": "daily"
+   },
+   {
+    "w": "مارحبا سانا",
+    "lat": "marahaba sana",
+    "m": "thank you very much",
+    "ex": "مارحبا سانا",
+    "tag": "daily"
+   },
+   {
+    "w": "مامو",
+    "lat": "mama",
+    "m": "mum",
+    "ex": "مامو، دجي؟",
+    "tag": "family"
+   },
+   {
+    "w": "بابا",
+    "lat": "baba",
+    "m": "dad",
+    "ex": "بابا، دجي؟",
+    "tag": "family"
+   },
+   {
+    "w": "نْدرو",
+    "lat": "ndrovi",
+    "m": "banana",
+    "ex": "نْدرو نا سمكي",
+    "tag": "food"
+   },
+   {
+    "w": "ماجي",
+    "lat": "maji",
+    "m": "water",
+    "ex": "ماجي ندجيما",
+    "tag": "food"
+   },
+   {
+    "w": "داهو",
+    "lat": "daho",
+    "m": "house",
+    "ex": "داهو لا بابا",
+    "tag": "home"
+   },
+   {
+    "w": "سلامة",
+    "lat": "salama",
+    "m": "peace, fine",
+    "ex": "سلامة، الحمد لله",
+    "tag": "tricky",
+    "note": "an Arabic word kept with the same meaning in Comorian"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "دجي؟",
+    "sayLat": "dje?",
+    "reply": "ندجيما",
+    "replyLat": "ndjema",
+    "when": "asking how someone is: “fine”"
+   },
+   {
+    "say": "كاريبو",
+    "sayLat": "karibu",
+    "reply": "مارحبا",
+    "replyLat": "marahaba",
+    "when": "welcoming a guest"
+   },
+   {
+    "say": "السلام عليكم",
+    "sayLat": "as-salaamu ‘alaykum",
+    "reply": "وعليكم السلام",
+    "replyLat": "wa ‘alaykum as-salaam",
+    "when": "greeting"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "قطرة بعد قطرة يمتلئ الإناء",
+    "lat": "Haba na haba hujaza kibaba",
+    "m": "little by little the measure fills"
+   },
+   {
+    "p": "يد واحدة لا تصفّق",
+    "lat": "Mkono mmoja haulei mwana",
+    "m": "one hand cannot raise a child"
+   },
+   {
+    "p": "العجلة من الشيطان",
+    "lat": "Haraka haraka haina baraka",
+    "m": "hurry hurry has no blessing"
+   }
+  ]
+ }
+}

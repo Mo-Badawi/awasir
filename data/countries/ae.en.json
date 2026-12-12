@@ -1,0 +1,287 @@
+{
+ "tagline": "Seven emirates between desert and sea, from pearl diving to today’s towers",
+ "intro": [
+  "The UAE is a federation of seven emirates formed in 1971: Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Ras al-Khaimah and Fujairah. Its land is sand desert and oases, bordered by the Hajar mountains in the east.",
+  "Its people once lived from pearl diving, fishing, trade and camel herding, and they still keep the heritage of falconry, camel racing and coffee, alongside modern cities home to people from all over the world."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Harees and machboos"
+  },
+  {
+   "k": "National bird",
+   "v": "The falcon"
+  },
+  {
+   "k": "Climate",
+   "v": "Hot, humid desert on the coast, pleasant in winter"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jebel Jais in Ras al-Khaimah, about 1,934 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Abu Dhabi",
+   "desc": "The capital on an island, the al-Ain oasis with its falaj channels, and the high dunes of Liwa."
+  },
+  {
+   "name": "Dubai and the northern emirates",
+   "desc": "Dubai and its creek, Sharjah with its museums, Ajman, Umm al-Quwain and Ras al-Khaimah."
+  },
+  {
+   "name": "Fujairah and the east coast",
+   "desc": "Mountains and beaches on the Gulf of Oman and the Indian Ocean."
+  }
+ ],
+ "places": [
+  {
+   "name": "Sheikh Zayed Grand Mosque",
+   "city": "Abu Dhabi",
+   "desc": "A white mosque of many domes with a marble courtyard inlaid with flowers."
+  },
+  {
+   "name": "Al-Fahidi district",
+   "city": "Dubai",
+   "desc": "Old houses of gypsum and coral, with barjeel wind towers that once cooled homes."
+  },
+  {
+   "name": "Al-Ain oasis",
+   "city": "Al-Ain",
+   "desc": "Thousands of palms watered by the falaj, ancient channels above and below ground."
+  },
+  {
+   "name": "Al-Bidyah Mosque",
+   "city": "Fujairah",
+   "desc": "The oldest standing mosque in the UAE, small, of mud and stone with four domes."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ahmad ibn Majid",
+   "years": "9th century AH",
+   "desc": "A navigator from Julfar (Ras al-Khaimah), called “Lion of the Seas”, who wrote on seafaring and the stars.",
+   "initial": "M"
+  },
+  {
+   "name": "Al-Majidi ibn Dhahir",
+   "years": "11th century AH",
+   "desc": "One of the earliest Nabati poets of the Emirates, whose verses are still recited.",
+   "initial": "D"
+  }
+ ],
+ "foodIntro": "Emirati food comes from the sea and the palm: fish, rice and dates, with cardamom and saffron coffee.",
+ "food": [
+  {
+   "name": "Harees",
+   "region": "All emirates",
+   "when": "Ramadan and Eid",
+   "desc": "Wheat and meat cooked for hours and beaten into a smooth paste, drizzled with ghee."
+  },
+  {
+   "name": "Machboos",
+   "region": "All emirates",
+   "desc": "Spiced rice with dried lime, with meat, chicken or fish."
+  },
+  {
+   "name": "Luqaimat",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "Crisp fried dough balls drizzled with date syrup."
+  },
+  {
+   "name": "Balaleet",
+   "region": "Every home",
+   "when": "breakfast",
+   "desc": "Sweet vermicelli with saffron and cardamom, topped with an omelette."
+  },
+  {
+   "name": "Coffee and dates",
+   "region": "Every majlis",
+   "desc": "The first thing offered to guests; Arabic coffee is listed as intangible heritage."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Falconry",
+   "body": "Raising and training falcons to hunt, an old art passed from father to son."
+  },
+  {
+   "title": "Camel racing",
+   "body": "Camel races in winter that draw people from all the emirates."
+  },
+  {
+   "title": "Al-Sadu",
+   "body": "Bedouin weaving in coloured threads of sheep and camel wool, used by women for tents and rugs."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Al-‘ayyala",
+   "desc": "Two rows of men holding canes, swaying to drums and poetry."
+  },
+  {
+   "name": "Al-yowla",
+   "desc": "A solo display in which a young man spins a rifle or cane into the air and catches it skilfully."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Pearls",
+   "place": "The Gulf",
+   "desc": "Divers once spent months at sea gathering oysters in search of pearls."
+  },
+  {
+   "name": "Liwa dates",
+   "place": "Liwa",
+   "desc": "An annual fresh-date festival where farmers compete with their finest fruit."
+  },
+  {
+   "name": "Falcons",
+   "place": "All emirates",
+   "desc": "They have their own hospitals and are carried on the hand in gatherings."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Emirati is a Gulf dialect in which jim is sometimes said as y: jeet becomes yeet; it is rich in words of the sea and the desert."
+  ],
+  "variants": [
+   {
+    "name": "Towns",
+    "say": "شحالك؟ عساك بخير",
+    "lat": "shhalik? ‘asak bkheir",
+    "desc": "“Shhalik” is how are you."
+   },
+   {
+    "name": "The desert",
+    "say": "يزاك الله خير",
+    "lat": "yizak allah khair",
+    "desc": "Jim becomes y: jazak becomes yizak."
+   }
+  ],
+  "funFact": "In the Emirates “hub” means “not”: hub zein, “not good”.",
+  "words": [
+   {
+    "w": "شحالك",
+    "lat": "shhalik",
+    "m": "how are you",
+    "ex": "شحالك اليوم؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "a lot",
+    "ex": "شكرًا وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "now",
+    "ex": "ييت الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبا",
+    "lat": "aba",
+    "m": "I want",
+    "ex": "أبا قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "good",
+    "ex": "زين ما سوّيت",
+    "tag": "daily"
+   },
+   {
+    "w": "سيده",
+    "lat": "seedah",
+    "m": "straight ahead",
+    "ex": "روح سيده",
+    "tag": "daily"
+   },
+   {
+    "w": "فديتك",
+    "lat": "fadeitak",
+    "m": "my dear",
+    "ex": "هلا فديتك",
+    "tag": "feelings"
+   },
+   {
+    "w": "الربع",
+    "lat": "ar-rab‘",
+    "m": "the guys, friends",
+    "ex": "يا الربع تعالوا",
+    "tag": "daily"
+   },
+   {
+    "w": "عيل",
+    "lat": "‘ayal",
+    "m": "so then",
+    "ex": "عيل نمشي",
+    "tag": "daily"
+   },
+   {
+    "w": "ترى",
+    "lat": "tara",
+    "m": "you know, mind you",
+    "ex": "ترى الدوام بكرة",
+    "tag": "daily"
+   },
+   {
+    "w": "هب",
+    "lat": "hub",
+    "m": "not",
+    "ex": "هب زين",
+    "tag": "tricky",
+    "note": "not “wind”, it is negation"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "مرحبا الساع",
+    "sayLat": "marhaba as-saa‘",
+    "reply": "مرحبتين",
+    "replyLat": "marhabtein",
+    "when": "a warm Emirati welcome"
+   },
+   {
+    "say": "شحالك؟",
+    "sayLat": "shhalik?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "bkheir, allah ysalmak",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "يزاك الله خير",
+    "sayLat": "yizak allah khair",
+    "reply": "وإياك",
+    "replyLat": "w-iyyaak",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل عود فيه دخان",
+    "lat": "kill ‘oud fih dukhan",
+    "m": "every stick gives some smoke: no one is flawless"
+   },
+   {
+    "p": "الحرّ تكفيه الإشارة",
+    "lat": "al-hurr tekfeeh el-ishara",
+    "m": "a free man needs only a hint"
+   },
+   {
+    "p": "من عاشر القوم أربعين يوم صار منهم",
+    "lat": "min ‘aashar al-gaum arba‘in yoom saar minhum",
+    "m": "live forty days with a people and you become one of them"
+   }
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "tagline": "An archipelago of pearls and sweet springs in the heart of the Gulf",
+ "intro": [
+  "Bahrain is a group of small islands in the Gulf, the largest being Bahrain Island, linked to Saudi Arabia by a long causeway. The name means “two seas”: the salty sea and the sweet springs bubbling beneath it.",
+  "It was the ancient land of Dilmun and for centuries a centre of the pearl trade. Its people are known for kindness and hospitality, and it has the oldest modern schools in the Gulf."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Machboos"
+  },
+  {
+   "k": "Ancient name",
+   "v": "Dilmun"
+  },
+  {
+   "k": "Islands",
+   "v": "More than thirty"
+  },
+  {
+   "k": "Link to the mainland",
+   "v": "King Fahd Causeway to Saudi Arabia, about 25 km"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Manama",
+   "desc": "The capital, with its old souq, Bab al-Bahrain and towers."
+  },
+  {
+   "name": "Muharraq",
+   "desc": "The old town, pearl merchants’ houses and the Pearling Path."
+  },
+  {
+   "name": "The south",
+   "desc": "Desert with the “Tree of Life” and the race circuit."
+  }
+ ],
+ "places": [
+  {
+   "name": "Bahrain Fort",
+   "city": "The north",
+   "desc": "An archaeological mound inhabited for 4,000 years, once Dilmun’s capital."
+  },
+  {
+   "name": "The Pearling Path",
+   "city": "Muharraq",
+   "desc": "A trail linking old pearling houses, on the World Heritage list."
+  },
+  {
+   "name": "The Tree of Life",
+   "city": "The south",
+   "desc": "A lone tree that has lived in the desert for about 400 years."
+  },
+  {
+   "name": "Bab al-Bahrain",
+   "city": "Manama",
+   "desc": "Gateway to the old souq; it once stood on the seashore."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ibrahim al-‘Urayyid",
+   "years": "1908–2002",
+   "desc": "Bahraini poet and writer, a pioneer of modern poetry in the Gulf.",
+   "initial": "U"
+  },
+  {
+   "name": "Muhammad bin Faris",
+   "years": "1895–1947",
+   "desc": "The most famous singer of sawt; a house in his name keeps the art alive.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Bahraini food is of the sea and the Gulf: fish and rice, and a famous halwa visitors take home as a gift.",
+ "food": [
+  {
+   "name": "Machboos",
+   "region": "Every home",
+   "desc": "Spiced rice with fish or chicken, the Friday dish."
+  },
+  {
+   "name": "Bahraini halwa",
+   "region": "Muharraq",
+   "desc": "Soft halwa of starch, sugar, saffron, rosewater and nuts."
+  },
+  {
+   "name": "Muhammar",
+   "region": "Every home",
+   "desc": "Sweet rice cooked with date syrup or sugar, eaten with fish."
+  },
+  {
+   "name": "Ragag bread",
+   "region": "The markets",
+   "when": "breakfast",
+   "desc": "Paper-thin bread baked on a griddle with egg or cheese."
+  },
+  {
+   "name": "Sago",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "A pudding of sago pearls with sugar, cardamom and saffron."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Hiya Biya",
+   "body": "On the day of Arafah children grow seeds in small baskets, then throw them into the sea singing “Hiya Biya”."
+  },
+  {
+   "title": "Gergaoon",
+   "body": "In mid-Ramadan children in traditional dress collect nuts and sweets."
+  },
+  {
+   "title": "Majalis",
+   "body": "Homes open to visitors, especially in Ramadan, serving coffee and sweets."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Sawt",
+   "desc": "Song with oud and mirwas drum; Bahrain is one of its oldest homes."
+  },
+  {
+   "name": "Pearl-diving songs",
+   "desc": "Songs of the crews at sea, led by the nahham."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Natural pearls",
+   "place": "Muharraq",
+   "desc": "Among the finest pearls in the world; diving for them is still a pastime."
+  },
+  {
+   "name": "Halwa",
+   "place": "Muharraq",
+   "desc": "The gift every traveller brings from Bahrain."
+  },
+  {
+   "name": "Sweet springs",
+   "place": "The sea",
+   "desc": "Fresh water rising from the seabed, once drunk by divers."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Bahraini is a Gulf dialect with two flavours, the old Baharna speech and the town speech, both soft to the ear."
+  ],
+  "variants": [
+   {
+    "name": "Town speech",
+    "say": "شلونك؟",
+    "lat": "shlonak?",
+    "desc": "The usual Gulf question about health."
+   },
+   {
+    "name": "Baharna",
+    "say": "شلونش؟",
+    "lat": "shlonish?",
+    "desc": "Said to a woman, ending in -ish."
+   }
+  ],
+  "funFact": "Bahrainis say “Ya hafidh!” in surprise, as if to say “good heavens!”",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "how are you",
+    "ex": "شلونك يا خوي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "a lot",
+    "ex": "شكرًا وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "now",
+    "ex": "وصلت الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبي",
+    "lat": "abi",
+    "m": "I want",
+    "ex": "أبي حلوى",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "what",
+    "ex": "شنو صار؟",
+    "tag": "daily"
+   },
+   {
+    "w": "خوش",
+    "lat": "khosh",
+    "m": "good, nice",
+    "ex": "خوش ريّال",
+    "tag": "daily"
+   },
+   {
+    "w": "دريشة",
+    "lat": "dirisha",
+    "m": "window",
+    "ex": "افتح الدريشة",
+    "tag": "home"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "neighbourhood",
+    "ex": "فريج الفاضل",
+    "tag": "home"
+   },
+   {
+    "w": "أمايا",
+    "lat": "umaya",
+    "m": "mum",
+    "ex": "أمايا تسلّم عليك",
+    "tag": "family"
+   },
+   {
+    "w": "يا حافظ",
+    "lat": "ya hafidh",
+    "m": "wow! good heavens!",
+    "ex": "يا حافظ شهالحر!",
+    "tag": "feelings"
+   },
+   {
+    "w": "زعلان",
+    "lat": "za‘lan",
+    "m": "upset",
+    "ex": "ليش زعلان؟",
+    "tag": "tricky",
+    "note": "in the Gulf it means cross or hurt, not only sad"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "b-kheir, allah ysalmak",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "هلا وغلا",
+    "sayLat": "hala w-ghala",
+    "reply": "هلا بيك",
+    "replyLat": "hala bik",
+    "when": "welcome"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "ما سوّينا شي",
+    "replyLat": "ma sawwena shay",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما يعرف الصقر يشويه",
+    "lat": "elli ma y‘arf es-sagr yishwih",
+    "m": "who doesn’t know a falcon grills it"
+   },
+   {
+    "p": "الصيت ولا الغنى",
+    "lat": "es-seet wala el-ghina",
+    "m": "a good name is worth more than wealth"
+   },
+   {
+    "p": "من صبر ظفر",
+    "lat": "man sabar dhafar",
+    "m": "patience brings victory"
+   }
+  ]
+ }
+}

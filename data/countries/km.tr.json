@@ -1,0 +1,266 @@
+{
+ "tagline": "Afrika ile Madagaskar arasında ay ve parfüm adaları",
+ "intro": [
+  "Komorlar, Hint Okyanusu’nda Mozambik ile Madagaskar arasında volkanik bir takımadadır; Büyük Komor, Anjuan ve Mohéli adalarından oluşur. Etkin Kartala volkanı, kumsallar ve yeşil ormanlar vardır.",
+  "İslam yüzyıllar önce Arabistan ve Doğu Afrika tüccarlarıyla geldi, halkın neredeyse tamamı Müslümandır. Arapça, Komorca ve Fransızcayla birlikte resmî dildir; bol ylang-ylang çiçeği yüzünden “parfüm adaları” denir."
+ ],
+ "facts": [
+  {
+   "k": "Adın anlamı",
+   "v": "Arapça “el-kamer”, ay"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Kartala volkanı, yaklaşık 2.360 m"
+  },
+  {
+   "k": "Adalar",
+   "v": "Büyük Komor, Anjuan ve Mohéli"
+  },
+  {
+   "k": "Sevilen yemek",
+   "v": "Hindistan cevizli balık ve pilav"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Büyük Komor (Ngazija)",
+   "desc": "Başkent Moroni ve Kartala volkanının bulunduğu en büyük ada."
+  },
+  {
+   "name": "Anjuan (Nzuvani)",
+   "desc": "Nehirler, şelaleler, ylang-ylang ve karanfil çiftlikleri adası."
+  },
+  {
+   "name": "Mohéli (Mvali)",
+   "desc": "En küçük ve en sakini; kaplumbağaların yumurtladığı deniz parkı."
+  }
+ ],
+ "places": [
+  {
+   "name": "Eski Cuma Camii",
+   "city": "Moroni",
+   "desc": "Limanda 17. yüzyılda yapılmış beyaz cami."
+  },
+  {
+   "name": "Kartala Dağı",
+   "city": "Büyük Komor",
+   "desc": "En büyük etkin volkanlardan; krateri çok geniştir."
+  },
+  {
+   "name": "Eski Mutsamudu",
+   "city": "Anjuan",
+   "desc": "Dar sokaklar ve Svahili üslubunda oymalı ahşap kapılar."
+  }
+ ],
+ "people": [
+  {
+   "name": "Said Muhammed Şeyh",
+   "years": "1904–1970",
+   "desc": "Bağımsızlık öncesi adaların önde gelen hekim ve siyasetçisi.",
+   "initial": "S"
+  },
+  {
+   "name": "Ahmed Abdullah",
+   "years": "1919–1989",
+   "desc": "1975’te Komorlar’ın bağımsızlığını ilan etti ve cumhurbaşkanı oldu.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Komor yemekleri deniz ve verimli topraktan gelir: balık, hindistan cevizi, muz ve manyok; karanfil ve vanilya kokulu.",
+ "food": [
+  {
+   "name": "Hindistan cevizli balık",
+   "region": "Tüm adalar",
+   "desc": "Hindistan cevizi sütü ve baharatla pişen balık; pilavla yenir."
+  },
+  {
+   "name": "Mataba",
+   "region": "Tüm adalar",
+   "desc": "Hindistan ceviziyle, bazen balıkla pişen dövülmüş manyok yaprakları."
+  },
+  {
+   "name": "Pilav",
+   "region": "Tüm adalar",
+   "when": "düğün ve bayram",
+   "desc": "Etli, tarçınlı, karanfilli ve kakuleli pilav."
+  },
+  {
+   "name": "Pişmiş muz",
+   "region": "Tüm adalar",
+   "desc": "Her öğüne eşlik eden haşlanmış ya da kızarmış yeşil muz."
+  },
+  {
+   "name": "Zencefil çayı",
+   "region": "Tüm adalar",
+   "desc": "Zencefil ve limon otlu çay."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Büyük Düğün",
+   "body": "“Anda”, erkeğin yıllarca biriktirdiği görkemli düğündür; onunla köyünde itibarlı biri olur."
+  },
+  {
+   "title": "Güzellik maskesi",
+   "body": "Kadınlar yüzlerine sandal ağacı ve mercandan sarı bir macun sürer; adı msindzano."
+  },
+  {
+   "title": "Kuran okulları",
+   "body": "Çocuklar okuldan önce, küçük yaşta Kuran okullarında hafızlığa başlar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Tarab",
+   "desc": "Ud, keman ve ritimle şarkı; Svahili tarabına yakındır, düğünlerde çalınır."
+  },
+  {
+   "name": "Medih",
+   "desc": "Mevlit ve kutlamalarda Peygamber ﷺ için söylenen methiyeler."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Ylang-ylang",
+   "place": "Anjuan",
+   "desc": "Dünyaca ünlü parfümlerde kullanılan bu çiçeğin yağının en büyük üreticilerinden."
+  },
+  {
+   "name": "Vanilya ve karanfil",
+   "place": "Tüm adalar",
+   "desc": "Yetiştirilip dünyaya ihraç edilen baharatlar."
+  },
+  {
+   "name": "Deniz kaplumbağaları",
+   "place": "Mohéli",
+   "desc": "Her yıl yumurtlamak için kumsallarına gelirler."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Komorca (Şikomori) Svahiliceye yakındır, içinde çok Arapça kelime vardır ve her adanın kendi lehçesi bulunur."
+  ],
+  "variants": [
+   {
+    "name": "Şingazica",
+    "say": "دجي؟",
+    "lat": "dje?",
+    "desc": "Tek kelimeyle “nasılsın?”"
+   },
+   {
+    "name": "Şinzuvani",
+    "say": "هباري؟",
+    "lat": "habari?",
+    "desc": "“Ne haber?”; Arapça “ahbar”dan."
+   }
+  ],
+  "funFact": "Komorlular karşılamak için “marhaba”, esenlik için “salama” der; Arapça dillerinde yaşar.",
+  "words": [
+   {
+    "w": "مرهبا",
+    "lat": "marhaba",
+    "m": "merhaba",
+    "ex": "مرهبا، كاريبو",
+    "tag": "daily"
+   },
+   {
+    "w": "إيوه",
+    "lat": "ewa",
+    "m": "evet",
+    "ex": "إيوه، ندجيما",
+    "tag": "daily"
+   },
+   {
+    "w": "مارحبا سانا",
+    "lat": "marahaba sana",
+    "m": "çok teşekkürler",
+    "ex": "مارحبا سانا",
+    "tag": "daily"
+   },
+   {
+    "w": "مامو",
+    "lat": "mama",
+    "m": "anne",
+    "ex": "مامو، دجي؟",
+    "tag": "family"
+   },
+   {
+    "w": "بابا",
+    "lat": "baba",
+    "m": "baba",
+    "ex": "بابا، دجي؟",
+    "tag": "family"
+   },
+   {
+    "w": "نْدرو",
+    "lat": "ndrovi",
+    "m": "muz",
+    "ex": "نْدرو نا سمكي",
+    "tag": "food"
+   },
+   {
+    "w": "ماجي",
+    "lat": "maji",
+    "m": "su",
+    "ex": "ماجي ندجيما",
+    "tag": "food"
+   },
+   {
+    "w": "داهو",
+    "lat": "daho",
+    "m": "ev",
+    "ex": "داهو لا بابا",
+    "tag": "home"
+   },
+   {
+    "w": "سلامة",
+    "lat": "salama",
+    "m": "esenlik, iyi",
+    "ex": "سلامة، الحمد لله",
+    "tag": "tricky",
+    "note": "Komorcada aynı anlamıyla kalmış Arapça kelime"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "دجي؟",
+    "sayLat": "dje?",
+    "reply": "ندجيما",
+    "replyLat": "ndjema",
+    "when": "hatır sormak: “iyiyim”"
+   },
+   {
+    "say": "كاريبو",
+    "sayLat": "karibu",
+    "reply": "مارحبا",
+    "replyLat": "marahaba",
+    "when": "misafiri karşılama"
+   },
+   {
+    "say": "السلام عليكم",
+    "sayLat": "as-salaamu ‘alaykum",
+    "reply": "وعليكم السلام",
+    "replyLat": "wa ‘alaykum as-salaam",
+    "when": "selam"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "قطرة بعد قطرة يمتلئ الإناء",
+    "lat": "Haba na haba hujaza kibaba",
+    "m": "damlaya damlaya göl olur"
+   },
+   {
+    "p": "يد واحدة لا تصفّق",
+    "lat": "Mkono mmoja haulei mwana",
+    "m": "tek el çocuk büyütemez"
+   },
+   {
+    "p": "العجلة من الشيطان",
+    "lat": "Haraka haraka haina baraka",
+    "m": "acele işe şeytan karışır"
+   }
+  ]
+ }
+}

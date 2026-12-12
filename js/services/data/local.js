@@ -108,6 +108,29 @@ export const data = {
     } catch { /* التخزين معطّل */ }
     return [...out];
   },
+  /** من سجّلوا حضورهم. محليًا: من سجّل على هذا الجهاز فقط. */
+  async getAttendees(meetingId) {
+    const me = store.get('session');
+    const out = [];
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k.startsWith(`awasir:rsvp:${meetingId}:`)) continue;
+        const r = store.get(k.slice('awasir:'.length));
+        const uid = k.slice(`awasir:rsvp:${meetingId}:`.length);
+        if (r?.going) out.push({ uid, name: uid === me?.uid ? me.name || '' : '', country: r.country || '' });
+      }
+    } catch { /* التخزين معطّل */ }
+    return out;
+  },
+  async getAttendance(meetingId) { return store.get('attendance', {})[meetingId] || null; },
+  async saveAttendance(meetingId, present) {
+    const all = store.get('attendance', {});
+    all[meetingId] = present;
+    store.set('attendance', all);
+  },
+  async getAllAttendance() { return store.get('attendance', {}); },
+
   /** عدد الحضور غير متاح محليًا: يظهر بعد ربط الخادم. */
   async getAttendeeCount() { return null; },
 

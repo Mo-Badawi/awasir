@@ -1,0 +1,341 @@
+{
+ "tagline": "Mutlu Yemen; imanın, hikmetin ve kahvenin yurdu",
+ "intro": [
+  "Yemen Arap Yarımadası’nın güneyindedir: yüksek dağlar ve yeşil teraslı tarlalar, Kızıldeniz kıyısındaki sıcak Tihame ovası, uzun Hadramut vadisi ve Umman Denizi’ndeki şaşırtıcı Sokotra adası.",
+  "Peygamber ﷺ “İman Yemenlidir, hikmet Yemenlidir” buyurdu. Pek çok Arap kabilesi Yemen’den çıktı; Hadramutlu tüccarlar İslam’ı Doğu Afrika’ya ve Güneydoğu Asya’ya yaydı; dünya kahveyi Muha limanından tanıdı."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Salta"
+  },
+  {
+   "k": "Simge ağaç",
+   "v": "Sokotra’nın ejder kanı ağacı"
+  },
+  {
+   "k": "İklim",
+   "v": "Dağlarda ılıman, kıyılarda sıcak ve nemli"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Nebi Şuayb Dağı, yaklaşık 3.666 m, yarımadanın en yükseği"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Sana ve yaylalar",
+   "desc": "Taş ve kerpiç evli dağ kasabaları; yamaçlarda kahve ve buğday terasları."
+  },
+  {
+   "name": "Aden ve güney",
+   "desc": "Eski bir yanardağ kraterindeki Aden limanı; Lahic ve Ebyen bahçeleri."
+  },
+  {
+   "name": "Tihame",
+   "desc": "Kızıldeniz kıyısında sıcak bir ova; Hudeyde ve Zebid, saz kulübeler ve hurmalar."
+  },
+  {
+   "name": "Hadramut",
+   "desc": "Çöl ile deniz arasında uzun bir vadi; Şibam, Terim ve Seyun buradadır; Hadramilər buradan dünyaya göç etti."
+  },
+  {
+   "name": "Sokotra",
+   "desc": "Umman Denizi’nde, bitkileri başka hiçbir yerde bulunmayan bir ada."
+  }
+ ],
+ "places": [
+  {
+   "name": "Eski Sana",
+   "city": "Sana",
+   "desc": "Beyaz alçıyla süslenmiş, kameriye pencereli kerpiç kule evler; Peygamber dönemine uzanan Ulu Cami."
+  },
+  {
+   "name": "Şibam Hadramut",
+   "city": "Hadramut",
+   "desc": "Asırlık kerpiç gökdelenler şehri; “çölün Manhattan’ı” denir."
+  },
+  {
+   "name": "Zebid",
+   "city": "Tihame",
+   "desc": "Bir zamanlar onlarca medresesi olan eski ilim şehri; Ulu Camii en eskilerdendir."
+  },
+  {
+   "name": "Sokotra Adası",
+   "city": "Umman Denizi",
+   "desc": "Şemsiye biçimli ejder kanı ağaçları, beyaz kumsallar ve yalnız orada görülen kuşlar."
+  }
+ ],
+ "people": [
+  {
+   "name": "Üveys el-Karanî",
+   "years": "h. 37’de vefat",
+   "desc": "Annesine bağlılığı için Peygamber’in ﷺ övdüğü Yemenli tabiî; sahabeye ondan dua istemeleri tavsiye edildi.",
+   "initial": "Ü"
+  },
+  {
+   "name": "İmam Şevkânî",
+   "years": "h. 1173–1250",
+   "desc": "Sana’nın âlimi ve kadısı; Neylü’l-Evtâr ve Fethu’l-Kadîr’in yazarı.",
+   "initial": "Ş"
+  },
+  {
+   "name": "Abdullah el-Berdûnî",
+   "years": "1929–1999",
+   "desc": "Zemar’lı âmâ şair; Yemen’in en büyüklerinden, ülkesini ve insanlarını gönül gözüyle anlattı.",
+   "initial": "B"
+  }
+ ],
+ "foodIntro": "Yemen yemekleri taş kaplarda ve tandırda pişer; aile yere oturup etrafında toplanır.",
+ "food": [
+  {
+   "name": "Salta",
+   "region": "Sana",
+   "when": "öğle yemeği",
+   "desc": "Taş tencerede kaynayan et suyu; üstünde çırpılmış çemen köpüğü, ekmekle yenir."
+  },
+  {
+   "name": "Mendi",
+   "region": "Hadramut",
+   "desc": "Et ya da tavuk, toprak altındaki bir çukurda pirincin üstünde pişer ve isli bir koku alır."
+  },
+  {
+   "name": "Fahsa",
+   "region": "Sana ve yaylalar",
+   "desc": "Didiklenmiş et, et suyu ve çemen; taş tencerede kaynar hâlde sunulur."
+  },
+  {
+   "name": "Bint es-sahn",
+   "region": "Tüm Yemen",
+   "desc": "Sade yağlı kat kat hamur; üstüne Yemen balı dökülür ve çörek otu serpilir."
+  },
+  {
+   "name": "Asida",
+   "region": "Köyler",
+   "when": "lohusalıkta, kışın",
+   "desc": "Pişmiş un hamurundan kubbe yapılır, ortasına sade yağ ve bal ya da et suyu dökülür."
+  },
+  {
+   "name": "Kışr",
+   "region": "Tüm Yemen",
+   "desc": "Kahve kabuğundan zencefil ve kakuleyle yapılan hafif, sıcak içecek."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Cenbiye",
+   "body": "Belde taşınan süslü kınlı eğri hançer; savaşın değil erkekliğin simgesi."
+  },
+  {
+   "title": "Zamil",
+   "body": "Misafir karşılamada, barışmada ve düğünlerde topluca okunan kısa dizeler."
+  },
+  {
+   "title": "Kameriyeler",
+   "body": "Pencerelerin üstündeki alçı ve renkli camdan yarım daire pencereler; geceleri ay gibi parlar."
+  },
+  {
+   "title": "Bal ikramı",
+   "body": "İyi bal misafire ikram olarak sunulur, düğünlerde ve ziyaretlerde hediye edilir."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Bera",
+   "desc": "Cenbiye dansı: erkek sıraları davul eşliğinde hızlanan adımlarla hançer sallar."
+  },
+  {
+   "name": "Hadrami dan",
+   "desc": "“Dan dan” diye başlayan doğaçlama şarkı; şairler gece sohbetlerinde yarışır."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Yemen kahvesi",
+   "place": "Haraz ve Beni Matar dağları",
+   "desc": "Dünya kahveyi Muha’dan tanıdı; “mocha” adı buradan gelir."
+  },
+  {
+   "name": "Duan balı",
+   "place": "Duan vadisi, Hadramut",
+   "desc": "Dünyanın en değerli ballarından sidr balı."
+  },
+  {
+   "name": "Yemen akiki",
+   "place": "Sana",
+   "desc": "Eskiden beri yüzük ve kolye yapılan kırmızı taş."
+  },
+  {
+   "name": "Kerpiç mimari",
+   "place": "Sana ve Hadramut",
+   "desc": "Demirsiz, kerpiç ve taştan yüksek kuleler; yüzyıllardır ayakta."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Yemen lehçeleri çok sayıda ve muhafazakârdır; hâlâ yaşayan eski fasih kelimeler barındırır. Sana, Aden, Taiz, Tihame ve Hadramut arasında farklılaşır."
+  ],
+  "variants": [
+   {
+    "name": "Sana",
+    "say": "مَه تِشتي؟",
+    "lat": "mah tishti?",
+    "desc": "“Mah” ne, “tişti” istiyorsun demektir; kaf “g” olur."
+   },
+   {
+    "name": "Hadramut",
+    "say": "إيش تِبا؟",
+    "lat": "eish tiba?",
+    "desc": "“Tiba” istiyorsun demektir, “abğa”dan gelir."
+   }
+  ],
+  "funFact": "Sana’da “maşi” “hayır, yok” demektir; Mısır’daki “tamam” anlamının tam tersi!",
+  "words": [
+   {
+    "w": "ذلحين",
+    "lat": "dhalhin",
+    "m": "şimdi",
+    "ex": "ذلحين با جي",
+    "tag": "daily"
+   },
+   {
+    "w": "يشتي",
+    "lat": "yishti",
+    "m": "istiyor",
+    "ex": "أشتي ماء",
+    "tag": "daily"
+   },
+   {
+    "w": "مَه",
+    "lat": "mah",
+    "m": "ne",
+    "ex": "مه قلت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ماشي",
+    "lat": "maashi",
+    "m": "hayır, yok",
+    "ex": "ماشي معي زلط",
+    "tag": "tricky",
+    "note": "Mısır’da “tamam” demektir"
+   },
+   {
+    "w": "زلط",
+    "lat": "zalat",
+    "m": "para",
+    "ex": "معك زلط؟",
+    "tag": "daily"
+   },
+   {
+    "w": "جَهّال",
+    "lat": "jahhaal",
+    "m": "çocuklar",
+    "ex": "الجهال في المدرسة",
+    "tag": "tricky",
+    "note": "“cahiller” anlamında değil"
+   },
+   {
+    "w": "قد",
+    "lat": "qad",
+    "m": "zaten, oldu",
+    "ex": "قد وصلت",
+    "tag": "daily"
+   },
+   {
+    "w": "حقّي",
+    "lat": "haqqi",
+    "m": "benim",
+    "ex": "هذا الكتاب حقّي",
+    "tag": "daily"
+   },
+   {
+    "w": "سار",
+    "lat": "saar",
+    "m": "gitti",
+    "ex": "سار السوق",
+    "tag": "daily"
+   },
+   {
+    "w": "عاد",
+    "lat": "‘aad",
+    "m": "hâlâ",
+    "ex": "عاده نائم",
+    "tag": "daily"
+   },
+   {
+    "w": "غُدوة",
+    "lat": "ghudwa",
+    "m": "yarın",
+    "ex": "نلتقي غدوة",
+    "tag": "daily"
+   },
+   {
+    "w": "مَرَة",
+    "lat": "mara",
+    "m": "eş, kadın",
+    "ex": "مرته من تعز",
+    "tag": "family"
+   },
+   {
+    "w": "بَيْت",
+    "lat": "beit",
+    "m": "ev ve aile",
+    "ex": "بيت فلان ناس طيبين",
+    "tag": "home"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف حالك؟",
+    "sayLat": "keif haalak?",
+    "reply": "بخير، الله يسلّمك",
+    "replyLat": "bikhair, allah ysallimak",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "مرحبا بك",
+    "sayLat": "marhaba bik",
+    "reply": "مرحبتين، الله يحييك",
+    "replyLat": "marhabtein, allah yhayyik",
+    "when": "karşılama"
+   },
+   {
+    "say": "صبّحك الله بالخير",
+    "sayLat": "sabbahak allah bil-khair",
+    "reply": "صبّحك الله بالنور",
+    "replyLat": "sabbahak allah bin-nour",
+    "when": "sabah selamı"
+   },
+   {
+    "say": "قد شبعت، الحمد لله",
+    "sayLat": "qad shabi‘t, el-hamdu lillah",
+    "reply": "بالهنا والعافية",
+    "replyLat": "bil-hana wal-‘afya",
+    "when": "yemekten sonra"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "يد ما تقدر تعضّها بوسها",
+    "lat": "yad ma tiqdar ta‘uddha bousha",
+    "m": "ısıramadığın eli öp"
+   },
+   {
+    "p": "الصاحب ساحب",
+    "lat": "es-saahib saahib",
+    "m": "arkadaş insanı kendi yoluna çeker"
+   },
+   {
+    "p": "من فات قديمه تاه",
+    "lat": "man faat qadimuh taah",
+    "m": "eskisini bırakan yolunu kaybeder"
+   },
+   {
+    "p": "كل إناء بما فيه ينضح",
+    "lat": "kull inaa’ bima fih yandah",
+    "m": "testi içinde ne varsa onu sızdırır"
+   }
+  ]
+ }
+}

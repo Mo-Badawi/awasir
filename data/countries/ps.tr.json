@@ -1,1011 +1,996 @@
 {
-  "intro": [
-    "Filistin küçük ama varlığı büyük bir topraktır; batıda Akdeniz’den doğuda Ürdün Nehri’ne uzanır. Burada Mescid-i Aksa vardır: ilk kıble, Mescid-i Haram ve Mescid-i Nebevi’den sonra ziyaret için yola çıkılan üçüncü mescit ve Peygamber Efendimiz’in ﷺ İsra ve Miraç yolculuğunun durağı.",
-    "Küçük bir alanda sahili, dağları, vadiyi ve çölü bir araya getirir: denizin kıyısındaki Yafa portakallarından Nablus ve El-Halil tepelerinin zeytinlerine, Ürdün Vadisi’ndeki Eriha hurmalıklarından güneydeki Nakab çölüne. Her bölgenin kendi lehçesi, yemeği ve işlemeli elbisesi vardır.",
-    "Milyonlarca Filistinli yurt dışında, Ürdün’de, Lübnan’da, Suriye’de, Körfez’de, Avrupa’da ve Amerika’da yaşar; mutfaklarını, işlemelerini, lehçelerini ve atasözlerini de yanlarında götürmüşlerdir. Filistinli bir ev, nerede olursa olsun, zahter ve zeytinyağı kokusundan tanınır."
-  ],
-  "facts": [
-    {
-      "k": "Başkent",
-      "v": "Kudüs (el-Kuds)"
-    },
-    {
-      "k": "Dil",
-      "v": "Arapça"
-    },
-    {
-      "k": "Dünyadaki Filistinliler",
-      "v": "14 milyonu aşkın (2023 tahminleri)"
-    },
-    {
-      "k": "Millî yemek",
-      "v": "Musahhan"
-    },
-    {
-      "k": "Simge ağaç",
-      "v": "Zeytin"
-    },
-    {
-      "k": "İklim",
-      "v": "Akdeniz iklimi: kurak yazlar, yağışlı kışlar"
-    },
-    {
-      "k": "Telefon kodu",
-      "v": "+970"
-    },
-    {
-      "k": "En alçak nokta",
-      "v": "Lut Gölü kıyısı, deniz seviyesinin yaklaşık 430 m altında"
-    }
-  ],
-  "regions": [
-    {
-      "name": "Celile",
-      "desc": "Yeşil kuzey: dağlar, pınarlar ve Taberiye Gölü. Nasıra, Safed ve Taberiye bu bölgededir; köyleri incir, zeytin ve nar ile tanınır."
-    },
-    {
-      "name": "Sahil",
-      "desc": "Yafa, Hayfa, Akka ve Gazze: deniz, balıkçılık ve portakal bahçeleri. Yumuşak bir şehir lehçesi konuşulan eski ticaret şehirleri."
-    },
-    {
-      "name": "Orta dağlık bölge",
-      "desc": "Kudüs, Ramallah, Nablus, El-Halil ve Beytüllahim: beyaz taş, bağlar ve zeytinlikler, eski kapalı çarşılar."
-    },
-    {
-      "name": "Ürdün Vadisi",
-      "desc": "Eriha ve vadi: kışın ülkenin en ılık yeri; hurma, muz ve turfanda sebzeler."
-    },
-    {
-      "name": "Nakab",
-      "desc": "Çöl güneyi ve şehri Birüssebi: bedevi hayatı, çadırlar ve develer, bedevi kahvesi ve unutulmaz bir cömertlik."
-    }
-  ],
-  "places": [
-    {
-      "name": "Mübarek Mescid-i Aksa",
-      "city": "Kudüs",
-      "desc": "Altın kubbesiyle Kubbetü’s-Sahra’yı ve Kıble Mescidi’ni içine alır. Cuma ve teravih namazlarında on binlerce kişiyi bir araya getirir."
-    },
-    {
-      "name": "Kudüs Eski Şehri",
-      "city": "Kudüs",
-      "desc": "Osmanlı surlarıyla çevrili taş sokaklar ve Şam Kapısı, Esbat Kapısı gibi meşhur kapılar. UNESCO Dünya Mirası listesindedir."
-    },
-    {
-      "name": "Harem-i İbrahimî",
-      "city": "El-Halil",
-      "desc": "Hz. İbrahim’in (a.s.) ve ailesinin makamlarını barındıran kadim bir cami. Şehir adını ondan alır: el-Halil, “Rahman’ın dostu”."
-    },
-    {
-      "name": "Doğuş Kilisesi",
-      "city": "Beytüllahim",
-      "desc": "Ayakta duran en eski kiliselerden biri; Hz. İsa’nın (a.s.) doğduğuna inanılan yerin üzerine inşa edilmiştir."
-    },
-    {
-      "name": "Eriha",
-      "city": "Ürdün Vadisi",
-      "desc": "Tarihin en eski yerleşik şehirlerinden biri; Tell es-Sultan ve meşhur mozaikleriyle Emevi Hişam Sarayı buradadır."
-    },
-    {
-      "name": "Lut Gölü",
-      "city": "Ürdün Vadisi",
-      "desc": "Karadaki en alçak nokta. Suyu o kadar tuzludur ki hiç çaba harcamadan suyun üstünde kalırsın."
-    },
-    {
-      "name": "Eski Akka",
-      "city": "Celile",
-      "desc": "Deniz surları Napolyon kuşatmasına direnen sahil şehri; Cezzar Camii ve Han el-Umdan buradadır. UNESCO Dünya Mirası listesindedir."
-    },
-    {
-      "name": "Eski Yafa",
-      "city": "Sahil",
-      "desc": "Dünyanın en eski limanlarından biri; Yafa portakalını Avrupa’ya ihraç etmesiyle meşhurdur."
-    },
-    {
-      "name": "Nablus Eski Şehri",
-      "city": "Nablus",
-      "desc": "Dar sokaklar, eski sabunhaneler ve Türk hamamları; Nablus künefesinin en meşhur dükkânları."
-    }
-  ],
-  "people": [
-    {
-      "name": "İmam Şâfiî",
-      "years": "150–204 H.",
-      "desc": "Gazze’de doğan imam, fakih ve şair. Gazze’ye özlemini şöyle dile getirmiştir: “Gerçekten Gazze toprağını özlüyorum, ayrılıktan sonra sükûtum beni ele verse de.”",
-      "initial": "Ş"
-    },
-    {
-      "name": "İbrahim Tukan",
-      "years": "1905–1941",
-      "desc": "Nablus’lu şair; Arapların her yerde söylediği “Mevtını” (Vatanım) marşını yazdı."
-    },
-    {
-      "name": "Fedva Tukan",
-      "years": "1917–2003",
-      "desc": "Nablus’lu şair ve İbrahim’in kız kardeşi, “Filistin’in şairi” olarak bilinir. “Dağlık Bir Yolculuk” adlı hatıratını yazdı."
-    },
-    {
-      "name": "Mahmud Derviş",
-      "years": "1941–2008",
-      "desc": "Celile’deki Birve köyünde doğan şair. En bilinen şiirlerinden biri “Anneme”dir: “Annemin ekmeğini, annemin kahvesini özlüyorum…”."
-    },
-    {
-      "name": "Gassan Kenefani",
-      "years": "1936–1972",
-      "desc": "Akka’da doğan yazar; romanları arasında “Güneşteki Adamlar” ve “Hayfa’ya Dönüş” vardır."
-    },
-    {
-      "name": "Edward Said",
-      "years": "1935–2003",
-      "desc": "Kudüs’te doğan düşünür ve eleştirmen; üniversitelerin Doğu imgesine bakışını değiştiren “Şarkiyatçılık” kitabının yazarı."
-    },
-    {
-      "name": "Halil Sekakini",
-      "years": "1878–1953",
-      "desc": "Kudüslü eğitimci ve yazar; modern eğitimin öncülerinden, kuşakları yetiştiren okuma kitaplarının yazarı."
-    }
-  ],
-  "foodIntro": "Neredeyse her yemekte zeytinyağı, tandır ekmeği ve misafiri üç kez doyurup uğurlayan bir cömertlik.",
-  "food": [
-    {
-      "name": "Musahhan",
-      "region": "Orta ve kuzey köyleri",
-      "when": "Yeni yağ mevsimi",
-      "desc": "Millî yemek: zeytinyağına bulanmış tabun ekmeği, üzerinde sumakla pişmiş bol soğan ve kızarmış tavuk. Elle yenir ve yeni zeytinyağını kutlamak için yapılır."
-    },
-    {
-      "name": "Makluba",
-      "region": "Her yer",
-      "when": "Cuma öğlesi",
-      "desc": "Etli ya da tavuklu pilav, kızarmış patlıcan ya da karnabaharla bir tencerede pişirilir, sonra herkesin önünde tepsiye ters çevrilir. Çevirme anı bir törendir; bütün çıkarsa alkış kopar."
-    },
-    {
-      "name": "Maftul",
-      "region": "Her yer",
-      "when": "Kış",
-      "desc": "Elde yuvarlanan buğday taneleri buharda pişirilir; tavuk suyu, nohut, arpacık soğan ve balkabağıyla servis edilir."
-    },
-    {
-      "name": "Nablus künefesi",
-      "region": "Nablus",
-      "when": "Her zaman",
-      "desc": "İnce ya da kalın tel kadayıfın altında, tuzu alınmış beyaz Nablus peyniri; fırınlanır, şerbetlenir ve fıstıkla süslenir. Başkenti tartışmasız Nablus’tur."
-    },
-    {
-      "name": "Halil kıdrası",
-      "region": "El-Halil",
-      "when": "Ziyafetler ve cumalar",
-      "desc": "Pirinç, et, nohut ve bütün sarımsak başları, bakır ya da toprak bir kapta tabun fırınında ağır ağır pişirilir, sonra ters çevrilip servis edilir."
-    },
-    {
-      "name": "Sumakiye",
-      "region": "Gazze",
-      "when": "Ramazan Bayramı",
-      "desc": "Sumak, tahin, pazı, et ve nohuttan yapılan Gazze yemeği; bayram sofrasında ekmekle soğuk yenir."
-    },
-    {
-      "name": "Zahter ve zeytinyağı",
-      "region": "Her ev",
-      "when": "Kahvaltı",
-      "desc": "Ekmek önce zeytinyağına, sonra sumak ve susamla karışık zahtere banılır. Zahterin hafızayı güçlendirdiği söylenir; öğrenciler sınav sabahı yer."
-    },
-    {
-      "name": "Cuma kahvaltısı",
-      "region": "Her yer",
-      "when": "Cuma sabahı",
-      "desc": "Yakındaki dükkândan humus, ful ve sıcak falafel; ekmek, soğan, biber ve turşuyla, bütün aile sofra başında."
-    },
-    {
-      "name": "Kudüs simidi (kaak)",
-      "region": "Kudüs",
-      "when": "Kahvaltı",
-      "desc": "Eski Şehir’deki satıcılardan alınan uzun, oval susamlı simit; yumurta, falafel ve zahterle yenir."
-    },
-    {
-      "name": "Yaprak sarma ve dolmalar",
-      "region": "Her yer",
-      "when": "Davetler",
-      "desc": "Pirinç ve etle sarılan asma yaprakları, kabak ve patlıcan dolmalarıyla birlikte tencerede et parçalarının üzerine dizilir."
-    },
-    {
-      "name": "Mamul ve bayram kurabiyesi",
-      "region": "Her yer",
-      "when": "Bayramlar",
-      "desc": "Aile kadınları bayramdan önce toplanıp yapar: hurma, ceviz ya da fıstıkla doldurulur, tahta kalıpla desenlenir. Evdeki kokusu bayramın yaklaştığını haber verir."
-    },
-    {
-      "name": "Katayef",
-      "region": "Her yer",
-      "when": "Ramazan",
-      "desc": "Ceviz ya da peynirle doldurulup kızartılan veya fırınlanan, şerbete batırılan küçük krepler. Satıcılarını Ramazan dışında pek göremezsin."
-    },
-    {
-      "name": "Akkub ve hubeyze",
-      "region": "Köyler",
-      "when": "İlkbahar",
-      "desc": "Ailelerin baharda dağlardan topladığı yabani bitkiler: dikenli akkub sabırla temizlenip yoğurt ya da yumurtayla pişirilir, hubeyze (ebegümeci) ıspanak gibi pişirilir."
-    },
-    {
-      "name": "Adaçaylı çay",
-      "region": "Her yer",
-      "when": "Yemekten sonra",
-      "desc": "İçine adaçayı yaprağı katılan çay; ona tam bir Filistin tadı verir. Öğle yemeğinden sonra ve misafire daha istemeden ikram edilir."
-    },
-    {
-      "name": "Sade kahve (kahve sade)",
-      "region": "Her yer",
-      "when": "Misafirlik ve özel günler",
-      "desc": "Kakuleli acı Arap kahvesi; küçük fincanlara azar azar dökülür. Düğünlerde, cahalarda ve taziyelerde kendine has adabı vardır."
-    }
-  ],
-  "traditions": [
-    {
-      "title": "Zeytin hasadı",
-      "body": "Ekim ve kasımda bütün aile toprağa çıkar: büyükler toplar, çocuklar yere düşen taneleri toplar, öğle yemeği ağaçların altında toprak üstünde yenir. Sonra yeni yağ mengeneye gider ve musahhanla kutlanır."
-    },
-    {
-      "title": "El-Avne (imece)",
-      "body": "Yardımlaşma geleneği: biri ev yaptığında ya da hasat geldiğinde komşular ve akrabalar karşılıksız yardıma koşar, ev sahibi de onları doyurur. Köylerde hâlâ yaşar."
-    },
-    {
-      "title": "Caha: kız isteme",
-      "body": "Damadın ailesinin büyükleri gelinin evine gider. Acı kahve dökülür ama büyükleri isteğini söyleyene kadar içmezler: “Size akraba olmaya geldik.” “Kahvenizi için” cevabı gelince iş tamamdır."
-    },
-    {
-      "title": "Kına gecesi ve sahra",
-      "body": "Düğünden önceki gece şarkılar ve zılgıtlar arasında geline kına yakılır; erkekler damadın gecesinde sahce ve debkeyle toplanır, köylerde bu günlerce sürebilir."
-    },
-    {
-      "title": "Zaffe ve debke",
-      "body": "Damat bazen alayda omuzlarda taşınır ve debke halkaları kurulur: el ele tutuşmuş bir sıra aynı ritimle yere vurur; mendil sallayan “levvih” halkayı yönetir."
-    },
-    {
-      "title": "İşlemeli elbise (sevb)",
-      "body": "Her bölgenin kendi renkleri ve desenleri vardır: beyaz üstüne kırmızı işlemeli Ramallah elbisesi, altın ve gümüş “kasab” telli Beytüllahim “kraliyet” elbisesi. Kadınlar elbiseden sahibinin hangi kasabadan olduğunu anlar. Filistin nakış sanatı 2021’den beri UNESCO Somut Olmayan Kültürel Miras listesindedir."
-    },
-    {
-      "title": "Puşi (kefiye)",
-      "body": "Siyah beyaz desenli hatta, çiftçinin ve bedevinin güneşe ve soğuğa karşı başörtüsüydü; sonra bütün dünyanın tanıdığı bir simge oldu."
-    },
-    {
-      "title": "Halk masalı (el-Hikâye)",
-      "body": "Kış gecelerinde nine başlar: “Kan ya ma kan…” (bir varmış bir yokmuş) ve gulyabaniyi, Cubeyne’yi ve akıllı Hasan’ı anlatır. Filistin masalı 2008’den beri UNESCO listesindedir."
-    },
-    {
-      "title": "Ramazan",
-      "body": "Davulcu sahurdan önce davuluyla dolaşır, fenerler sokakları süsler, her sofrada katayef vardır. Mescid-i Aksa’nın avlusunda iftar etmek her Filistinlinin dileğidir."
-    },
-    {
-      "title": "Bayram",
-      "body": "Bayram kurabiyeleri ve mamul günler önceden pişirilir, çocuklar yenilerini giyer, erkekler akraba evlerini dolaşır, çocuklar her amcadan ve dayıdan bayram harçlığı alır."
-    },
-    {
-      "title": "Tabak asla boş dönmez",
-      "body": "Komşun sana bir tabak yemek gönderirse onu asla boş geri verme: kendi yemeğinden ya da bir tatlıyla doldur. Böylece Ramazan boyunca tabaklar evler arasında dolaşır."
-    },
-    {
-      "title": "Divan ve misafirhane",
-      "body": "Her büyük ailenin bir divanı vardır; erkekleri özel günlerde ve taziyelerde orada toplanır, anlaşmazlıklar orada çözülür, misafirler kahveyle orada karşılanır."
-    }
-  ],
-  "songs": [
-    {
-      "name": "Zarif et-Tul",
-      "desc": "Köyünden ayrılan uzun boylu, yakışıklı bir genç ve onu soran kızlar hakkında bir şarkı. En meşhur düğün şarkılarından."
-    },
-    {
-      "name": "Cefra",
-      "desc": "“Cefra ya hal-rab’…”: dizeleri doğaçlama söylenen bir aşk şarkısı; her halk şairinin kendi Cefra’sı vardır."
-    },
-    {
-      "name": "Ala Dalona",
-      "desc": "Debkenin bir numaralı şarkısı; düğünlerde ve zeytin hasadında söylenir, kıtaları bitmez."
-    },
-    {
-      "name": "Vein a Ramallah",
-      "desc": "Ramallah yolu hakkında neşeli bir halk şarkısı; büyük küçük herkes söyler."
-    }
-  ],
-  "famousFor": [
-    {
-      "name": "Zeytinyağı",
-      "place": "Orta dağlık bölge ve Celile",
-      "desc": "Bazı köylerde binlerce yaşında olduğu söylenen zeytin ağaçları vardır; her köyün yağının, köylülerin tanıdığı bir tadı vardır."
-    },
-    {
-      "name": "Yafa portakalı",
-      "place": "Sahil",
-      "desc": "Kalın kabuklu, iri ve tatlı portakal; bir zamanlar Avrupa’ya ihraç edilirdi, adı bir markaya dönüştü."
-    },
-    {
-      "name": "El-Halil üzümü",
-      "place": "El-Halil",
-      "desc": "El-Halil bağları pek çok üzüm çeşidi verir; ondan pekmez, kuru üzüm ve pestil yapılır."
-    },
-    {
-      "name": "Nablus sabunu",
-      "place": "Nablus",
-      "desc": "Eski sabunhanelerde zeytinyağından yapılan ve kurusun diye içeride kuleler hâlinde istiflenen sabun."
-    },
-    {
-      "name": "El-Halil camı ve seramiği",
-      "place": "El-Halil",
-      "desc": "Mavi ve yeşil tonlarda elde üflenmiş cam ve mavi desenli seramik; aileler arasında yüzyıllardır kuşaktan kuşağa geçer."
-    },
-    {
-      "name": "Zeytin ağacı ve sedef",
-      "place": "Beytüllahim",
-      "desc": "Zeytin ağacından oyulan tespihler ve el işleri, bazıları sedef kakmalı."
-    },
-    {
-      "name": "Köy işlemeciliği",
-      "place": "Her yer",
-      "desc": "Elbiselerde, yastıklarda ve şallarda yıldızlar, serviler ve ağaçlar oluşturan küçük çarpı işler."
-    },
-    {
-      "name": "Puşi",
-      "place": "El-Halil",
-      "desc": "Filistin’deki son geleneksel puşi fabrikası El-Halil’dedir ve eski tezgâhlarla çalışır."
-    },
-    {
-      "name": "Nablus peyniri",
-      "place": "Nablus",
-      "desc": "Mahlep ve damla sakızıyla kaynatılan tuzlu beyaz peynir; künefenin temeli."
-    },
-    {
-      "name": "Eriha hurması",
-      "place": "Ürdün Vadisi",
-      "desc": "Eriha’nın hurmalıkları iri ve yumuşak Mecdul hurması verir."
-    }
-  ],
-  "dialect": {
-    "intro": [
-      "Filistin lehçesi Şam (Levant) lehçelerindendir; bu yüzden Ürdün, Suriye ve Lübnan’dan gelenler onu kolayca anlar. Ama tek bir lehçe değildir: konuşanın nereli olduğunu anlamak için “kaf” harfini nasıl söylediğine kulak vermen yeter.",
-      "Ortak özellikleri: “ne” için “şu”, “istiyorum” için “biddi”, “şimdi” için “hassa” ve geniş zamanlı fiillerin önüne gelen “b-”: “bahki” (konuşuyorum), “bokel” (yiyorum), “bruuh” (gidiyorum)."
-    ],
-    "variants": [
-      {
-        "name": "Şehirli",
-        "say": "ألب",
-        "desc": "Kaf hemzeye döner: “qalb” (kalp) “alb” olur, “qal” (dedi) “aal” olur. Kudüs, Yafa, Akka ve Nablus’ta.",
-        "lat": "alb"
-      },
-      {
-        "name": "Köylü (fellahi)",
-        "say": "كلب",
-        "desc": "Kaf “k” olur, kef ise “ç” olur: “qalb” “kalb” olur, “kifak” (nasılsın) “çifak” olur. Orta bölge ve Celile köylerinde.",
-        "lat": "kalb"
-      },
-      {
-        "name": "Bedevi",
-        "say": "گلب",
-        "desc": "Kaf sert bir “g” olur: “qalb” “galb” olur. Nakab’da ve bedeviler arasında.",
-        "lat": "galb"
-      }
-    ],
-    "funFact": "Yani aynı “qalb” (kalp) kelimesini Filistin’de üç şekilde duyabilirsin: alb, kalb ve galb. Arapçada “kelb” köpek demek olduğundan, bir köylü sana “ya kalbi” derse sana sövmüyor, “kalbim” diyor!",
-    "words": [
-      {
-        "w": "زاكي",
-        "m": "lezzetli",
-        "ex": "تسلم إيدك، الأكل كتير زاكي",
-        "tag": "food",
-        "lat": "zaaki"
-      },
-      {
-        "w": "شو",
-        "m": "ne",
-        "ex": "شو بدك تاكل؟",
-        "tag": "daily",
-        "lat": "shu"
-      },
-      {
-        "w": "بدّي",
-        "m": "istiyorum",
-        "ex": "بدّي أروح ع البيت",
-        "tag": "daily",
-        "lat": "biddi"
-      },
-      {
-        "w": "هسّا",
-        "m": "şimdi",
-        "ex": "هسّا جاي، استنّاني",
-        "tag": "daily",
-        "lat": "hassa",
-        "note": "“halla’” da denir"
-      },
-      {
-        "w": "منيح",
-        "m": "iyi",
-        "ex": "كيفك؟ منيح الحمد لله",
-        "tag": "daily",
-        "lat": "mnih"
-      },
-      {
-        "w": "كتير",
-        "m": "çok",
-        "ex": "مبسوط كتير",
-        "tag": "daily",
-        "lat": "ktiir"
-      },
-      {
-        "w": "إشي",
-        "m": "şey",
-        "ex": "بدك إشي من الدكان؟",
-        "tag": "daily",
-        "lat": "ishi",
-        "note": "“wala ishi” hiçbir şey demektir"
-      },
-      {
-        "w": "قدّيش",
-        "m": "kaç para, ne kadar",
-        "ex": "قدّيش حقها؟",
-        "tag": "daily",
-        "lat": "addeish"
-      },
-      {
-        "w": "وين",
-        "m": "nerede",
-        "ex": "وين رايح؟",
-        "tag": "daily",
-        "lat": "wein"
-      },
-      {
-        "w": "ليش",
-        "m": "neden",
-        "ex": "ليش زعلان؟",
-        "tag": "daily",
-        "lat": "leish"
-      },
-      {
-        "w": "هيك",
-        "m": "böyle",
-        "ex": "مش هيك بنعملها",
-        "tag": "daily",
-        "lat": "heik"
-      },
-      {
-        "w": "بلّش",
-        "m": "başladı",
-        "ex": "بلّش الدرس؟",
-        "tag": "daily",
-        "lat": "ballash"
-      },
-      {
-        "w": "عبين ما",
-        "m": "-ene kadar, o arada",
-        "ex": "استنى عبين ما أخلّص",
-        "tag": "daily",
-        "lat": "abein ma",
-        "note": "Ayrıca: labein ma, abal ma"
-      },
-      {
-        "w": "خلص",
-        "m": "bitti, yeter",
-        "ex": "خلص، فهمت عليك",
-        "tag": "daily",
-        "lat": "khalas"
-      },
-      {
-        "w": "دغري",
-        "m": "doğru, dosdoğru",
-        "ex": "امشي دغري وبعدين يمين",
-        "tag": "daily",
-        "lat": "doghri",
-        "note": "Türkçe “doğru” kelimesinden"
-      },
-      {
-        "w": "بلكي",
-        "m": "belki",
-        "ex": "بلكي بيجي بكرا",
-        "tag": "daily",
-        "lat": "balki"
-      },
-      {
-        "w": "عنجد",
-        "m": "gerçekten mi? ciddi mi?",
-        "ex": "عنجد؟ ما صدقت!",
-        "tag": "daily",
-        "lat": "anjad",
-        "note": "“an cidd”den: ciddiyetle"
-      },
-      {
-        "w": "منشان",
-        "m": "için, hatırına",
-        "ex": "عملتها منشانك",
-        "tag": "daily",
-        "lat": "minshan"
-      },
-      {
-        "w": "مزبوط",
-        "m": "doğru, tam olarak",
-        "ex": "كلامك مزبوط",
-        "tag": "daily",
-        "lat": "mazbout"
-      },
-      {
-        "w": "سيدي",
-        "m": "dedem",
-        "ex": "سيدي بحكيلنا قصص زمان",
-        "tag": "tricky",
-        "lat": "siidi",
-        "note": "Mağrip’te “sidi” “efendim” anlamında saygı ifadesidir"
-      },
-      {
-        "w": "ستّي",
-        "m": "ninem",
-        "ex": "ستّي بتعمل أطيب مقلوبة",
-        "tag": "family",
-        "lat": "sitti"
-      },
-      {
-        "w": "يمّا ويابا",
-        "m": "anneciğim ve babacığım (seslenirken)",
-        "ex": "يمّا، وين المفتاح؟",
-        "tag": "family",
-        "lat": "yamma w yaba"
-      },
-      {
-        "w": "زلمة",
-        "m": "adam",
-        "ex": "هاد زلمة طيب",
-        "tag": "family",
-        "lat": "zalame",
-        "note": "“Ya zalame!” şaşkınlık ünlemi olarak da kullanılır"
-      },
-      {
-        "w": "ختيار",
-        "m": "yaşlı adam",
-        "ex": "الختيار قاعد ع باب الدار",
-        "tag": "family",
-        "lat": "khityar",
-        "note": "Dişili: khityara"
-      },
-      {
-        "w": "حجّة",
-        "m": "yaşlı kadına saygı ifadesi",
-        "ex": "تفضلي يا حجّة",
-        "tag": "family",
-        "lat": "hajje",
-        "note": "Hacca gitmemiş olsa bile söylenir"
-      },
-      {
-        "w": "بِسّة",
-        "m": "kedi",
-        "ex": "البسّة أكلت السمكة",
-        "tag": "tricky",
-        "lat": "bisse",
-        "note": "Fethayla “bass” ise “sadece” demektir"
-      },
-      {
-        "w": "زهرة",
-        "m": "karnabahar",
-        "ex": "اليوم مقلوبة زهرة",
-        "tag": "tricky",
-        "lat": "zahra",
-        "note": "Çiçek değil!"
-      },
-      {
-        "w": "سكّر",
-        "m": "kapat (kapıyı)",
-        "ex": "سكّر الباب وراك",
-        "tag": "tricky",
-        "lat": "sakker",
-        "note": "Şekere de “sukkar” denir"
-      },
-      {
-        "w": "بندورة",
-        "m": "domates",
-        "ex": "سلطة بندورة وخيار",
-        "tag": "food",
-        "lat": "bandoora"
-      },
-      {
-        "w": "فقّوس",
-        "m": "uzun bir salatalık türü",
-        "ex": "فقّوس بلدي من الأرض",
-        "tag": "food",
-        "lat": "faqqous"
-      },
-      {
-        "w": "صحن",
-        "m": "tabak",
-        "ex": "جيب صحن ثاني للضيف",
-        "tag": "home",
-        "lat": "sahn"
-      },
-      {
-        "w": "طنجرة",
-        "m": "tencere",
-        "ex": "الطنجرة ع النار",
-        "tag": "home",
-        "lat": "tanjara"
-      },
-      {
-        "w": "كبّاية",
-        "m": "bardak",
-        "ex": "كبّاية مي لو سمحت",
-        "tag": "home",
-        "lat": "kubbaye"
-      },
-      {
-        "w": "بزبوز",
-        "m": "musluk",
-        "ex": "سكّر البزبوز",
-        "tag": "home",
-        "lat": "bazbouz"
-      },
-      {
-        "w": "شبّاك",
-        "m": "pencere",
-        "ex": "افتح الشبّاك شوي",
-        "tag": "home",
-        "lat": "shubbak"
-      },
-      {
-        "w": "تخت",
-        "m": "yatak",
-        "ex": "رتّب تختك",
-        "tag": "home",
-        "lat": "takht"
-      },
-      {
-        "w": "كندرة",
-        "m": "ayakkabı",
-        "ex": "اشلح كندرتك ع الباب",
-        "tag": "home",
-        "lat": "kundara"
-      },
-      {
-        "w": "جزدان",
-        "m": "cüzdan",
-        "ex": "نسيت جزداني بالسيارة",
-        "tag": "home",
-        "lat": "jizdan"
-      },
-      {
-        "w": "شنتة",
-        "m": "çanta",
-        "ex": "حطّ الكتب بالشنتة",
-        "tag": "home",
-        "lat": "shante"
-      },
-      {
-        "w": "شوب",
-        "m": "çok sıcak hava",
-        "ex": "اليوم شوب كتير",
-        "tag": "daily",
-        "lat": "shoob"
-      },
-      {
-        "w": "شلبي",
-        "m": "şık, yakışıklı",
-        "ex": "شو هالشلبي اليوم!",
-        "tag": "feelings",
-        "lat": "shalabi"
-      },
-      {
-        "w": "مبسوط",
-        "m": "mutlu, memnun",
-        "ex": "أنا مبسوط إنك إجيت",
-        "tag": "feelings",
-        "lat": "mabsout"
-      },
-      {
-        "w": "زعلان",
-        "m": "üzgün ya da kırgın",
-        "ex": "ليش زعلان مني؟",
-        "tag": "feelings",
-        "lat": "zaalan"
-      },
-      {
-        "w": "طقّ حنك",
-        "m": "boş laf, gevezelik",
-        "ex": "خلّينا من طقّ الحنك",
-        "tag": "feelings",
-        "lat": "ta’ hanak"
-      },
-      {
-        "w": "دشّر",
-        "m": "bırak",
-        "ex": "دشّرني بحالي",
-        "tag": "daily",
-        "lat": "dashshir"
-      },
-      {
-        "w": "يخزي العين",
-        "m": "nazarı savan bir övgü, “maşallah” gibi",
-        "ex": "يخزي العين، ابنك كبر",
-        "tag": "feelings",
-        "lat": "yikhzi el-ein"
-      }
-    ],
-    "phrases": [
-      {
-        "say": "مرحبا",
-        "reply": "مرحبتين، أهلين",
-        "when": "Her zaman söylenen olağan selam",
-        "sayLat": "marhaba",
-        "replyLat": "marhabtein, ahlein"
-      },
-      {
-        "say": "صباح الخير",
-        "reply": "صباح النور، صباح الفل",
-        "when": "Sabahları",
-        "sayLat": "sabah el-kheir",
-        "replyLat": "sabah en-nour, sabah el-full"
-      },
-      {
-        "say": "يعطيك العافية",
-        "reply": "الله يعافيك",
-        "when": "Çalışan ya da bir işten yorulan birine",
-        "sayLat": "yaatiik el-aafye",
-        "replyLat": "allah yaafiik"
-      },
-      {
-        "say": "صحتين",
-        "reply": "على قلبك",
-        "when": "Yemeği yeni bitiren birine",
-        "sayLat": "sahtein",
-        "replyLat": "ala albak"
-      },
-      {
-        "say": "دايمة",
-        "reply": "دايم الله",
-        "when": "Misafir yemekten sonra söyler: sofranız hep bereketli olsun",
-        "sayLat": "dayme",
-        "replyLat": "dayem allah"
-      },
-      {
-        "say": "الله يسلّم إيديكي",
-        "reply": "وإيديكي، بالهنا",
-        "when": "Yemeği yapana teşekkür",
-        "sayLat": "allah ysallem ideiki",
-        "replyLat": "w ideiki, bil-hana"
-      },
-      {
-        "say": "نعيمًا",
-        "reply": "الله ينعم عليك",
-        "when": "Banyodan ya da tıraştan çıkana (sıhhatler olsun)",
-        "sayLat": "naiiman",
-        "replyLat": "allah yinaam aleik"
-      },
-      {
-        "say": "مبروك",
-        "reply": "الله يبارك فيك، عقبالك",
-        "when": "Sevinçli günlerde ve başarılarda",
-        "sayLat": "mabrouk",
-        "replyLat": "allah ybarek fiik, uqbalak"
-      },
-      {
-        "say": "تفضّل",
-        "reply": "الله يزيد فضلك",
-        "when": "Biri seni evine ya da yemeğe buyur ettiğinde",
-        "sayLat": "tfaddal",
-        "replyLat": "allah yzid fadlak"
-      },
-      {
-        "say": "بدّي منك خدمة",
-        "reply": "ع راسي",
-        "when": "Biri senden bir ricada bulunduğunda: “baş üstüne”",
-        "sayLat": "biddi minnak khidme",
-        "replyLat": "ala raasi"
-      }
-    ],
-    "proverbs": [
-      {
-        "p": "الجار قبل الدار",
-        "m": "Kelimesi kelimesine: “ev almadan önce komşu”. Evini seçmeden önce komşunu seç.",
-        "lat": "el-jaar abl ed-daar"
-      },
-      {
-        "p": "إيد لحالها ما بتسقّف",
-        "m": "Kelimesi kelimesine: “tek el şaklamaz”. İş birliği olmadan hiçbir iş başarılmaz.",
-        "lat": "iid la-haalha ma bitsaqqif"
-      },
-      {
-        "p": "الزيت عمود البيت",
-        "m": "Kelimesi kelimesine: “yağ evin direğidir”. Zeytinyağı olan ev aç kalmaz.",
-        "lat": "ez-zeit amoud el-beit"
-      },
-      {
-        "p": "اللي ما بيعرف الصقر بيشويه",
-        "m": "Kelimesi kelimesine: “şahini tanımayan onu ızgara yapar”. Bir şeyin değerini bilmeyen onu harcar.",
-        "lat": "illi ma byaaref es-saqr byishwiih"
-      },
-      {
-        "p": "على قدّ لحافك مدّ إجريك",
-        "m": "Kelimesi kelimesine: “ayağını yorganına göre uzat”. Gücün yettiği kadar harca.",
-        "lat": "ala add lhaafak midd ijreik"
-      },
-      {
-        "p": "بكرا بيذوب التلج وبيبان المرج",
-        "m": "Kelimesi kelimesine: “yarın kar erir, çayır görünür”. Gerçek zamanla ortaya çıkar.",
-        "lat": "bukra bidoub et-talj w bibaan el-marj"
-      },
-      {
-        "p": "اسأل مجرّب ولا تسأل حكيم",
-        "m": "Kelimesi kelimesine: “tecrübeliye sor, hekime sorma”. Tecrübe, sözden üstündür.",
-        "lat": "isal mjarrib wala tisal hakiim"
-      },
-      {
-        "p": "القرد بعين أمه غزال",
-        "m": "Kelimesi kelimesine: “maymun anasının gözünde ceylandır”. Her anne çocuğunu en güzel görür.",
-        "lat": "el-ird b-ein immo ghazaal"
-      },
-      {
-        "p": "اللي بيدري بيدري، واللي ما بيدري بيقول كف عدس",
-        "m": "Kelimesi kelimesine: “bilen bilir, bilmeyen bir avuç mercimek der”. Hikâyenin tamamını bilmeyen, görünüşe göre hüküm verir.",
-        "lat": "illi bidri bidri, w illi ma bidri biqoul kaff adas"
-      },
-      {
-        "p": "قيراط حظ ولا فدّان شطارة",
-        "m": "Kelimesi kelimesine: “bir kırat şans, bir dönüm maharetten iyidir”. Biraz şans çok beceriyi yenebilir.",
-        "lat": "qiraat hazz wala faddan shaatra"
-      },
-      {
-        "p": "كل ديك على مزبلته صيّاح",
-        "m": "Kelimesi kelimesine: “her horoz kendi çöplüğünde öter”. Herkes kendi evinde cesurdur.",
-        "lat": "kull diik ala mazbalto sayyaah"
-      },
-      {
-        "p": "يا رايح كثّر ملايح",
-        "m": "Kelimesi kelimesine: “ey giden, iyiliği çoğalt”. Giderken güzel ayrıl ki güzel anılasın.",
-        "lat": "ya raayeh kaththir mlaayeh"
-      }
-    ]
+ "tagline": "Zeytinin ve portakalın yurdu, Peygamber’in ﷺ İsra yolculuğunun durağı",
+ "intro": [
+  "Filistin küçük ama varlığı büyük bir topraktır; batıda Akdeniz’den doğuda Ürdün Nehri’ne uzanır. Burada Mescid-i Aksa vardır: ilk kıble, Mescid-i Haram ve Mescid-i Nebevi’den sonra ziyaret için yola çıkılan üçüncü mescit ve Peygamber Efendimiz’in ﷺ İsra ve Miraç yolculuğunun durağı.",
+  "Küçük bir alanda sahili, dağları, vadiyi ve çölü bir araya getirir: denizin kıyısındaki Yafa portakallarından Nablus ve El-Halil tepelerinin zeytinlerine, Ürdün Vadisi’ndeki Eriha hurmalıklarından güneydeki Nakab çölüne. Her bölgenin kendi lehçesi, yemeği ve işlemeli elbisesi vardır.",
+  "Milyonlarca Filistinli yurt dışında, Ürdün’de, Lübnan’da, Suriye’de, Körfez’de, Avrupa’da ve Amerika’da yaşar; mutfaklarını, işlemelerini, lehçelerini ve atasözlerini de yanlarında götürmüşlerdir. Filistinli bir ev, nerede olursa olsun, zahter ve zeytinyağı kokusundan tanınır."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Musahhan"
   },
-  "lessons": [
-    {
-      "title": "Beş dakikada Filistinli gibi konuş",
-      "minutes": 5,
-      "summary": "Cümleni anında Filistin ağzına çeviren beş küçük kural.",
-      "body": [
-        "Sözlük ezberlemene gerek yok. Başlamak için bu beş kural yeter:",
-        {
-          "h": "1. Kısa sorular",
-          "p": [
-            "Ne → şu. Nerede → vein. Neden → leiş. Kaç → addeiş. Ne zaman → imta.",
-            "“Şu ismak? Vein sakin?” (Adın ne? Nerede oturuyorsun?)"
-          ]
-        },
-        {
-          "h": "2. İstemek ve zaman",
-          "p": [
-            "İstiyorum → biddi, istiyorsun → biddak. Şimdi → hassa. Yarın → bukra. Dün → imbareh.",
-            "“Biddi aruh hassa, u bukra başufak” (Şimdi gitmek istiyorum, yarın görüşürüz)"
-          ]
-        },
-        {
-          "h": "3. Fiilden önce “b-”",
-          "p": [
-            "Geniş zamanlı fiiller “b-” alır: konuşuyorum → bahki, yiyorsun → btokel, gidiyor → biruh.",
-            "“Bahki ma’ sitti kull yom” (Her gün ninemle konuşuyorum)"
-          ]
-        },
-        {
-          "h": "4. Olumsuzluk",
-          "p": [
-            "Fiilden önce “ma”: ma ba’ref (bilmiyorum), ma biddi (istemiyorum). İsim ve sıfattan önce “miş”: miş zaki (lezzetli değil), miş hun (burada değil)."
-          ]
-        },
-        {
-          "h": "5. Nezaket cevapları",
-          "p": [
-            "Sadece üçünü öğren: ya’tik el-afye → allah ya’fik. Sahtein → ala albak. Dayme → dayem allah. Bunlarla her Filistin evinin gönlünü kazanırsın."
-          ]
-        },
-        {
-          "h": "Şimdi dene",
-          "p": [
-            "“Şu biddak tokel hassa?” — “Biddi musahhan, vallahi zaki!” (Şimdi ne yemek istersin? — Musahhan, çok lezzetli!)"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Elbisenin dili: ilmekler ne anlatır?",
-      "minutes": 4,
-      "summary": "Bir kadının kasabası elbisesinden nasıl anlaşılır ve UNESCO onu neden listeye aldı.",
-      "body": [
-        "İşlemeli Filistin elbisesi (sevb) sadece bir giysi değil, bir kimlik kartıdır. Kadın, elbisesini aylarca kendi eliyle işler, renklerini ve desenlerini kasabasının tarzına göre seçerdi.",
-        {
-          "h": "Çarpı işi",
-          "p": [
-            "En bilinen ilmek çarpı işidir: X şeklinde kesişen iki iplik. Binlercesi bir araya gelerek yıldız, servi ağacı ya da yaprak oluşturur."
-          ]
-        },
-        {
-          "h": "Her kasabanın kendi rengi",
-          "p": [
-            "Ramallah elbisesi: beyaz keten üzerine sık kırmızı işleme.",
-            "Beytüllahim “kraliyet” elbisesi: koyu kumaş üzerine kıvrımlı desenlerle tutturulmuş altın ve gümüş kasab telleri.",
-            "El-Halil, Gazze ve Birüssebi’nin de ninelerin ilk bakışta tanıdığı başka renkleri ve desenleri vardır."
-          ]
-        },
-        {
-          "h": "Kabbe",
-          "p": [
-            "Elbisenin göğsündeki işlemeli parçaya “kabbe” denir. İşlemenin en zengin kısmıdır ve bazen eski bir elbiseden yenisine aktarılırdı."
-          ]
-        },
-        {
-          "h": "UNESCO listesinde",
-          "p": [
-            "2021’de “Filistin’de nakış sanatı: uygulamalar, beceriler, bilgiler ve ritüeller” UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi’ne alındı."
-          ]
-        },
-        {
-          "h": "Gruba bir soru",
-          "p": [
-            "Senin ülkende, giyeninin nereli olduğunu gösteren geleneksel bir kıyafet var mı? Fotoğrafını çek ve “Ülkemden bir fotoğraf”ta paylaş."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Zeytin mevsimi: tarihi belli olmayan bir bayram",
-      "minutes": 3,
-      "summary": "Filistinliler sonbaharda neden her şeyi bırakıp toprağa gider?",
-      "body": [
-        "Sonbaharda, genellikle ilk yağmurdan sonra hasat başlar. Bazı köy okulları öğrencilere ailelerine yardım etmeleri için izin verir; herkes şafaktan itibaren topraktadır.",
-        {
-          "h": "Hasat nasıl yapılır?",
-          "p": [
-            "Ağacın altına örtüler serilir, zeytinler elle toplanır ya da sopalarla hafifçe silkelenir, sonra yapraklardan ayıklanıp çuvallara doldurulur."
-          ]
-        },
-        {
-          "h": "El-Avne",
-          "p": [
-            "Kendi toprağını bitiren komşusuna yardım eder; öğle yemeği ağaçların altında yerdedir: ekmek, yağ, zahter, domates ve odun ateşinde demlenmiş çay."
-          ]
-        },
-        {
-          "h": "Mengene",
-          "p": [
-            "Çuvallar yağhaneye gider; sahibi yeşil yağın ilk damlalarını bekler. Sıcak tabun ekmeği ona banılır ve kutlama için musahhan pişirilir."
-          ]
-        },
-        {
-          "h": "Her şeyi anlatan bir atasözü",
-          "p": [
-            "“Ez-zeyt amud el-beyt” (yağ evin direğidir): bir küp yağı olan ev açlıktan korkmaz."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Sade kahve ve adabı",
-      "minutes": 3,
-      "summary": "Fincanını ne zaman sallarsın ve caha misafirleri kahvelerini neden hemen içmez?",
-      "body": [
-        "Sade kahve, kakuleli acı Arap kahvesidir; düğünlerde, cahalarda, taziyelerde ve aile divanlarında ikram edilir.",
-        {
-          "h": "Nasıl dökülür?",
-          "p": [
-            "Ev sahibi cezveyi (della) sol eliyle, fincanları sağ eliyle tutar, fincanın dibine biraz döker ve en yaşlıdan ya da sağındakinden başlar."
-          ]
-        },
-        {
-          "h": "“Yeter” nasıl denir?",
-          "p": [
-            "Ev sahibi, fincanı her boşalttığında doldurmaya devam eder; ta ki sen fincanı geri vermeden önce hafifçe sağa sola sallayana kadar. Bu, “bana yeter, teşekkürler” demektir."
-          ]
-        },
-        {
-          "h": "Cahada kahve",
-          "p": [
-            "Kız istemede ya da barışmada misafirlere kahve dökülür; misafirler fincanları önlerine koyar ve büyükleri isteğini söyleyene kadar içmez. Ev sahipleri “Kahvenizi için” deyince istek kabul edilmiştir."
-          ]
-        },
-        {
-          "h": "Gruba bir soru",
-          "p": [
-            "Senin ülkende misafire kahve ya da çay nasıl ikram edilir? “Yeter” anlamına gelen bir işaret var mı?"
-          ]
-        }
-      ]
-    }
+  {
+   "k": "Simge ağaç",
+   "v": "Zeytin"
+  },
+  {
+   "k": "İklim",
+   "v": "Akdeniz iklimi: kurak yazlar, yağışlı kışlar"
+  },
+  {
+   "k": "En alçak nokta",
+   "v": "Lut Gölü kıyısı, deniz seviyesinin yaklaşık 430 m altında"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Celile",
+   "desc": "Yeşil kuzey: dağlar, pınarlar ve Taberiye Gölü. Nasıra, Safed ve Taberiye bu bölgededir; köyleri incir, zeytin ve nar ile tanınır."
+  },
+  {
+   "name": "Sahil",
+   "desc": "Yafa, Hayfa, Akka ve Gazze: deniz, balıkçılık ve portakal bahçeleri. Yumuşak bir şehir lehçesi konuşulan eski ticaret şehirleri."
+  },
+  {
+   "name": "Orta dağlık bölge",
+   "desc": "Kudüs, Ramallah, Nablus, El-Halil ve Beytüllahim: beyaz taş, bağlar ve zeytinlikler, eski kapalı çarşılar."
+  },
+  {
+   "name": "Ürdün Vadisi",
+   "desc": "Eriha ve vadi: kışın ülkenin en ılık yeri; hurma, muz ve turfanda sebzeler."
+  },
+  {
+   "name": "Nakab",
+   "desc": "Çöl güneyi ve şehri Birüssebi: bedevi hayatı, çadırlar ve develer, bedevi kahvesi ve unutulmaz bir cömertlik."
+  }
+ ],
+ "places": [
+  {
+   "name": "Mübarek Mescid-i Aksa",
+   "city": "Kudüs",
+   "desc": "Altın kubbesiyle Kubbetü’s-Sahra’yı ve Kıble Mescidi’ni içine alır. Cuma ve teravih namazlarında on binlerce kişiyi bir araya getirir."
+  },
+  {
+   "name": "Kudüs Eski Şehri",
+   "city": "Kudüs",
+   "desc": "Osmanlı surlarıyla çevrili taş sokaklar ve Şam Kapısı, Esbat Kapısı gibi meşhur kapılar. UNESCO Dünya Mirası listesindedir."
+  },
+  {
+   "name": "Harem-i İbrahimî",
+   "city": "El-Halil",
+   "desc": "Hz. İbrahim’in (a.s.) ve ailesinin makamlarını barındıran kadim bir cami. Şehir adını ondan alır: el-Halil, “Rahman’ın dostu”."
+  },
+  {
+   "name": "Doğuş Kilisesi",
+   "city": "Beytüllahim",
+   "desc": "Ayakta duran en eski kiliselerden biri; Hz. İsa’nın (a.s.) doğduğuna inanılan yerin üzerine inşa edilmiştir."
+  },
+  {
+   "name": "Eriha",
+   "city": "Ürdün Vadisi",
+   "desc": "Tarihin en eski yerleşik şehirlerinden biri; Tell es-Sultan ve meşhur mozaikleriyle Emevi Hişam Sarayı buradadır."
+  },
+  {
+   "name": "Lut Gölü",
+   "city": "Ürdün Vadisi",
+   "desc": "Karadaki en alçak nokta. Suyu o kadar tuzludur ki hiç çaba harcamadan suyun üstünde kalırsın."
+  },
+  {
+   "name": "Eski Akka",
+   "city": "Celile",
+   "desc": "Deniz surları Napolyon kuşatmasına direnen sahil şehri; Cezzar Camii ve Han el-Umdan buradadır. UNESCO Dünya Mirası listesindedir."
+  },
+  {
+   "name": "Eski Yafa",
+   "city": "Sahil",
+   "desc": "Dünyanın en eski limanlarından biri; Yafa portakalını Avrupa’ya ihraç etmesiyle meşhurdur."
+  },
+  {
+   "name": "Nablus Eski Şehri",
+   "city": "Nablus",
+   "desc": "Dar sokaklar, eski sabunhaneler ve Türk hamamları; Nablus künefesinin en meşhur dükkânları."
+  }
+ ],
+ "people": [
+  {
+   "name": "İmam Şâfiî",
+   "years": "150–204 H.",
+   "desc": "Gazze’de doğan imam, fakih ve şair. Gazze’ye özlemini şöyle dile getirmiştir: “Gerçekten Gazze toprağını özlüyorum, ayrılıktan sonra sükûtum beni ele verse de.”",
+   "initial": "Ş"
+  },
+  {
+   "name": "İbrahim Tukan",
+   "years": "1905–1941",
+   "desc": "Nablus’lu şair; Arapların her yerde söylediği “Mevtını” (Vatanım) marşını yazdı."
+  },
+  {
+   "name": "Fedva Tukan",
+   "years": "1917–2003",
+   "desc": "Nablus’lu şair ve İbrahim’in kız kardeşi, “Filistin’in şairi” olarak bilinir. “Dağlık Bir Yolculuk” adlı hatıratını yazdı."
+  },
+  {
+   "name": "Mahmud Derviş",
+   "years": "1941–2008",
+   "desc": "Celile’deki Birve köyünde doğan şair. En bilinen şiirlerinden biri “Anneme”dir: “Annemin ekmeğini, annemin kahvesini özlüyorum…”."
+  },
+  {
+   "name": "Gassan Kenefani",
+   "years": "1936–1972",
+   "desc": "Akka’da doğan yazar; romanları arasında “Güneşteki Adamlar” ve “Hayfa’ya Dönüş” vardır."
+  },
+  {
+   "name": "Edward Said",
+   "years": "1935–2003",
+   "desc": "Kudüs’te doğan düşünür ve eleştirmen; üniversitelerin Doğu imgesine bakışını değiştiren “Şarkiyatçılık” kitabının yazarı."
+  },
+  {
+   "name": "Halil Sekakini",
+   "years": "1878–1953",
+   "desc": "Kudüslü eğitimci ve yazar; modern eğitimin öncülerinden, kuşakları yetiştiren okuma kitaplarının yazarı."
+  }
+ ],
+ "foodIntro": "Neredeyse her yemekte zeytinyağı, tandır ekmeği ve misafiri üç kez doyurup uğurlayan bir cömertlik.",
+ "food": [
+  {
+   "name": "Musahhan",
+   "region": "Orta ve kuzey köyleri",
+   "when": "Yeni yağ mevsimi",
+   "desc": "Millî yemek: zeytinyağına bulanmış tabun ekmeği, üzerinde sumakla pişmiş bol soğan ve kızarmış tavuk. Elle yenir ve yeni zeytinyağını kutlamak için yapılır."
+  },
+  {
+   "name": "Makluba",
+   "region": "Her yer",
+   "when": "Cuma öğlesi",
+   "desc": "Etli ya da tavuklu pilav, kızarmış patlıcan ya da karnabaharla bir tencerede pişirilir, sonra herkesin önünde tepsiye ters çevrilir. Çevirme anı bir törendir; bütün çıkarsa alkış kopar."
+  },
+  {
+   "name": "Maftul",
+   "region": "Her yer",
+   "when": "Kış",
+   "desc": "Elde yuvarlanan buğday taneleri buharda pişirilir; tavuk suyu, nohut, arpacık soğan ve balkabağıyla servis edilir."
+  },
+  {
+   "name": "Nablus künefesi",
+   "region": "Nablus",
+   "when": "Her zaman",
+   "desc": "İnce ya da kalın tel kadayıfın altında, tuzu alınmış beyaz Nablus peyniri; fırınlanır, şerbetlenir ve fıstıkla süslenir. Başkenti tartışmasız Nablus’tur."
+  },
+  {
+   "name": "Halil kıdrası",
+   "region": "El-Halil",
+   "when": "Ziyafetler ve cumalar",
+   "desc": "Pirinç, et, nohut ve bütün sarımsak başları, bakır ya da toprak bir kapta tabun fırınında ağır ağır pişirilir, sonra ters çevrilip servis edilir."
+  },
+  {
+   "name": "Sumakiye",
+   "region": "Gazze",
+   "when": "Ramazan Bayramı",
+   "desc": "Sumak, tahin, pazı, et ve nohuttan yapılan Gazze yemeği; bayram sofrasında ekmekle soğuk yenir."
+  },
+  {
+   "name": "Zahter ve zeytinyağı",
+   "region": "Her ev",
+   "when": "Kahvaltı",
+   "desc": "Ekmek önce zeytinyağına, sonra sumak ve susamla karışık zahtere banılır. Zahterin hafızayı güçlendirdiği söylenir; öğrenciler sınav sabahı yer."
+  },
+  {
+   "name": "Cuma kahvaltısı",
+   "region": "Her yer",
+   "when": "Cuma sabahı",
+   "desc": "Yakındaki dükkândan humus, ful ve sıcak falafel; ekmek, soğan, biber ve turşuyla, bütün aile sofra başında."
+  },
+  {
+   "name": "Kudüs simidi (kaak)",
+   "region": "Kudüs",
+   "when": "Kahvaltı",
+   "desc": "Eski Şehir’deki satıcılardan alınan uzun, oval susamlı simit; yumurta, falafel ve zahterle yenir."
+  },
+  {
+   "name": "Yaprak sarma ve dolmalar",
+   "region": "Her yer",
+   "when": "Davetler",
+   "desc": "Pirinç ve etle sarılan asma yaprakları, kabak ve patlıcan dolmalarıyla birlikte tencerede et parçalarının üzerine dizilir."
+  },
+  {
+   "name": "Mamul ve bayram kurabiyesi",
+   "region": "Her yer",
+   "when": "Bayramlar",
+   "desc": "Aile kadınları bayramdan önce toplanıp yapar: hurma, ceviz ya da fıstıkla doldurulur, tahta kalıpla desenlenir. Evdeki kokusu bayramın yaklaştığını haber verir."
+  },
+  {
+   "name": "Katayef",
+   "region": "Her yer",
+   "when": "Ramazan",
+   "desc": "Ceviz ya da peynirle doldurulup kızartılan veya fırınlanan, şerbete batırılan küçük krepler. Satıcılarını Ramazan dışında pek göremezsin."
+  },
+  {
+   "name": "Akkub ve hubeyze",
+   "region": "Köyler",
+   "when": "İlkbahar",
+   "desc": "Ailelerin baharda dağlardan topladığı yabani bitkiler: dikenli akkub sabırla temizlenip yoğurt ya da yumurtayla pişirilir, hubeyze (ebegümeci) ıspanak gibi pişirilir."
+  },
+  {
+   "name": "Adaçaylı çay",
+   "region": "Her yer",
+   "when": "Yemekten sonra",
+   "desc": "İçine adaçayı yaprağı katılan çay; ona tam bir Filistin tadı verir. Öğle yemeğinden sonra ve misafire daha istemeden ikram edilir."
+  },
+  {
+   "name": "Sade kahve (kahve sade)",
+   "region": "Her yer",
+   "when": "Misafirlik ve özel günler",
+   "desc": "Kakuleli acı Arap kahvesi; küçük fincanlara azar azar dökülür. Düğünlerde, cahalarda ve taziyelerde kendine has adabı vardır."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Zeytin hasadı",
+   "body": "Ekim ve kasımda bütün aile toprağa çıkar: büyükler toplar, çocuklar yere düşen taneleri toplar, öğle yemeği ağaçların altında toprak üstünde yenir. Sonra yeni yağ mengeneye gider ve musahhanla kutlanır."
+  },
+  {
+   "title": "El-Avne (imece)",
+   "body": "Yardımlaşma geleneği: biri ev yaptığında ya da hasat geldiğinde komşular ve akrabalar karşılıksız yardıma koşar, ev sahibi de onları doyurur. Köylerde hâlâ yaşar."
+  },
+  {
+   "title": "Caha: kız isteme",
+   "body": "Damadın ailesinin büyükleri gelinin evine gider. Acı kahve dökülür ama büyükleri isteğini söyleyene kadar içmezler: “Size akraba olmaya geldik.” “Kahvenizi için” cevabı gelince iş tamamdır."
+  },
+  {
+   "title": "Kına gecesi ve sahra",
+   "body": "Düğünden önceki gece şarkılar ve zılgıtlar arasında geline kına yakılır; erkekler damadın gecesinde sahce ve debkeyle toplanır, köylerde bu günlerce sürebilir."
+  },
+  {
+   "title": "Zaffe ve debke",
+   "body": "Damat bazen alayda omuzlarda taşınır ve debke halkaları kurulur: el ele tutuşmuş bir sıra aynı ritimle yere vurur; mendil sallayan “levvih” halkayı yönetir."
+  },
+  {
+   "title": "İşlemeli elbise (sevb)",
+   "body": "Her bölgenin kendi renkleri ve desenleri vardır: beyaz üstüne kırmızı işlemeli Ramallah elbisesi, altın ve gümüş “kasab” telli Beytüllahim “kraliyet” elbisesi. Kadınlar elbiseden sahibinin hangi kasabadan olduğunu anlar. Filistin nakış sanatı 2021’den beri UNESCO Somut Olmayan Kültürel Miras listesindedir."
+  },
+  {
+   "title": "Puşi (kefiye)",
+   "body": "Siyah beyaz desenli hatta, çiftçinin ve bedevinin güneşe ve soğuğa karşı başörtüsüydü; sonra bütün dünyanın tanıdığı bir simge oldu."
+  },
+  {
+   "title": "Halk masalı (el-Hikâye)",
+   "body": "Kış gecelerinde nine başlar: “Kan ya ma kan…” (bir varmış bir yokmuş) ve gulyabaniyi, Cubeyne’yi ve akıllı Hasan’ı anlatır. Filistin masalı 2008’den beri UNESCO listesindedir."
+  },
+  {
+   "title": "Ramazan",
+   "body": "Davulcu sahurdan önce davuluyla dolaşır, fenerler sokakları süsler, her sofrada katayef vardır. Mescid-i Aksa’nın avlusunda iftar etmek her Filistinlinin dileğidir."
+  },
+  {
+   "title": "Bayram",
+   "body": "Bayram kurabiyeleri ve mamul günler önceden pişirilir, çocuklar yenilerini giyer, erkekler akraba evlerini dolaşır, çocuklar her amcadan ve dayıdan bayram harçlığı alır."
+  },
+  {
+   "title": "Tabak asla boş dönmez",
+   "body": "Komşun sana bir tabak yemek gönderirse onu asla boş geri verme: kendi yemeğinden ya da bir tatlıyla doldur. Böylece Ramazan boyunca tabaklar evler arasında dolaşır."
+  },
+  {
+   "title": "Divan ve misafirhane",
+   "body": "Her büyük ailenin bir divanı vardır; erkekleri özel günlerde ve taziyelerde orada toplanır, anlaşmazlıklar orada çözülür, misafirler kahveyle orada karşılanır."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Zarif et-Tul",
+   "desc": "Köyünden ayrılan uzun boylu, yakışıklı bir genç ve onu soran kızlar hakkında bir şarkı. En meşhur düğün şarkılarından."
+  },
+  {
+   "name": "Cefra",
+   "desc": "“Cefra ya hal-rab’…”: dizeleri doğaçlama söylenen bir aşk şarkısı; her halk şairinin kendi Cefra’sı vardır."
+  },
+  {
+   "name": "Ala Dalona",
+   "desc": "Debkenin bir numaralı şarkısı; düğünlerde ve zeytin hasadında söylenir, kıtaları bitmez."
+  },
+  {
+   "name": "Vein a Ramallah",
+   "desc": "Ramallah yolu hakkında neşeli bir halk şarkısı; büyük küçük herkes söyler."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Zeytinyağı",
+   "place": "Orta dağlık bölge ve Celile",
+   "desc": "Bazı köylerde binlerce yaşında olduğu söylenen zeytin ağaçları vardır; her köyün yağının, köylülerin tanıdığı bir tadı vardır."
+  },
+  {
+   "name": "Yafa portakalı",
+   "place": "Sahil",
+   "desc": "Kalın kabuklu, iri ve tatlı portakal; bir zamanlar Avrupa’ya ihraç edilirdi, adı bir markaya dönüştü."
+  },
+  {
+   "name": "El-Halil üzümü",
+   "place": "El-Halil",
+   "desc": "El-Halil bağları pek çok üzüm çeşidi verir; ondan pekmez, kuru üzüm ve pestil yapılır."
+  },
+  {
+   "name": "Nablus sabunu",
+   "place": "Nablus",
+   "desc": "Eski sabunhanelerde zeytinyağından yapılan ve kurusun diye içeride kuleler hâlinde istiflenen sabun."
+  },
+  {
+   "name": "El-Halil camı ve seramiği",
+   "place": "El-Halil",
+   "desc": "Mavi ve yeşil tonlarda elde üflenmiş cam ve mavi desenli seramik; aileler arasında yüzyıllardır kuşaktan kuşağa geçer."
+  },
+  {
+   "name": "Zeytin ağacı ve sedef",
+   "place": "Beytüllahim",
+   "desc": "Zeytin ağacından oyulan tespihler ve el işleri, bazıları sedef kakmalı."
+  },
+  {
+   "name": "Köy işlemeciliği",
+   "place": "Her yer",
+   "desc": "Elbiselerde, yastıklarda ve şallarda yıldızlar, serviler ve ağaçlar oluşturan küçük çarpı işler."
+  },
+  {
+   "name": "Puşi",
+   "place": "El-Halil",
+   "desc": "Filistin’deki son geleneksel puşi fabrikası El-Halil’dedir ve eski tezgâhlarla çalışır."
+  },
+  {
+   "name": "Nablus peyniri",
+   "place": "Nablus",
+   "desc": "Mahlep ve damla sakızıyla kaynatılan tuzlu beyaz peynir; künefenin temeli."
+  },
+  {
+   "name": "Eriha hurması",
+   "place": "Ürdün Vadisi",
+   "desc": "Eriha’nın hurmalıkları iri ve yumuşak Mecdul hurması verir."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Filistin lehçesi Şam (Levant) lehçelerindendir; bu yüzden Ürdün, Suriye ve Lübnan’dan gelenler onu kolayca anlar. Ama tek bir lehçe değildir: konuşanın nereli olduğunu anlamak için “kaf” harfini nasıl söylediğine kulak vermen yeter.",
+   "Ortak özellikleri: “ne” için “şu”, “istiyorum” için “biddi”, “şimdi” için “hassa” ve geniş zamanlı fiillerin önüne gelen “b-”: “bahki” (konuşuyorum), “bokel” (yiyorum), “bruuh” (gidiyorum)."
+  ],
+  "variants": [
+   {
+    "name": "Şehirli",
+    "say": "ألب",
+    "desc": "Kaf hemzeye döner: “qalb” (kalp) “alb” olur, “qal” (dedi) “aal” olur. Kudüs, Yafa, Akka ve Nablus’ta.",
+    "lat": "alb"
+   },
+   {
+    "name": "Köylü (fellahi)",
+    "say": "كلب",
+    "desc": "Kaf “k” olur, kef ise “ç” olur: “qalb” “kalb” olur, “kifak” (nasılsın) “çifak” olur. Orta bölge ve Celile köylerinde.",
+    "lat": "kalb"
+   },
+   {
+    "name": "Bedevi",
+    "say": "گلب",
+    "desc": "Kaf sert bir “g” olur: “qalb” “galb” olur. Nakab’da ve bedeviler arasında.",
+    "lat": "galb"
+   }
+  ],
+  "funFact": "Yani aynı “qalb” (kalp) kelimesini Filistin’de üç şekilde duyabilirsin: alb, kalb ve galb. Arapçada “kelb” köpek demek olduğundan, bir köylü sana “ya kalbi” derse sana sövmüyor, “kalbim” diyor!",
+  "words": [
+   {
+    "w": "زاكي",
+    "m": "lezzetli",
+    "ex": "تسلم إيدك، الأكل كتير زاكي",
+    "tag": "food",
+    "lat": "zaaki"
+   },
+   {
+    "w": "شو",
+    "m": "ne",
+    "ex": "شو بدك تاكل؟",
+    "tag": "daily",
+    "lat": "shu"
+   },
+   {
+    "w": "بدّي",
+    "m": "istiyorum",
+    "ex": "بدّي أروح ع البيت",
+    "tag": "daily",
+    "lat": "biddi"
+   },
+   {
+    "w": "هسّا",
+    "m": "şimdi",
+    "ex": "هسّا جاي، استنّاني",
+    "tag": "daily",
+    "lat": "hassa",
+    "note": "“halla’” da denir"
+   },
+   {
+    "w": "منيح",
+    "m": "iyi",
+    "ex": "كيفك؟ منيح الحمد لله",
+    "tag": "daily",
+    "lat": "mnih"
+   },
+   {
+    "w": "كتير",
+    "m": "çok",
+    "ex": "مبسوط كتير",
+    "tag": "daily",
+    "lat": "ktiir"
+   },
+   {
+    "w": "إشي",
+    "m": "şey",
+    "ex": "بدك إشي من الدكان؟",
+    "tag": "daily",
+    "lat": "ishi",
+    "note": "“wala ishi” hiçbir şey demektir"
+   },
+   {
+    "w": "قدّيش",
+    "m": "kaç para, ne kadar",
+    "ex": "قدّيش حقها؟",
+    "tag": "daily",
+    "lat": "addeish"
+   },
+   {
+    "w": "وين",
+    "m": "nerede",
+    "ex": "وين رايح؟",
+    "tag": "daily",
+    "lat": "wein"
+   },
+   {
+    "w": "ليش",
+    "m": "neden",
+    "ex": "ليش زعلان؟",
+    "tag": "daily",
+    "lat": "leish"
+   },
+   {
+    "w": "هيك",
+    "m": "böyle",
+    "ex": "مش هيك بنعملها",
+    "tag": "daily",
+    "lat": "heik"
+   },
+   {
+    "w": "بلّش",
+    "m": "başladı",
+    "ex": "بلّش الدرس؟",
+    "tag": "daily",
+    "lat": "ballash"
+   },
+   {
+    "w": "عبين ما",
+    "m": "-ene kadar, o arada",
+    "ex": "استنى عبين ما أخلّص",
+    "tag": "daily",
+    "lat": "abein ma",
+    "note": "Ayrıca: labein ma, abal ma"
+   },
+   {
+    "w": "خلص",
+    "m": "bitti, yeter",
+    "ex": "خلص، فهمت عليك",
+    "tag": "daily",
+    "lat": "khalas"
+   },
+   {
+    "w": "دغري",
+    "m": "doğru, dosdoğru",
+    "ex": "امشي دغري وبعدين يمين",
+    "tag": "daily",
+    "lat": "doghri",
+    "note": "Türkçe “doğru” kelimesinden"
+   },
+   {
+    "w": "بلكي",
+    "m": "belki",
+    "ex": "بلكي بيجي بكرا",
+    "tag": "daily",
+    "lat": "balki"
+   },
+   {
+    "w": "عنجد",
+    "m": "gerçekten mi? ciddi mi?",
+    "ex": "عنجد؟ ما صدقت!",
+    "tag": "daily",
+    "lat": "anjad",
+    "note": "“an cidd”den: ciddiyetle"
+   },
+   {
+    "w": "منشان",
+    "m": "için, hatırına",
+    "ex": "عملتها منشانك",
+    "tag": "daily",
+    "lat": "minshan"
+   },
+   {
+    "w": "مزبوط",
+    "m": "doğru, tam olarak",
+    "ex": "كلامك مزبوط",
+    "tag": "daily",
+    "lat": "mazbout"
+   },
+   {
+    "w": "سيدي",
+    "m": "dedem",
+    "ex": "سيدي بحكيلنا قصص زمان",
+    "tag": "tricky",
+    "lat": "siidi",
+    "note": "Mağrip’te “sidi” “efendim” anlamında saygı ifadesidir"
+   },
+   {
+    "w": "ستّي",
+    "m": "ninem",
+    "ex": "ستّي بتعمل أطيب مقلوبة",
+    "tag": "family",
+    "lat": "sitti"
+   },
+   {
+    "w": "يمّا ويابا",
+    "m": "anneciğim ve babacığım (seslenirken)",
+    "ex": "يمّا، وين المفتاح؟",
+    "tag": "family",
+    "lat": "yamma w yaba"
+   },
+   {
+    "w": "زلمة",
+    "m": "adam",
+    "ex": "هاد زلمة طيب",
+    "tag": "family",
+    "lat": "zalame",
+    "note": "“Ya zalame!” şaşkınlık ünlemi olarak da kullanılır"
+   },
+   {
+    "w": "ختيار",
+    "m": "yaşlı adam",
+    "ex": "الختيار قاعد ع باب الدار",
+    "tag": "family",
+    "lat": "khityar",
+    "note": "Dişili: khityara"
+   },
+   {
+    "w": "حجّة",
+    "m": "yaşlı kadına saygı ifadesi",
+    "ex": "تفضلي يا حجّة",
+    "tag": "family",
+    "lat": "hajje",
+    "note": "Hacca gitmemiş olsa bile söylenir"
+   },
+   {
+    "w": "بِسّة",
+    "m": "kedi",
+    "ex": "البسّة أكلت السمكة",
+    "tag": "tricky",
+    "lat": "bisse",
+    "note": "Fethayla “bass” ise “sadece” demektir"
+   },
+   {
+    "w": "زهرة",
+    "m": "karnabahar",
+    "ex": "اليوم مقلوبة زهرة",
+    "tag": "tricky",
+    "lat": "zahra",
+    "note": "Çiçek değil!"
+   },
+   {
+    "w": "سكّر",
+    "m": "kapat (kapıyı)",
+    "ex": "سكّر الباب وراك",
+    "tag": "tricky",
+    "lat": "sakker",
+    "note": "Şekere de “sukkar” denir"
+   },
+   {
+    "w": "بندورة",
+    "m": "domates",
+    "ex": "سلطة بندورة وخيار",
+    "tag": "food",
+    "lat": "bandoora"
+   },
+   {
+    "w": "فقّوس",
+    "m": "uzun bir salatalık türü",
+    "ex": "فقّوس بلدي من الأرض",
+    "tag": "food",
+    "lat": "faqqous"
+   },
+   {
+    "w": "صحن",
+    "m": "tabak",
+    "ex": "جيب صحن ثاني للضيف",
+    "tag": "home",
+    "lat": "sahn"
+   },
+   {
+    "w": "طنجرة",
+    "m": "tencere",
+    "ex": "الطنجرة ع النار",
+    "tag": "home",
+    "lat": "tanjara"
+   },
+   {
+    "w": "كبّاية",
+    "m": "bardak",
+    "ex": "كبّاية مي لو سمحت",
+    "tag": "home",
+    "lat": "kubbaye"
+   },
+   {
+    "w": "بزبوز",
+    "m": "musluk",
+    "ex": "سكّر البزبوز",
+    "tag": "home",
+    "lat": "bazbouz"
+   },
+   {
+    "w": "شبّاك",
+    "m": "pencere",
+    "ex": "افتح الشبّاك شوي",
+    "tag": "home",
+    "lat": "shubbak"
+   },
+   {
+    "w": "تخت",
+    "m": "yatak",
+    "ex": "رتّب تختك",
+    "tag": "home",
+    "lat": "takht"
+   },
+   {
+    "w": "كندرة",
+    "m": "ayakkabı",
+    "ex": "اشلح كندرتك ع الباب",
+    "tag": "home",
+    "lat": "kundara"
+   },
+   {
+    "w": "جزدان",
+    "m": "cüzdan",
+    "ex": "نسيت جزداني بالسيارة",
+    "tag": "home",
+    "lat": "jizdan"
+   },
+   {
+    "w": "شنتة",
+    "m": "çanta",
+    "ex": "حطّ الكتب بالشنتة",
+    "tag": "home",
+    "lat": "shante"
+   },
+   {
+    "w": "شوب",
+    "m": "çok sıcak hava",
+    "ex": "اليوم شوب كتير",
+    "tag": "daily",
+    "lat": "shoob"
+   },
+   {
+    "w": "شلبي",
+    "m": "şık, yakışıklı",
+    "ex": "شو هالشلبي اليوم!",
+    "tag": "feelings",
+    "lat": "shalabi"
+   },
+   {
+    "w": "مبسوط",
+    "m": "mutlu, memnun",
+    "ex": "أنا مبسوط إنك إجيت",
+    "tag": "feelings",
+    "lat": "mabsout"
+   },
+   {
+    "w": "زعلان",
+    "m": "üzgün ya da kırgın",
+    "ex": "ليش زعلان مني؟",
+    "tag": "feelings",
+    "lat": "zaalan"
+   },
+   {
+    "w": "طقّ حنك",
+    "m": "boş laf, gevezelik",
+    "ex": "خلّينا من طقّ الحنك",
+    "tag": "feelings",
+    "lat": "ta’ hanak"
+   },
+   {
+    "w": "دشّر",
+    "m": "bırak",
+    "ex": "دشّرني بحالي",
+    "tag": "daily",
+    "lat": "dashshir"
+   },
+   {
+    "w": "يخزي العين",
+    "m": "nazarı savan bir övgü, “maşallah” gibi",
+    "ex": "يخزي العين، ابنك كبر",
+    "tag": "feelings",
+    "lat": "yikhzi el-ein"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "مرحبا",
+    "reply": "مرحبتين، أهلين",
+    "when": "Her zaman söylenen olağan selam",
+    "sayLat": "marhaba",
+    "replyLat": "marhabtein, ahlein"
+   },
+   {
+    "say": "صباح الخير",
+    "reply": "صباح النور، صباح الفل",
+    "when": "Sabahları",
+    "sayLat": "sabah el-kheir",
+    "replyLat": "sabah en-nour, sabah el-full"
+   },
+   {
+    "say": "يعطيك العافية",
+    "reply": "الله يعافيك",
+    "when": "Çalışan ya da bir işten yorulan birine",
+    "sayLat": "yaatiik el-aafye",
+    "replyLat": "allah yaafiik"
+   },
+   {
+    "say": "صحتين",
+    "reply": "على قلبك",
+    "when": "Yemeği yeni bitiren birine",
+    "sayLat": "sahtein",
+    "replyLat": "ala albak"
+   },
+   {
+    "say": "دايمة",
+    "reply": "دايم الله",
+    "when": "Misafir yemekten sonra söyler: sofranız hep bereketli olsun",
+    "sayLat": "dayme",
+    "replyLat": "dayem allah"
+   },
+   {
+    "say": "الله يسلّم إيديكي",
+    "reply": "وإيديكي، بالهنا",
+    "when": "Yemeği yapana teşekkür",
+    "sayLat": "allah ysallem ideiki",
+    "replyLat": "w ideiki, bil-hana"
+   },
+   {
+    "say": "نعيمًا",
+    "reply": "الله ينعم عليك",
+    "when": "Banyodan ya da tıraştan çıkana (sıhhatler olsun)",
+    "sayLat": "naiiman",
+    "replyLat": "allah yinaam aleik"
+   },
+   {
+    "say": "مبروك",
+    "reply": "الله يبارك فيك، عقبالك",
+    "when": "Sevinçli günlerde ve başarılarda",
+    "sayLat": "mabrouk",
+    "replyLat": "allah ybarek fiik, uqbalak"
+   },
+   {
+    "say": "تفضّل",
+    "reply": "الله يزيد فضلك",
+    "when": "Biri seni evine ya da yemeğe buyur ettiğinde",
+    "sayLat": "tfaddal",
+    "replyLat": "allah yzid fadlak"
+   },
+   {
+    "say": "بدّي منك خدمة",
+    "reply": "ع راسي",
+    "when": "Biri senden bir ricada bulunduğunda: “baş üstüne”",
+    "sayLat": "biddi minnak khidme",
+    "replyLat": "ala raasi"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجار قبل الدار",
+    "m": "Kelimesi kelimesine: “ev almadan önce komşu”. Evini seçmeden önce komşunu seç.",
+    "lat": "el-jaar abl ed-daar"
+   },
+   {
+    "p": "إيد لحالها ما بتسقّف",
+    "m": "Kelimesi kelimesine: “tek el şaklamaz”. İş birliği olmadan hiçbir iş başarılmaz.",
+    "lat": "iid la-haalha ma bitsaqqif"
+   },
+   {
+    "p": "الزيت عمود البيت",
+    "m": "Kelimesi kelimesine: “yağ evin direğidir”. Zeytinyağı olan ev aç kalmaz.",
+    "lat": "ez-zeit amoud el-beit"
+   },
+   {
+    "p": "اللي ما بيعرف الصقر بيشويه",
+    "m": "Kelimesi kelimesine: “şahini tanımayan onu ızgara yapar”. Bir şeyin değerini bilmeyen onu harcar.",
+    "lat": "illi ma byaaref es-saqr byishwiih"
+   },
+   {
+    "p": "على قدّ لحافك مدّ إجريك",
+    "m": "Kelimesi kelimesine: “ayağını yorganına göre uzat”. Gücün yettiği kadar harca.",
+    "lat": "ala add lhaafak midd ijreik"
+   },
+   {
+    "p": "بكرا بيذوب التلج وبيبان المرج",
+    "m": "Kelimesi kelimesine: “yarın kar erir, çayır görünür”. Gerçek zamanla ortaya çıkar.",
+    "lat": "bukra bidoub et-talj w bibaan el-marj"
+   },
+   {
+    "p": "اسأل مجرّب ولا تسأل حكيم",
+    "m": "Kelimesi kelimesine: “tecrübeliye sor, hekime sorma”. Tecrübe, sözden üstündür.",
+    "lat": "isal mjarrib wala tisal hakiim"
+   },
+   {
+    "p": "القرد بعين أمه غزال",
+    "m": "Kelimesi kelimesine: “maymun anasının gözünde ceylandır”. Her anne çocuğunu en güzel görür.",
+    "lat": "el-ird b-ein immo ghazaal"
+   },
+   {
+    "p": "اللي بيدري بيدري، واللي ما بيدري بيقول كف عدس",
+    "m": "Kelimesi kelimesine: “bilen bilir, bilmeyen bir avuç mercimek der”. Hikâyenin tamamını bilmeyen, görünüşe göre hüküm verir.",
+    "lat": "illi bidri bidri, w illi ma bidri biqoul kaff adas"
+   },
+   {
+    "p": "قيراط حظ ولا فدّان شطارة",
+    "m": "Kelimesi kelimesine: “bir kırat şans, bir dönüm maharetten iyidir”. Biraz şans çok beceriyi yenebilir.",
+    "lat": "qiraat hazz wala faddan shaatra"
+   },
+   {
+    "p": "كل ديك على مزبلته صيّاح",
+    "m": "Kelimesi kelimesine: “her horoz kendi çöplüğünde öter”. Herkes kendi evinde cesurdur.",
+    "lat": "kull diik ala mazbalto sayyaah"
+   },
+   {
+    "p": "يا رايح كثّر ملايح",
+    "m": "Kelimesi kelimesine: “ey giden, iyiliği çoğalt”. Giderken güzel ayrıl ki güzel anılasın.",
+    "lat": "ya raayeh kaththir mlaayeh"
+   }
   ]
+ },
+ "lessons": [
+  {
+   "title": "Beş dakikada Filistinli gibi konuş",
+   "minutes": 5,
+   "summary": "Cümleni anında Filistin ağzına çeviren beş küçük kural.",
+   "body": [
+    "Sözlük ezberlemene gerek yok. Başlamak için bu beş kural yeter:",
+    {
+     "h": "1. Kısa sorular",
+     "p": [
+      "Ne → şu. Nerede → vein. Neden → leiş. Kaç → addeiş. Ne zaman → imta.",
+      "“Şu ismak? Vein sakin?” (Adın ne? Nerede oturuyorsun?)"
+     ]
+    },
+    {
+     "h": "2. İstemek ve zaman",
+     "p": [
+      "İstiyorum → biddi, istiyorsun → biddak. Şimdi → hassa. Yarın → bukra. Dün → imbareh.",
+      "“Biddi aruh hassa, u bukra başufak” (Şimdi gitmek istiyorum, yarın görüşürüz)"
+     ]
+    },
+    {
+     "h": "3. Fiilden önce “b-”",
+     "p": [
+      "Geniş zamanlı fiiller “b-” alır: konuşuyorum → bahki, yiyorsun → btokel, gidiyor → biruh.",
+      "“Bahki ma’ sitti kull yom” (Her gün ninemle konuşuyorum)"
+     ]
+    },
+    {
+     "h": "4. Olumsuzluk",
+     "p": [
+      "Fiilden önce “ma”: ma ba’ref (bilmiyorum), ma biddi (istemiyorum). İsim ve sıfattan önce “miş”: miş zaki (lezzetli değil), miş hun (burada değil)."
+     ]
+    },
+    {
+     "h": "5. Nezaket cevapları",
+     "p": [
+      "Sadece üçünü öğren: ya’tik el-afye → allah ya’fik. Sahtein → ala albak. Dayme → dayem allah. Bunlarla her Filistin evinin gönlünü kazanırsın."
+     ]
+    },
+    {
+     "h": "Şimdi dene",
+     "p": [
+      "“Şu biddak tokel hassa?” — “Biddi musahhan, vallahi zaki!” (Şimdi ne yemek istersin? — Musahhan, çok lezzetli!)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Elbisenin dili: ilmekler ne anlatır?",
+   "minutes": 4,
+   "summary": "Bir kadının kasabası elbisesinden nasıl anlaşılır ve UNESCO onu neden listeye aldı.",
+   "body": [
+    "İşlemeli Filistin elbisesi (sevb) sadece bir giysi değil, bir kimlik kartıdır. Kadın, elbisesini aylarca kendi eliyle işler, renklerini ve desenlerini kasabasının tarzına göre seçerdi.",
+    {
+     "h": "Çarpı işi",
+     "p": [
+      "En bilinen ilmek çarpı işidir: X şeklinde kesişen iki iplik. Binlercesi bir araya gelerek yıldız, servi ağacı ya da yaprak oluşturur."
+     ]
+    },
+    {
+     "h": "Her kasabanın kendi rengi",
+     "p": [
+      "Ramallah elbisesi: beyaz keten üzerine sık kırmızı işleme.",
+      "Beytüllahim “kraliyet” elbisesi: koyu kumaş üzerine kıvrımlı desenlerle tutturulmuş altın ve gümüş kasab telleri.",
+      "El-Halil, Gazze ve Birüssebi’nin de ninelerin ilk bakışta tanıdığı başka renkleri ve desenleri vardır."
+     ]
+    },
+    {
+     "h": "Kabbe",
+     "p": [
+      "Elbisenin göğsündeki işlemeli parçaya “kabbe” denir. İşlemenin en zengin kısmıdır ve bazen eski bir elbiseden yenisine aktarılırdı."
+     ]
+    },
+    {
+     "h": "UNESCO listesinde",
+     "p": [
+      "2021’de “Filistin’de nakış sanatı: uygulamalar, beceriler, bilgiler ve ritüeller” UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi’ne alındı."
+     ]
+    },
+    {
+     "h": "Gruba bir soru",
+     "p": [
+      "Senin ülkende, giyeninin nereli olduğunu gösteren geleneksel bir kıyafet var mı? Fotoğrafını çek ve “Ülkemden bir fotoğraf”ta paylaş."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zeytin mevsimi: tarihi belli olmayan bir bayram",
+   "minutes": 3,
+   "summary": "Filistinliler sonbaharda neden her şeyi bırakıp toprağa gider?",
+   "body": [
+    "Sonbaharda, genellikle ilk yağmurdan sonra hasat başlar. Bazı köy okulları öğrencilere ailelerine yardım etmeleri için izin verir; herkes şafaktan itibaren topraktadır.",
+    {
+     "h": "Hasat nasıl yapılır?",
+     "p": [
+      "Ağacın altına örtüler serilir, zeytinler elle toplanır ya da sopalarla hafifçe silkelenir, sonra yapraklardan ayıklanıp çuvallara doldurulur."
+     ]
+    },
+    {
+     "h": "El-Avne",
+     "p": [
+      "Kendi toprağını bitiren komşusuna yardım eder; öğle yemeği ağaçların altında yerdedir: ekmek, yağ, zahter, domates ve odun ateşinde demlenmiş çay."
+     ]
+    },
+    {
+     "h": "Mengene",
+     "p": [
+      "Çuvallar yağhaneye gider; sahibi yeşil yağın ilk damlalarını bekler. Sıcak tabun ekmeği ona banılır ve kutlama için musahhan pişirilir."
+     ]
+    },
+    {
+     "h": "Her şeyi anlatan bir atasözü",
+     "p": [
+      "“Ez-zeyt amud el-beyt” (yağ evin direğidir): bir küp yağı olan ev açlıktan korkmaz."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sade kahve ve adabı",
+   "minutes": 3,
+   "summary": "Fincanını ne zaman sallarsın ve caha misafirleri kahvelerini neden hemen içmez?",
+   "body": [
+    "Sade kahve, kakuleli acı Arap kahvesidir; düğünlerde, cahalarda, taziyelerde ve aile divanlarında ikram edilir.",
+    {
+     "h": "Nasıl dökülür?",
+     "p": [
+      "Ev sahibi cezveyi (della) sol eliyle, fincanları sağ eliyle tutar, fincanın dibine biraz döker ve en yaşlıdan ya da sağındakinden başlar."
+     ]
+    },
+    {
+     "h": "“Yeter” nasıl denir?",
+     "p": [
+      "Ev sahibi, fincanı her boşalttığında doldurmaya devam eder; ta ki sen fincanı geri vermeden önce hafifçe sağa sola sallayana kadar. Bu, “bana yeter, teşekkürler” demektir."
+     ]
+    },
+    {
+     "h": "Cahada kahve",
+     "p": [
+      "Kız istemede ya da barışmada misafirlere kahve dökülür; misafirler fincanları önlerine koyar ve büyükleri isteğini söyleyene kadar içmez. Ev sahipleri “Kahvenizi için” deyince istek kabul edilmiştir."
+     ]
+    },
+    {
+     "h": "Gruba bir soru",
+     "p": [
+      "Senin ülkende misafire kahve ya da çay nasıl ikram edilir? “Yeter” anlamına gelen bir işaret var mı?"
+     ]
+    }
+   ]
+  }
+ ]
 }

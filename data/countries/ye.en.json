@@ -1,0 +1,341 @@
+{
+ "tagline": "Arabia Felix, land of faith, wisdom and coffee",
+ "intro": [
+  "Yemen lies in the south of the Arabian Peninsula: towering mountains and green terraced fields, the hot Tihama plain on the Red Sea, the long valley of Hadramawt, and the wondrous island of Socotra in the Arabian Sea.",
+  "The Prophet ﷺ said: “Faith is Yemeni and wisdom is Yemeni.” Many Arab tribes came from Yemen, Hadrami merchants spread Islam to East Africa and Southeast Asia, and the world first knew coffee through the port of Mocha."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Saltah"
+  },
+  {
+   "k": "Symbolic tree",
+   "v": "Socotra’s dragon’s blood tree"
+  },
+  {
+   "k": "Climate",
+   "v": "Mild in the mountains, hot and humid on the coasts"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jabal an-Nabi Shu‘ayb, about 3,666 m, the peninsula’s highest"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Sana’a and the highlands",
+   "desc": "Mountain towns of stone and mud houses, with coffee and wheat terraces on the slopes."
+  },
+  {
+   "name": "Aden and the south",
+   "desc": "The port of Aden inside an old volcanic crater, and the orchards of Lahij and Abyan."
+  },
+  {
+   "name": "Tihama",
+   "desc": "A hot plain on the Red Sea with Hodeidah and Zabid, reed huts and palms."
+  },
+  {
+   "name": "Hadramawt",
+   "desc": "A long valley between desert and sea, with Shibam, Tarim and Seiyun; from here Hadramis emigrated across the world."
+  },
+  {
+   "name": "Socotra",
+   "desc": "An island in the Arabian Sea with plants found nowhere else."
+  }
+ ],
+ "places": [
+  {
+   "name": "Old Sana’a",
+   "city": "Sana’a",
+   "desc": "Mud tower-houses trimmed with white gypsum and qamariya windows, and a Great Mosque dating to the Prophet’s era."
+  },
+  {
+   "name": "Shibam Hadramawt",
+   "city": "Hadramawt",
+   "desc": "A city of centuries-old mud skyscrapers, nicknamed “the Manhattan of the desert”."
+  },
+  {
+   "name": "Zabid",
+   "city": "Tihama",
+   "desc": "An old city of learning that once had dozens of schools; its Great Mosque is among the oldest."
+  },
+  {
+   "name": "Socotra Island",
+   "city": "Arabian Sea",
+   "desc": "Umbrella-shaped dragon’s blood trees, white beaches and birds seen nowhere else."
+  }
+ ],
+ "people": [
+  {
+   "name": "Uways al-Qarani",
+   "years": "died 37 AH",
+   "desc": "A Yemeni Successor praised by the Prophet ﷺ for devotion to his mother; the Companions were told to seek his prayers.",
+   "initial": "U"
+  },
+  {
+   "name": "Imam al-Shawkani",
+   "years": "1173–1250 AH",
+   "desc": "Scholar and judge of Sana’a, author of Nayl al-Awtar and Fath al-Qadir.",
+   "initial": "S"
+  },
+  {
+   "name": "Abdullah al-Baradouni",
+   "years": "1929–1999",
+   "desc": "A blind poet from Dhamar, one of Yemen’s greatest, who described his land and people with the eye of the heart.",
+   "initial": "B"
+  }
+ ],
+ "foodIntro": "Yemeni food is cooked in stone pots and clay ovens, and the family gathers around it on the floor.",
+ "food": [
+  {
+   "name": "Saltah",
+   "region": "Sana’a",
+   "when": "lunch",
+   "desc": "Broth bubbling in a stone pot, topped with whipped fenugreek froth and eaten with bread."
+  },
+  {
+   "name": "Mandi",
+   "region": "Hadramawt",
+   "desc": "Meat or chicken cooked in an underground pit above rice, taking on a smoky aroma."
+  },
+  {
+   "name": "Fahsa",
+   "region": "Sana’a and the highlands",
+   "desc": "Shredded meat with broth and fenugreek, served still boiling in a stone pot."
+  },
+  {
+   "name": "Bint al-sahn",
+   "region": "All Yemen",
+   "desc": "A layered pastry with ghee, drenched in Yemeni honey and sprinkled with black seed."
+  },
+  {
+   "name": "‘Asida",
+   "region": "Villages",
+   "when": "after childbirth, in winter",
+   "desc": "Cooked flour dough shaped into a dome, with ghee and honey or broth poured into its centre."
+  },
+  {
+   "name": "Qishr",
+   "region": "All Yemen",
+   "desc": "A light, warm drink made from coffee husks with ginger and cardamom."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "The jambiya",
+   "body": "A curved dagger in an ornate sheath worn at the waist, a symbol of manhood rather than fighting."
+  },
+  {
+   "title": "The zamil",
+   "body": "Short verses chanted in unison when welcoming guests, at reconciliations and at weddings."
+  },
+  {
+   "title": "Qamariya windows",
+   "body": "Half-moon windows of gypsum and coloured glass above ordinary windows, glowing at night like the moon."
+  },
+  {
+   "title": "Honey hospitality",
+   "body": "Fine honey is offered to guests as an honour and given as a gift at celebrations and visits."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Bara‘",
+   "desc": "The jambiya dance: rows of men moving their daggers in quickening steps to the drum."
+  },
+  {
+   "name": "Hadrami dan",
+   "desc": "An improvised song opening with “dan dan”, in which poets compete during evening gatherings."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Yemeni coffee",
+   "place": "Haraz and Bani Matar mountains",
+   "desc": "The world came to know coffee through Mocha, which gave its name to “mocha”."
+  },
+  {
+   "name": "Do‘ani honey",
+   "place": "Wadi Do‘an, Hadramawt",
+   "desc": "Sidr honey, among the most prized honeys in the world."
+  },
+  {
+   "name": "Yemeni agate",
+   "place": "Sana’a",
+   "desc": "A red stone made into rings and necklaces since ancient times."
+  },
+  {
+   "name": "Mud architecture",
+   "place": "Sana’a and Hadramawt",
+   "desc": "Tall towers of mud and stone without steel, standing for centuries."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Yemen’s dialects are many and conservative, keeping old classical words alive, and they differ between Sana’a, Aden, Ta‘izz, Tihama and Hadramawt."
+  ],
+  "variants": [
+   {
+    "name": "Sana’a",
+    "say": "مَه تِشتي؟",
+    "lat": "mah tishti?",
+    "desc": "“Mah” is what, “tishti” is you want, and qaf is g."
+   },
+   {
+    "name": "Hadramawt",
+    "say": "إيش تِبا؟",
+    "lat": "eish tiba?",
+    "desc": "“Tiba” means you want, from abgha."
+   }
+  ],
+  "funFact": "In Sana’a “mashi” means “no” or “there isn’t”, the exact opposite of Egyptian “mashi”, okay!",
+  "words": [
+   {
+    "w": "ذلحين",
+    "lat": "dhalhin",
+    "m": "now",
+    "ex": "ذلحين با جي",
+    "tag": "daily"
+   },
+   {
+    "w": "يشتي",
+    "lat": "yishti",
+    "m": "wants",
+    "ex": "أشتي ماء",
+    "tag": "daily"
+   },
+   {
+    "w": "مَه",
+    "lat": "mah",
+    "m": "what",
+    "ex": "مه قلت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "ماشي",
+    "lat": "maashi",
+    "m": "no, there isn’t",
+    "ex": "ماشي معي زلط",
+    "tag": "tricky",
+    "note": "in Egypt it means “okay”"
+   },
+   {
+    "w": "زلط",
+    "lat": "zalat",
+    "m": "money",
+    "ex": "معك زلط؟",
+    "tag": "daily"
+   },
+   {
+    "w": "جَهّال",
+    "lat": "jahhaal",
+    "m": "children",
+    "ex": "الجهال في المدرسة",
+    "tag": "tricky",
+    "note": "not “ignorant people”"
+   },
+   {
+    "w": "قد",
+    "lat": "qad",
+    "m": "already",
+    "ex": "قد وصلت",
+    "tag": "daily"
+   },
+   {
+    "w": "حقّي",
+    "lat": "haqqi",
+    "m": "mine",
+    "ex": "هذا الكتاب حقّي",
+    "tag": "daily"
+   },
+   {
+    "w": "سار",
+    "lat": "saar",
+    "m": "went",
+    "ex": "سار السوق",
+    "tag": "daily"
+   },
+   {
+    "w": "عاد",
+    "lat": "‘aad",
+    "m": "still",
+    "ex": "عاده نائم",
+    "tag": "daily"
+   },
+   {
+    "w": "غُدوة",
+    "lat": "ghudwa",
+    "m": "tomorrow",
+    "ex": "نلتقي غدوة",
+    "tag": "daily"
+   },
+   {
+    "w": "مَرَة",
+    "lat": "mara",
+    "m": "wife, woman",
+    "ex": "مرته من تعز",
+    "tag": "family"
+   },
+   {
+    "w": "بَيْت",
+    "lat": "beit",
+    "m": "house and family",
+    "ex": "بيت فلان ناس طيبين",
+    "tag": "home"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف حالك؟",
+    "sayLat": "keif haalak?",
+    "reply": "بخير، الله يسلّمك",
+    "replyLat": "bikhair, allah ysallimak",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "مرحبا بك",
+    "sayLat": "marhaba bik",
+    "reply": "مرحبتين، الله يحييك",
+    "replyLat": "marhabtein, allah yhayyik",
+    "when": "welcome"
+   },
+   {
+    "say": "صبّحك الله بالخير",
+    "sayLat": "sabbahak allah bil-khair",
+    "reply": "صبّحك الله بالنور",
+    "replyLat": "sabbahak allah bin-nour",
+    "when": "morning greeting"
+   },
+   {
+    "say": "قد شبعت، الحمد لله",
+    "sayLat": "qad shabi‘t, el-hamdu lillah",
+    "reply": "بالهنا والعافية",
+    "replyLat": "bil-hana wal-‘afya",
+    "when": "after eating"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "يد ما تقدر تعضّها بوسها",
+    "lat": "yad ma tiqdar ta‘uddha bousha",
+    "m": "the hand you can’t bite, kiss: humour those stronger than you"
+   },
+   {
+    "p": "الصاحب ساحب",
+    "lat": "es-saahib saahib",
+    "m": "a friend pulls you along: choose your company"
+   },
+   {
+    "p": "من فات قديمه تاه",
+    "lat": "man faat qadimuh taah",
+    "m": "whoever abandons his roots gets lost"
+   },
+   {
+    "p": "كل إناء بما فيه ينضح",
+    "lat": "kull inaa’ bima fih yandah",
+    "m": "every vessel seeps what it holds: actions reveal the heart"
+   }
+  ]
+ }
+}

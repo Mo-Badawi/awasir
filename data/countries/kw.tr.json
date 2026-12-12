@@ -1,0 +1,290 @@
+{
+ "tagline": "Körfez’in incisi; bum gemilerinin ve divaniyenin ülkesi",
+ "intro": [
+  "Kuveyt, Körfez’in kuzeybatısında, Kuveyt Koyu’nun çevresine sarılmış küçük bir ülkedir; toprakları düz çöldür, Feylake ve Bubiyan gibi adaları vardır.",
+  "Kuveytliler eskiden denizden geçinirdi: bum gemileri yapar, inci için dalar, Hindistan ve Afrika ile ticaret yaparlardı. Erkeklerin her akşam toplandığı divaniye köklü bir âdettir; Kuveyt tiyatrosu ve dizileri tüm Körfez’de ünlüdür."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Mecbus"
+  },
+  {
+   "k": "Amblem",
+   "v": "Devlet armasında geleneksel yelkenli"
+  },
+  {
+   "k": "İklim",
+   "v": "Çöl; yazları dünyanın en sıcaklarındandır"
+  },
+  {
+   "k": "En yüksek nokta",
+   "v": "Mutla sırtı, yaklaşık 300 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Başkent",
+   "desc": "Koy kıyısında Kuveyt şehri; kuleleri ve eski çarşılarıyla."
+  },
+  {
+   "name": "Cehra",
+   "desc": "Koyun kuzeybatısı; Kızıl Kale, çiftlikler ve çöl."
+  },
+  {
+   "name": "Ahmedi ve güney",
+   "desc": "Petrol kasabaları ve Hiran’a kadar güney kumsalları."
+  },
+  {
+   "name": "Adalar",
+   "desc": "Antik kalıntılarıyla Feylake ve en büyük ada Bubiyan."
+  }
+ ],
+ "places": [
+  {
+   "name": "Kuveyt Kuleleri",
+   "city": "Kuveyt şehri",
+   "desc": "Denizde renkli disklerle kaplı kürelere sahip üç kule; ülkenin simgesi."
+  },
+  {
+   "name": "Mübarekiye Çarşısı",
+   "city": "Kuveyt şehri",
+   "desc": "Kuveyt’in en eski çarşısı: hurma, baharat, parfüm ve halk lokantaları."
+  },
+  {
+   "name": "Feylake Adası",
+   "city": "Körfez",
+   "desc": "Pek çok eski çağdan kalıntılar ve deniz kıyısında eski bir köy bulunan ada."
+  },
+  {
+   "name": "Büyük Cami",
+   "city": "Kuveyt şehri",
+   "desc": "Kuveyt’in en büyük camisi; kubbesi Arap hattıyla süslüdür."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fahd el-Asker",
+   "years": "1917–1951",
+   "desc": "Özlemi, hüznü ve gündelik hayatı yazan ince duygulu Kuveytli şair.",
+   "initial": "F"
+  },
+  {
+   "name": "Ahmed Meşari el-Advani",
+   "years": "1923–1990",
+   "desc": "Kuveyt millî marşının sözlerini yazan şair ve eğitimci.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Kuveyt mutfağı deniz ve Hindistan tadında Körfez yemeğidir: baharatlı pilav, balık ve ince ekmekli yahniler.",
+ "food": [
+  {
+   "name": "Mecbus",
+   "region": "Her ev",
+   "desc": "Kuru limonlu baharatlı pilav; tavuk, et ya da balıkla."
+  },
+  {
+   "name": "Zübeydi balığı",
+   "region": "Kıyı",
+   "desc": "Kuveytlilerin en sevdiği balık; kızartılır ya da ızgara yapılır, pilavla yenir."
+  },
+  {
+   "name": "Merkuk",
+   "region": "Her ev",
+   "when": "kış",
+   "desc": "İçinde ince hamur yaprakları pişen sebzeli etli yahni."
+  },
+  {
+   "name": "Gabut",
+   "region": "Her ev",
+   "desc": "Etle doldurulmuş hamur topları; domatesli suda pişer."
+  },
+  {
+   "name": "Derabil",
+   "region": "Her ev",
+   "when": "Ramazan ve bayram",
+   "desc": "Kahveyle sunulan, silindir gibi sarılmış çıtır gofretler."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Divaniye",
+   "body": "Erkeklerin akşamları sohbet, kahve ve haberler için toplandığı açık oturma odası."
+  },
+  {
+   "title": "Gargian",
+   "body": "Ramazan ortasında çocuklar geleneksel kıyafetle kapı kapı dolaşıp şarkı söyler, şeker ve kuruyemiş alır."
+  },
+  {
+   "title": "Gabka",
+   "body": "İftar ile sahur arasında aile ve dostlarla yenen gece yarısı Ramazan yemeği."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Savt",
+   "desc": "Ud ve mirvas davuluyla Kuveyt şarkısı; Körfez’in en köklü sanatlarından."
+  },
+  {
+   "name": "Deniz şarkıları",
+   "desc": "İnci gemilerindeki denizcilerin şarkıları; uzun sesiyle “nehham” yönetir."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Bum gemileri",
+   "place": "Kıyı",
+   "desc": "Hindistan’a ve Zanzibar’a giden büyük ahşap gemiler; miras olarak hâlâ yapılır."
+  },
+  {
+   "name": "Tiyatro ve dizi",
+   "place": "Kuveyt şehri",
+   "desc": "Onlarca yıl tüm Körfez’i güldüren Kuveyt dizileri ve oyunları."
+  },
+  {
+   "name": "Divaniye",
+   "place": "Her ev",
+   "desc": "Kuveyt’in divaniyelerinden yönetildiği söylenir; insanlar her konuda orada istişare eder."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Kuveyt lehçesi, kefin bazen “ç”, cimin “y” olduğu bir Körfez lehçesidir; eski deniz ve ticaret kelimeleriyle doludur."
+  ],
+  "variants": [
+   {
+    "name": "Kuveyt",
+    "say": "شلونك؟ شخبارك؟",
+    "lat": "shlonak? shakhbarak?",
+    "desc": "Hatır ve haber üzerine tek nefeste iki soru."
+   },
+   {
+    "name": "Çöl",
+    "say": "وش علومك؟",
+    "lat": "wesh ‘lumak?",
+    "desc": "“Ulumak” haberlerin demektir, eski Bedevi kelimesi."
+   }
+  ],
+  "funFact": "Kuveyt’te “çizi” “böyle” demektir; kef “ç”ye dönüşmüş “keza”dan gelir.",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "nasılsın",
+    "ex": "شلونك يا بو فلان؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "çok",
+    "ex": "زين وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "şimdi",
+    "ex": "الحين يايين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبي",
+    "lat": "abi",
+    "m": "istiyorum",
+    "ex": "أبي ماي",
+    "tag": "daily"
+   },
+   {
+    "w": "شنو",
+    "lat": "shinu",
+    "m": "ne",
+    "ex": "شنو تبي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "چذي",
+    "lat": "chithi",
+    "m": "böyle",
+    "ex": "سوّها چذي",
+    "tag": "daily"
+   },
+   {
+    "w": "إمبلى",
+    "lat": "imbala",
+    "m": "elbette",
+    "ex": "إمبلى أعرفه",
+    "tag": "daily"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "mahalle",
+    "ex": "عيال الفريج",
+    "tag": "home"
+   },
+   {
+    "w": "يبا",
+    "lat": "yuba",
+    "m": "baba",
+    "ex": "يبا تعال",
+    "tag": "family"
+   },
+   {
+    "w": "ماي",
+    "lat": "mai",
+    "m": "su",
+    "ex": "گلاس ماي",
+    "tag": "home"
+   },
+   {
+    "w": "يهّال",
+    "lat": "yahhal",
+    "m": "çocuklar",
+    "ex": "اليهال يلعبون",
+    "tag": "tricky",
+    "note": "cimin “y”ye döndüğü “cehhal”dan; küçükler demektir"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "زين، الحمد لله",
+    "replyLat": "zein, el-hamdilla",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "هلا والله",
+    "sayLat": "hala wallah",
+    "reply": "هلا بيك",
+    "replyLat": "hala bik",
+    "when": "karşılama"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "ما سوّيت شي",
+    "replyLat": "ma sawweit shay",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "طقّ الحديد وهو حامي",
+    "lat": "tigg el-hadid w-hu hami",
+    "m": "demir tavında dövülür"
+   },
+   {
+    "p": "إذا فات الفوت ما ينفع الصوت",
+    "lat": "itha faat el-fout ma yinfa‘ es-sout",
+    "m": "iş işten geçince bağırmak fayda etmez"
+   },
+   {
+    "p": "اللي ما يعرفك ما يثمّنك",
+    "lat": "elli ma y‘arfak ma ythamminak",
+    "m": "seni tanımayan değerini bilmez"
+   }
+  ]
+ }
+}

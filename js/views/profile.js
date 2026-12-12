@@ -1,11 +1,12 @@
 // حسابي: الصورة والاسم والبلد، والإعدادات (اللغة، المظهر، الصوت)، والخروج.
 import { auth, data, backend } from '../services/index.js';
-import { esc, $, $$, toast } from '../lib/dom.js';
+import { esc, $, $$, toast, num } from '../lib/dom.js';
 import { t, LANGS } from '../lib/i18n.js';
 import { settings } from '../lib/settings.js';
 import { play } from '../lib/sound.js';
 import { startTour, tourSeen } from '../lib/tour.js';
 import { avatarHtml } from './shared.js';
+import { ratingFor, starsHtml, ratingText } from '../lib/rating.js';
 import { countryItems, pickerHtml, bindPickers } from '../lib/picker.js';
 
 const MAX_SIDE = 256; // نصغّر الصورة لتبقى خفيفة (نحو ٢٠ ك.ب) وتصلح للحفظ في قاعدة البيانات لاحقًا
@@ -35,6 +36,8 @@ export async function render(el) {
         </div>
       </div>
     </div>
+
+    <div class="set" id="myrate" hidden></div>
 
     <form id="pf" class="set" novalidate>
       <h2>${esc(t('profileInfo'))}</h2>
@@ -90,6 +93,17 @@ export async function render(el) {
   </div>`;
 
   bindPickers(el, items);
+  // التزامي بالحضور: يظهر للأعضاء حين يكون المشرف قد أخذ الحضور في لقاء واحد على الأقل
+  if (data.shared && !u.guest && data.getAllAttendance) {
+    Promise.all([data.getMeetings(), data.getAllAttendance()]).then(([{ meetings }, att]) => {
+      const r = ratingFor(u.uid, u.at, meetings, att);
+      const box = $('#myrate', el);
+      if (!box || !r.held) return;
+      box.hidden = false;
+      box.innerHTML = `<h2>${esc(t('myRating'))}</h2><p style="margin:0">${starsHtml(r)}</p>
+        <p class="small muted" style="margin:4px 0 0">${esc(ratingText(r, num))}</p><p class="hint">${esc(t('ratingHelpMember'))}</p>`;
+    }).catch(() => {});
+  }
   // الإعدادات تُطبّق فورًا
   $$('[data-set]', el).forEach(g => $$('button', g).forEach(b => b.onclick = () => {
     $$('button', g).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });

@@ -1,0 +1,292 @@
+{
+ "tagline": "Land of mountains, falaj channels and frankincense on the Arabian Sea",
+ "intro": [
+  "Oman lies in south-eastern Arabia on the Gulf of Oman and the Arabian Sea. It has the high Hajar Mountains, green wadis, the Empty Quarter and Dhofar, veiled in mist and summer rain.",
+  "Omanis were great seafarers whose ships reached China and East Africa, and they once ruled Zanzibar. They embraced Islam willingly in the Prophet’s ﷺ lifetime, and are known for their calm, generosity and Omani halwa."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Shuwa"
+  },
+  {
+   "k": "Highest peak",
+   "v": "Jebel Shams, about 3,000 m"
+  },
+  {
+   "k": "Emblem",
+   "v": "A khanjar dagger over two crossed swords"
+  },
+  {
+   "k": "Irrigation",
+   "v": "Falaj: water channels centuries old"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Muscat and al-Batinah",
+   "desc": "The capital between mountains and sea, and the coastal plain of palm farms."
+  },
+  {
+   "name": "Ad-Dakhiliyah",
+   "desc": "Nizwa, Jebel Akhdar, Jebel Shams and old forts."
+  },
+  {
+   "name": "Dhofar",
+   "desc": "Salalah in the south, land of frankincense and the rainy khareef."
+  },
+  {
+   "name": "Ash-Sharqiyah",
+   "desc": "The Sharqiyah sands, Wadi Bani Khalid and Sur, the dhow-building town."
+  }
+ ],
+ "places": [
+  {
+   "name": "Nizwa Fort",
+   "city": "Nizwa",
+   "desc": "A huge round tower and an old market for daggers, halwa and livestock."
+  },
+  {
+   "name": "Sultan Qaboos Grand Mosque",
+   "city": "Muscat",
+   "desc": "A grand mosque holding one of the largest hand-woven carpets in the world."
+  },
+  {
+   "name": "Wadi Shab",
+   "city": "Ash-Sharqiyah",
+   "desc": "A gorge between high cliffs with turquoise pools and a cave waterfall."
+  },
+  {
+   "name": "Salalah in khareef",
+   "city": "Dhofar",
+   "desc": "Green hills, mist and waterfalls in the middle of the Arabian summer."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ahmad ibn Majid",
+   "years": "15th century",
+   "desc": "An Arab navigator linked to Julfar, honoured across Oman and the Gulf as “lion of the seas”.",
+   "initial": "A"
+  },
+  {
+   "name": "Al-Khalil ibn Ahmad al-Farahidi",
+   "years": "718–786",
+   "desc": "A linguist of Omani origin who founded Arabic prosody and wrote the first Arabic dictionary, Kitab al-‘Ayn.",
+   "initial": "K"
+  }
+ ],
+ "foodIntro": "Omani cooking is simple and fragrant: meat cooked underground, rice, fish and halwa served with coffee.",
+ "food": [
+  {
+   "name": "Shuwa",
+   "region": "All Oman",
+   "when": "Eid",
+   "desc": "Spiced meat wrapped in palm leaves and buried in an ember pit for a day or two."
+  },
+  {
+   "name": "Omani halwa",
+   "region": "All Oman",
+   "desc": "A sticky sweet of brown sugar, ghee, saffron and rosewater, offered to every guest."
+  },
+  {
+   "name": "Madhbi",
+   "region": "Ad-Dakhiliyah",
+   "desc": "Meat grilled on a hot stone."
+  },
+  {
+   "name": "Arsiya",
+   "region": "All Oman",
+   "when": "Ramadan and weddings",
+   "desc": "Rice and meat cooked and mashed with ghee."
+  },
+  {
+   "name": "Mishkak",
+   "region": "Muscat",
+   "when": "evenings",
+   "desc": "Grilled meat skewers sold along the corniche."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Coffee and halwa",
+   "body": "Guests are welcomed with cardamom coffee, dates and halwa, and shake the cup when they have had enough."
+  },
+  {
+   "title": "The khanjar",
+   "body": "A curved dagger men wear at the waist on occasions, a symbol of honour."
+  },
+  {
+   "title": "The aflaj",
+   "body": "Old water channels whose flow villagers share by the hour in a precise system."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Razha",
+   "desc": "A men’s art of swords, improvised poetry and drums."
+  },
+  {
+   "name": "Sea songs",
+   "desc": "Sailors’ songs in Sur and Muttrah, for hauling ropes and shaking off fatigue."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Frankincense",
+   "place": "Dhofar",
+   "desc": "The world’s finest frankincense, once carried by caravans to Rome and Syria."
+  },
+  {
+   "name": "The dhows of Sur",
+   "place": "Sur",
+   "desc": "Yards where wooden dhows are still built the old way."
+  },
+  {
+   "name": "Forts and castles",
+   "place": "All Oman",
+   "desc": "Over 500 forts and castles, including Bahla on the World Heritage list."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Omani has many dialects: Muscat and the interior, Dhofar, and old languages such as Shehri and Mehri are also heard."
+  ],
+  "variants": [
+   {
+    "name": "Muscat",
+    "say": "كيف حالك؟ ايش الأخبار؟",
+    "lat": "kaif halak? aish el-akhbar?",
+    "desc": "Omani is close to standard Arabic in many words."
+   },
+   {
+    "name": "The interior",
+    "say": "ويش الحال؟",
+    "lat": "waish el-hal?",
+    "desc": "“Waish” means what."
+   }
+  ],
+  "funFact": "Omanis say “mob” for “not” and “mashi” for “there isn’t”, so “mashi khubz” means: no bread!",
+  "words": [
+   {
+    "w": "كيف حالك",
+    "lat": "kaif halak",
+    "m": "how are you",
+    "ex": "كيف حالك يا خوي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "a lot",
+    "ex": "وايد زين",
+    "tag": "daily"
+   },
+   {
+    "w": "مب",
+    "lat": "mob",
+    "m": "not",
+    "ex": "مب صح",
+    "tag": "daily"
+   },
+   {
+    "w": "ماشي",
+    "lat": "mashi",
+    "m": "there isn’t",
+    "ex": "ماشي ماي",
+    "tag": "tricky",
+    "note": "in the Levant and Egypt it means “okay”; here it means “there isn’t”"
+   },
+   {
+    "w": "ويش",
+    "lat": "waish",
+    "m": "what",
+    "ex": "ويش تبا؟",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "now",
+    "ex": "تعال الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "بغيت",
+    "lat": "baghait",
+    "m": "I wanted",
+    "ex": "بغيت قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "سبلة",
+    "lat": "sabla",
+    "m": "men’s sitting room",
+    "ex": "في السبلة",
+    "tag": "home"
+   },
+   {
+    "w": "خوي",
+    "lat": "khuwi",
+    "m": "my brother",
+    "ex": "هلا خوي",
+    "tag": "family"
+   },
+   {
+    "w": "عيش",
+    "lat": "‘aish",
+    "m": "rice",
+    "ex": "عيش ولحم",
+    "tag": "food",
+    "note": "in Egypt ‘aish is bread"
+   },
+   {
+    "w": "تراه",
+    "lat": "tarah",
+    "m": "you know, actually",
+    "ex": "تراه زين",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيف حالك؟",
+    "sayLat": "kaif halak?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "b-kheir, allah ysalmak",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "حيّاك",
+    "sayLat": "hayyak",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "welcome"
+   },
+   {
+    "say": "ما قصّرت",
+    "sayLat": "ma gassart",
+    "reply": "واجبك",
+    "replyLat": "wajbak",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي ما يعرفك يجهلك",
+    "lat": "elli ma y‘arfak yijhalak",
+    "m": "who doesn’t know you misjudges you"
+   },
+   {
+    "p": "الصبر مفتاح الفرج",
+    "lat": "es-sabr miftah el-faraj",
+    "m": "patience is the key to relief"
+   },
+   {
+    "p": "يد وحدة ما تصفّق",
+    "lat": "yad wahda ma tsaffiq",
+    "m": "one hand can’t clap"
+   }
+  ]
+ }
+}

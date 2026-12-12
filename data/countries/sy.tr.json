@@ -1,0 +1,357 @@
+{
+ "tagline": "En eski yerleşik başkent Şam; yaseminin ve kudud şarkılarının diyarı",
+ "intro": [
+  "Suriye, Şam diyarının kalbidir: güneyde Hermon Dağı ve Golan’dan doğuda Fırat’a, Lazkiye ve Tartus kıyısından Palmira bozkırına uzanır. Kesintisiz yerleşik en eski başkent sayılan Şam ve dünyanın en eski şehirlerinden Halep buradadır.",
+  "Şam, Emevî devletinin başkentiydi ve Emeviye Camii buradadır; toprağında pek çok âlim ve salih kişi yatar. Suriyeliler ince el sanatları, zengin mutfakları ve köklü Halep musikisiyle tanınır."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Her çeşidiyle içli köfte"
+  },
+  {
+   "k": "Simge çiçek",
+   "v": "Şam yasemini"
+  },
+  {
+   "k": "İklim",
+   "v": "Kıyıda Akdeniz, içeride kuru karasal"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Hermon Dağı, yaklaşık 2.814 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Şam ve Guta",
+   "desc": "Barada nehrinin suladığı bahçeleriyle eski başkent; avlulu evler ve çeşmelerle dolu sokaklar."
+  },
+  {
+   "name": "Halep ve kuzey",
+   "desc": "Kalesi ve kapalı çarşılarıyla Halep; çevresinde zeytin ve fıstık ovaları."
+  },
+  {
+   "name": "Kıyı",
+   "desc": "Akdeniz’e bakan yeşil dağlarıyla Lazkiye ve Tartus."
+  },
+  {
+   "name": "Cezire ve Fırat",
+   "desc": "Deyrizor, Rakka ve Haseke: Fırat ve Habur kıyısında buğday ve pamuk ovaları."
+  },
+  {
+   "name": "Havran ve Golan",
+   "desc": "Dera, Süveyda ve Kuneytra: kara taşlı volkanik topraklar, buğday ve üzümle bereketli."
+  }
+ ],
+ "places": [
+  {
+   "name": "Emeviye Camii",
+   "city": "Şam",
+   "desc": "Velid bin Abdülmelik’in yaptırdığı cami; geniş avlusu, altın mozaikleri ve üç minaresiyle."
+  },
+  {
+   "name": "Halep Kalesi",
+   "city": "Halep",
+   "desc": "Şehrin ortasında hendekle çevrili bir tepe üzerindeki kale; en eski ve en büyük kalelerden biri."
+  },
+  {
+   "name": "Hama su dolapları",
+   "city": "Hama",
+   "desc": "Asi nehri üzerinde dönerken inleyen, bahçelere su taşıyan dev ahşap dolaplar."
+  },
+  {
+   "name": "Palmira",
+   "city": "Humus",
+   "desc": "Bozkırın ortasında Zenobia’nın şehri: hurmalar arasında sütunlar, tapınaklar ve kule mezarlar."
+  }
+ ],
+ "people": [
+  {
+   "name": "İmam Nevevî",
+   "years": "h. 631–676",
+   "desc": "Havran’daki Neva’dan; her yerde ezberlenen Kırk Hadis’in ve Riyazü’s-Salihîn’in yazarı.",
+   "initial": "N"
+  },
+  {
+   "name": "İbn Asâkir",
+   "years": "h. 499–571",
+   "desc": "Şam’ın muhaddisi ve tarihçisi; onlarca ciltlik Şam Tarihi’ni yazdı.",
+   "initial": "A"
+  },
+  {
+   "name": "Nizar Kabbani",
+   "years": "1923–1998",
+   "desc": "20. yüzyılın en tanınmış Arap şairlerinden Şamlı şair; Şam’a ve yaseminine olan aşkını yazdı.",
+   "initial": "N"
+  },
+  {
+   "name": "Sabah Fahri",
+   "years": "1933–2021",
+   "desc": "Halep’in sesi; kudud ve muvaşşahları yaşattı, saatlerce aralıksız okudu.",
+   "initial": "S"
+  }
+ ],
+ "foodIntro": "Suriye mutfağı Arap dünyasının en zenginlerindendir; yalnızca Halep’te onlarca çeşit içli köfte vardır.",
+ "food": [
+  {
+   "name": "İçli köfte",
+   "region": "Halep, Humus ve her yer",
+   "desc": "Bulgur ve etten yapılır; içi doldurulmuş, tepside ya da çiğ; ayvalı ve yoğurtlu çeşitleri bile vardır."
+  },
+  {
+   "name": "Fette",
+   "region": "Şam",
+   "when": "cuma kahvaltısı",
+   "desc": "Nohut ve sarımsaklı yoğurt altında çıtır ekmek, üstüne sade yağ ve çam fıstığı."
+  },
+  {
+   "name": "Muhammara",
+   "region": "Halep",
+   "desc": "Ceviz ve nar ekşili kırmızı biber ezmesi; ekmekle yenir."
+  },
+  {
+   "name": "Şakriye",
+   "region": "Şam",
+   "desc": "Sıcak yoğurtta pişmiş et; şehriyeli pilavla sunulur."
+  },
+  {
+   "name": "Arap dondurması",
+   "region": "Şam, Hamidiye Çarşısı",
+   "desc": "Elle dövülen sakızlı, salepli dondurma; Antep fıstığıyla kaplanır."
+  },
+  {
+   "name": "Peynir helvası",
+   "region": "Hama ve Humus",
+   "desc": "Peynir ve irmikten bir hamur, kaymağın etrafına sarılır ve şerbetle ıslatılır."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Şam aradası",
+   "body": "Gençlerin damadı omuzlarında taşıyıp tezahürat yaptığı, kılıç kalkanla gösteri yaptığı sevinç alayı."
+  },
+  {
+   "title": "Seyran",
+   "body": "Tatil gününde bahçelere ya da nehir kıyısına aile gezintisi; yanında yemek, oyunlar ve bol sohbet."
+  },
+  {
+   "title": "Hakavati",
+   "body": "Eski kahvede Antere ya da Zahir Baybars destanını okuyan anlatıcı; dinleyenler kahramanlarına coşkuyla tezahürat eder."
+  },
+  {
+   "title": "Davulcu",
+   "body": "Ramazan’da sahurdan önce davuluyla sokakları dolaşır ve insanları adlarıyla çağırarak uyandırır."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Halep kududları",
+   "desc": "“Ya mâl eş-Şâm” ve “Kaddak el-meyyâs” gibi eski muvaşşah ezgileriyle söylenen halk şarkıları."
+  },
+  {
+   "name": "Muvaşşahlar",
+   "desc": "Endülüs kökenli, Halep ve Şam’ın yaşattığı, iç içe ritimli ve korolu şarkılar."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Defne sabunu",
+   "place": "Halep",
+   "desc": "Zeytinyağı ve defne yağından sabun; küpler halinde kesilip yıllarca kurumaya bırakılır."
+  },
+  {
+   "name": "Şam brokarı",
+   "place": "Şam",
+   "desc": "El tezgâhlarında altın ve gümüş iplikle dokunan ipek kumaş."
+  },
+  {
+   "name": "Şam gülü",
+   "place": "Şam kırsalı",
+   "desc": "Gül suyu ve parfüm elde edilen kokulu gül; el-Merah gibi köylerde yetişir."
+  },
+  {
+   "name": "Halep fıstığı",
+   "place": "Halep ve Hama",
+   "desc": "Tatlıları ve dondurmayı süsleyen küçük, lezzetli yeşil fıstık."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Suriye Arapçası bir Şam lehçesidir. Şam yumuşak ezgisiyle, Halep uzatılan sesleriyle, Cezire Irak lehçesine, Havran ise Ürdün lehçesine yakınlığıyla bilinir."
+  ],
+  "variants": [
+   {
+    "name": "Şam ve şehirler",
+    "say": "شو عم تعمل هلّق؟",
+    "lat": "shu ‘am ta‘mel halla’?",
+    "desc": "Kaf hemzeye döner; fiilden önceki “am” şu an olduğunu gösterir."
+   },
+   {
+    "name": "Cezire ve Fırat",
+    "say": "شلونك؟",
+    "lat": "shlonak?",
+    "desc": "Irak lehçesine yakın: “şlonak” nasılsın demektir, kaf sert g gibi okunur."
+   }
+  ],
+  "funFact": "Şamlı sevdiğine “tuburni”, yani “beni sen göm” der: senden önce öleyim, o kadar severim.",
+  "words": [
+   {
+    "w": "هلّق",
+    "lat": "halla’",
+    "m": "şimdi",
+    "ex": "هلّق جاي",
+    "tag": "daily"
+   },
+   {
+    "w": "إي",
+    "lat": "ee",
+    "m": "evet",
+    "ex": "إي والله",
+    "tag": "daily"
+   },
+   {
+    "w": "كرمال",
+    "lat": "karmal",
+    "m": "hatırı için",
+    "ex": "كرمال عيونك",
+    "tag": "feelings"
+   },
+   {
+    "w": "دغري",
+    "lat": "doghri",
+    "m": "dosdoğru",
+    "ex": "روح دغري وبعدين يمين",
+    "tag": "daily"
+   },
+   {
+    "w": "لكان",
+    "lat": "lakaan",
+    "m": "öyleyse, elbette",
+    "ex": "لكان شو؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عَنجد",
+    "lat": "‘anjad",
+    "m": "gerçekten, cidden",
+    "ex": "عنجد عم تحكي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "تقبرني",
+    "lat": "tu’burni",
+    "m": "derin sevgi sözü",
+    "ex": "تقبرني شو حلو",
+    "tag": "tricky",
+    "note": "kelimesi kelimesine “beni gömersin” ama sevgi ifadesidir"
+   },
+   {
+    "w": "شوب",
+    "lat": "shob",
+    "m": "sıcak hava",
+    "ex": "اليوم شوب كتير",
+    "tag": "daily"
+   },
+   {
+    "w": "برّاد",
+    "lat": "barraad",
+    "m": "buzdolabı",
+    "ex": "المي بالبرّاد",
+    "tag": "home"
+   },
+   {
+    "w": "تخت",
+    "lat": "takht",
+    "m": "yatak",
+    "ex": "نام عالتخت",
+    "tag": "home"
+   },
+   {
+    "w": "شنتاية",
+    "lat": "shantaayeh",
+    "m": "çanta",
+    "ex": "وين شنتايتي؟",
+    "tag": "home"
+   },
+   {
+    "w": "بندورة",
+    "lat": "banadoura",
+    "m": "domates",
+    "ex": "كيلو بندورة لو سمحت",
+    "tag": "food"
+   },
+   {
+    "w": "طيّب",
+    "lat": "tayyeb",
+    "m": "lezzetli",
+    "ex": "الأكل كتير طيّب",
+    "tag": "food"
+   },
+   {
+    "w": "مَرْت",
+    "lat": "mart",
+    "m": "…nın karısı",
+    "ex": "مرت خيّي من حلب",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "صباح الخير",
+    "sayLat": "sabah el-kheir",
+    "reply": "صباح النور، صباح الفل",
+    "replyLat": "sabah en-nour, sabah el-full",
+    "when": "sabahleyin"
+   },
+   {
+    "say": "نعيمًا",
+    "sayLat": "na‘iman",
+    "reply": "الله ينعم عليك",
+    "replyLat": "allah yin‘em ‘aleik",
+    "when": "banyo ya da tıraştan sonra"
+   },
+   {
+    "say": "يسلمو إيديك",
+    "sayLat": "yislamu ideiki",
+    "reply": "وإيديك، صحتين",
+    "replyLat": "w-ideik, sahtein",
+    "when": "yemeği yapana teşekkür"
+   },
+   {
+    "say": "شو أخبارك؟",
+    "sayLat": "shu akhbaarak?",
+    "reply": "ماشي الحال",
+    "replyLat": "maashi el-haal",
+    "when": "hâl hatır sormak"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "إذا كان حبيبك عسل لا تلحسه كلّه",
+    "lat": "iza kaan habibak ‘asal la tilhaso kullo",
+    "m": "dostun bal ise hepsini yalama: iyiliği sömürme"
+   },
+   {
+    "p": "متل الأطرش بالزفّة",
+    "lat": "metl el-atrash biz-zaffeh",
+    "m": "düğün alayındaki sağır gibi: orada ama habersiz"
+   },
+   {
+    "p": "بكرا بيدوب التلج وبيبان المرج",
+    "lat": "bukra bidoub et-talj w-biban el-marj",
+    "m": "yarın kar erir, çayır görünür: gerçek ortaya çıkar"
+   },
+   {
+    "p": "اللي ما بيعرف بيقول عدس",
+    "lat": "illi ma bya‘ref biqoul ‘adas",
+    "m": "bilmeyen mercimek der: dışarıdan bakan görünüşe göre yargılar"
+   },
+   {
+    "p": "يا آخد القرد على ماله، بيروح المال وبيبقى القرد على حاله",
+    "lat": "ya akhed el-ired ‘ala maalo, biroh el-maal w-bib’a el-ired ‘ala haalo",
+    "m": "maymunla parası için evlenirsen para gider maymun kalır"
+   }
+  ]
+ }
+}

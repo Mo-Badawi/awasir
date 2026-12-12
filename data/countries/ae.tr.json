@@ -1,0 +1,287 @@
+{
+ "tagline": "Çölle deniz arasında yedi emirlik; inci dalgıçlığından bugünün kulelerine",
+ "intro": [
+  "BAE, 1971’de kurulan yedi emirliğin birliğidir: Abu Dabi, Dubai, Şarika, Acman, Ümmülkayveyn, Re’sü’l-Hayme ve Füceyre. Toprakları kum çölü ve vahalardır; doğuda Hacer dağlarıyla sınırlanır.",
+  "Halkı eskiden inci dalgıçlığı, balıkçılık, ticaret ve deve çobanlığıyla geçinirdi; bugün de doğancılık, deve yarışı ve kahve mirasını, dünyanın her yerinden insanların yaşadığı modern şehirlerle birlikte yaşatırlar."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Herîs ve mecbus"
+  },
+  {
+   "k": "Millî kuş",
+   "v": "Doğan"
+  },
+  {
+   "k": "İklim",
+   "v": "Kıyıda sıcak ve nemli çöl, kışın ılıman"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Re’sü’l-Hayme’de Cebel Cis, yaklaşık 1.934 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Abu Dabi",
+   "desc": "Ada üzerindeki başkent, felec kanallarıyla Ayn vahası ve Liva’nın yüksek kumulları."
+  },
+  {
+   "name": "Dubai ve kuzey emirlikleri",
+   "desc": "Koyuyla Dubai, müzeleriyle Şarika, Acman, Ümmülkayveyn ve Re’sü’l-Hayme."
+  },
+  {
+   "name": "Füceyre ve doğu kıyısı",
+   "desc": "Umman Körfezi ve Hint Okyanusu’nda dağlar ve kumsallar."
+  }
+ ],
+ "places": [
+  {
+   "name": "Şeyh Zayed Büyük Camii",
+   "city": "Abu Dabi",
+   "desc": "Çok kubbeli beyaz cami; çiçek desenli mermer avlusuyla."
+  },
+  {
+   "name": "Fehidi mahallesi",
+   "city": "Dubai",
+   "desc": "Alçı ve mercandan eski evler ve bir zamanlar evleri serinleten “barcil” rüzgâr kuleleri."
+  },
+  {
+   "name": "Ayn vahası",
+   "city": "Ayn",
+   "desc": "Yer altı ve üstündeki eski su kanalları felecle sulanan binlerce hurma ağacı."
+  },
+  {
+   "name": "Bidye Camii",
+   "city": "Füceyre",
+   "desc": "BAE’nin ayakta kalan en eski camisi; dört kubbeli, küçük, kerpiç ve taştan."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ahmed bin Mâcid",
+   "years": "h. 9. yüzyıl",
+   "desc": "Cülfar’lı (Re’sü’l-Hayme) denizci; “Denizlerin Aslanı” denildi, denizcilik ve yıldızlar üzerine yazdı.",
+   "initial": "M"
+  },
+  {
+   "name": "el-Mâcidî bin Zâhir",
+   "years": "h. 11. yüzyıl",
+   "desc": "Emirliklerin en eski Nebatî şairlerinden; dizeleri hâlâ okunur.",
+   "initial": "Z"
+  }
+ ],
+ "foodIntro": "Emirlik mutfağı denizden ve hurmadan gelir: balık, pirinç ve hurma; kakuleli, safranlı kahve.",
+ "food": [
+  {
+   "name": "Herîs",
+   "region": "Tüm emirlikler",
+   "when": "Ramazan ve bayram",
+   "desc": "Buğday ve et saatlerce pişirilip hamur kıvamına gelene dek dövülür, üstüne sade yağ."
+  },
+  {
+   "name": "Mecbus",
+   "region": "Tüm emirlikler",
+   "desc": "Kuru limonlu baharatlı pilav; et, tavuk ya da balıkla."
+  },
+  {
+   "name": "Lukaymat",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Üstüne hurma pekmezi dökülen çıtır kızarmış hamur topları."
+  },
+  {
+   "name": "Belalit",
+   "region": "Her ev",
+   "when": "kahvaltı",
+   "desc": "Safran ve kakuleli tatlı şehriye; üstünde omlet."
+  },
+  {
+   "name": "Kahve ve hurma",
+   "region": "Her meclis",
+   "desc": "Misafire ilk sunulan; Arap kahvesi somut olmayan miras listesindedir."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Doğancılık",
+   "body": "Doğan yetiştirip avcılık için eğitmek; babadan oğula geçen eski bir sanat."
+  },
+  {
+   "title": "Deve yarışları",
+   "body": "Kışın yapılan, tüm emirliklerden insanların toplandığı deve yarışları."
+  },
+  {
+   "title": "Sadu",
+   "body": "Koyun ve deve yününden renkli ipliklerle Bedevi dokuması; kadınlar çadır ve halı yapar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Ayyala",
+   "desc": "Değnek tutan iki sıra erkek, davul ve şiir eşliğinde salınır."
+  },
+  {
+   "name": "Yovla",
+   "desc": "Gencin tüfeği ya da değneği havaya atıp ustalıkla yakaladığı gösteri."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "İnci",
+   "place": "Körfez",
+   "desc": "Dalgıçlar inci için istiridye toplamak üzere aylarca denizde kalırdı."
+  },
+  {
+   "name": "Liva hurması",
+   "place": "Liva",
+   "desc": "Çiftçilerin en güzel hurmalarıyla yarıştığı yıllık taze hurma festivali."
+  },
+  {
+   "name": "Doğanlar",
+   "place": "Tüm emirlikler",
+   "desc": "Kendilerine özel hastaneleri vardır, meclislerde elde taşınır."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Emirlik lehçesi bir Körfez lehçesidir; cim bazen “y” okunur: “cit” “yit” olur; deniz ve çöl kelimeleriyle zengindir."
+  ],
+  "variants": [
+   {
+    "name": "Şehirler",
+    "say": "شحالك؟ عساك بخير",
+    "lat": "shhalik? ‘asak bkheir",
+    "desc": "“Şhalik” nasılsın demektir."
+   },
+   {
+    "name": "Çöl",
+    "say": "يزاك الله خير",
+    "lat": "yizak allah khair",
+    "desc": "Cim “y” olur: “cezak” “yizak” olur."
+   }
+  ],
+  "funFact": "Emirliklerde “hub” “değil” demektir: “hub zeyn”, iyi değil.",
+  "words": [
+   {
+    "w": "شحالك",
+    "lat": "shhalik",
+    "m": "nasılsın",
+    "ex": "شحالك اليوم؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "çok",
+    "ex": "شكرًا وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "şimdi",
+    "ex": "ييت الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبا",
+    "lat": "aba",
+    "m": "istiyorum",
+    "ex": "أبا قهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "iyi",
+    "ex": "زين ما سوّيت",
+    "tag": "daily"
+   },
+   {
+    "w": "سيده",
+    "lat": "seedah",
+    "m": "dümdüz",
+    "ex": "روح سيده",
+    "tag": "daily"
+   },
+   {
+    "w": "فديتك",
+    "lat": "fadeitak",
+    "m": "canım",
+    "ex": "هلا فديتك",
+    "tag": "feelings"
+   },
+   {
+    "w": "الربع",
+    "lat": "ar-rab‘",
+    "m": "arkadaşlar",
+    "ex": "يا الربع تعالوا",
+    "tag": "daily"
+   },
+   {
+    "w": "عيل",
+    "lat": "‘ayal",
+    "m": "öyleyse",
+    "ex": "عيل نمشي",
+    "tag": "daily"
+   },
+   {
+    "w": "ترى",
+    "lat": "tara",
+    "m": "bak, haberin olsun",
+    "ex": "ترى الدوام بكرة",
+    "tag": "daily"
+   },
+   {
+    "w": "هب",
+    "lat": "hub",
+    "m": "değil",
+    "ex": "هب زين",
+    "tag": "tricky",
+    "note": "“esmek” değil, olumsuzluk"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "مرحبا الساع",
+    "sayLat": "marhaba as-saa‘",
+    "reply": "مرحبتين",
+    "replyLat": "marhabtein",
+    "when": "sıcak bir Emirlik karşılaması"
+   },
+   {
+    "say": "شحالك؟",
+    "sayLat": "shhalik?",
+    "reply": "بخير، الله يسلمك",
+    "replyLat": "bkheir, allah ysalmak",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "يزاك الله خير",
+    "sayLat": "yizak allah khair",
+    "reply": "وإياك",
+    "replyLat": "w-iyyaak",
+    "when": "teşekkür"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل عود فيه دخان",
+    "lat": "kill ‘oud fih dukhan",
+    "m": "her çubuğun dumanı vardır: kusursuz kimse yok"
+   },
+   {
+    "p": "الحرّ تكفيه الإشارة",
+    "lat": "al-hurr tekfeeh el-ishara",
+    "m": "arifler bir işaretle anlar"
+   },
+   {
+    "p": "من عاشر القوم أربعين يوم صار منهم",
+    "lat": "min ‘aashar al-gaum arba‘in yoom saar minhum",
+    "m": "bir toplulukla kırk gün yaşayan onlardan olur"
+   }
+  ]
+ }
+}

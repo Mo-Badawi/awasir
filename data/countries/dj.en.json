@@ -1,0 +1,267 @@
+{
+ "tagline": "Gateway to the Red Sea, land of salt lakes and volcanoes",
+ "intro": [
+  "Djibouti is a small country on the Bab al-Mandab strait, where the Red Sea meets the Gulf of Aden. Its land is hot and volcanic, home to Lake Assal, the lowest point in Africa.",
+  "Its people are mainly Afar and Somali, both Muslim; Arabic and French are its official languages, and its port is one of Africa’s most important."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Skoudehkaris (spiced rice and meat)"
+  },
+  {
+   "k": "Lowest point",
+   "v": "Lake Assal, 155 m below sea level"
+  },
+  {
+   "k": "Peoples",
+   "v": "Afar and Somali"
+  },
+  {
+   "k": "Location",
+   "v": "On the Bab al-Mandab strait"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Djibouti City",
+   "desc": "The capital and port, with its markets and old European quarter."
+  },
+  {
+   "name": "Tadjourah",
+   "desc": "The oldest town, white houses on a blue gulf."
+  },
+  {
+   "name": "The interior",
+   "desc": "Lakes Assal and Abbe, and deserts of lava."
+  }
+ ],
+ "places": [
+  {
+   "name": "Lake Assal",
+   "city": "The centre",
+   "desc": "A lake saltier than the Dead Sea, ringed by white salt flats."
+  },
+  {
+   "name": "Lake Abbe",
+   "city": "The south-west",
+   "desc": "Limestone chimneys puffing steam, like another planet."
+  },
+  {
+   "name": "Moucha Islands",
+   "city": "Gulf of Tadjourah",
+   "desc": "Coral reefs, visited by whale sharks in winter."
+  }
+ ],
+ "people": [
+  {
+   "name": "Hassan Gouled Aptidon",
+   "years": "1916–2006",
+   "desc": "Djibouti’s first president after independence in 1977.",
+   "initial": "H"
+  },
+  {
+   "name": "Abdourahman Waberi",
+   "years": "1965–",
+   "desc": "A Djiboutian novelist writing about his country and Africa, translated into many languages.",
+   "initial": "W"
+  }
+ ],
+ "foodIntro": "Djiboutian food blends Afar, Somali, Yemeni and Indian flavours: spiced meat and rice, lahoh bread and milky tea.",
+ "food": [
+  {
+   "name": "Skoudehkaris",
+   "region": "Everywhere",
+   "desc": "Rice cooked with lamb, spices and tomato."
+  },
+  {
+   "name": "Lahoh",
+   "region": "Everywhere",
+   "when": "breakfast",
+   "desc": "Spongy thin bread with honey or ghee."
+  },
+  {
+   "name": "Fah-fah",
+   "region": "Everywhere",
+   "desc": "Goat soup with vegetables and hot pepper."
+  },
+  {
+   "name": "Grilled fish",
+   "region": "The coast",
+   "desc": "Fish split, spiced and baked in a clay oven, known as “Yemeni”."
+  },
+  {
+   "name": "Halwa",
+   "region": "Everywhere",
+   "when": "Eid",
+   "desc": "A sticky sweet of sugar, ghee and cardamom."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Tea and talk",
+   "body": "People gather in the afternoon over milky tea and talk, as the heat halts work at midday."
+  },
+  {
+   "title": "Dress",
+   "body": "Men wear the colourful wrap (futa) and women wide bright dresses and headscarves."
+  },
+  {
+   "title": "Weddings",
+   "body": "Days of song, dance and feasts gathering large families."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Afar song",
+   "desc": "Group singing with clapping, telling of camels and the desert."
+  },
+  {
+   "name": "Modern Somali song",
+   "desc": "With oud and violin, carrying poems of love and homeland."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Salt",
+   "place": "Lake Assal",
+   "desc": "Afar caravans once carried salt slabs to Ethiopia."
+  },
+  {
+   "name": "Whale sharks",
+   "place": "Gulf of Tadjourah",
+   "desc": "They arrive in winter and visitors swim alongside them."
+  },
+  {
+   "name": "The port",
+   "place": "Djibouti City",
+   "desc": "Ethiopia’s and the Horn’s gateway to the sea."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Djiboutians speak Afar and Somali, alongside Arabic and French; many speak all four."
+  ],
+  "variants": [
+   {
+    "name": "Afar",
+    "say": "نغا؟",
+    "lat": "nagaa?",
+    "desc": "“Peace?”, the Afar greeting."
+   },
+   {
+    "name": "Somali",
+    "say": "إسكا وارن؟",
+    "lat": "iska warran?",
+    "desc": "“What’s your news?”"
+   }
+  ],
+  "funFact": "Young Djiboutians mix languages in one sentence: start in Somali, carry on in French and end with “inshallah”.",
+  "words": [
+   {
+    "w": "نغا",
+    "lat": "nagaa",
+    "m": "peace, hello (Afar)",
+    "ex": "نغا، نغا",
+    "tag": "daily"
+   },
+   {
+    "w": "ها",
+    "lat": "haa",
+    "m": "yes (Somali)",
+    "ex": "ها، وا رن",
+    "tag": "daily"
+   },
+   {
+    "w": "مَيا",
+    "lat": "maya",
+    "m": "no (Somali)",
+    "ex": "مَيا، مهدسنيد",
+    "tag": "daily"
+   },
+   {
+    "w": "مهدسنيد",
+    "lat": "mahadsanid",
+    "m": "thank you (Somali)",
+    "ex": "مهدسنيد، ساحب",
+    "tag": "daily"
+   },
+   {
+    "w": "شاه",
+    "lat": "shaah",
+    "m": "tea",
+    "ex": "شاه كولول",
+    "tag": "food"
+   },
+   {
+    "w": "بريس",
+    "lat": "bariis",
+    "m": "rice",
+    "ex": "بريس إيو هيلب",
+    "tag": "food"
+   },
+   {
+    "w": "هويو",
+    "lat": "hooyo",
+    "m": "mum (Somali)",
+    "ex": "هويو، إسكا وارن؟",
+    "tag": "family"
+   },
+   {
+    "w": "غوري",
+    "lat": "guri",
+    "m": "house (Somali)",
+    "ex": "غوريغا",
+    "tag": "home"
+   },
+   {
+    "w": "بونجور",
+    "lat": "bonjour",
+    "m": "good morning (French)",
+    "ex": "بونجور، إسكا وارن؟",
+    "tag": "tricky",
+    "note": "French is heard on the street, mixed with Somali and Arabic"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم",
+    "sayLat": "as-salaamu ‘alaykum",
+    "reply": "وعليكم السلام",
+    "replyLat": "wa ‘alaykum as-salaam",
+    "when": "the greeting in every language"
+   },
+   {
+    "say": "إسكا وارن؟",
+    "sayLat": "iska warran?",
+    "reply": "وا فيكان",
+    "replyLat": "waa fiican",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "نبد غِيلْيو",
+    "sayLat": "nabad gelyo",
+    "reply": "نبد",
+    "replyLat": "nabad",
+    "when": "farewell"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الاتحاد قوة",
+    "lat": "Midnimo waa awood",
+    "m": "unity is strength"
+   },
+   {
+    "p": "من لم يسافر فلا عينين له",
+    "lat": "Nin aan dhul marin dhaayo ma leh",
+    "m": "who has not travelled has no eyes"
+   },
+   {
+    "p": "من لا علم له لا نور له",
+    "lat": "Aqoon la’aan waa iftiin la’aan",
+    "m": "without knowledge there is no light"
+   }
+  ]
+ }
+}

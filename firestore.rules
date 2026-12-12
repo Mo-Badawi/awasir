@@ -40,9 +40,17 @@ service cloud.firestore {
       match /rsvps/{uid} {
         allow read: if signedIn();
         allow write: if signedIn() && me() == uid
+          && exists(/databases/$(db)/documents/meetings/$(id))
           && request.resource.data.keys().hasOnly(['going', 'country', 'at'])
           && request.resource.data.going is bool && str(request.resource.data.country, 2);
       }
+    }
+    // الحضور والغياب: يأخذه المشرف بعد اللقاء، ويقرؤه الأعضاء (منه يُحسب تقييم كل عضو)
+    match /attendance/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin() && (request.method == 'delete' || (
+        request.resource.data.keys().hasOnly(['present', 'at'])
+        && request.resource.data.present is map && request.resource.data.present.size() <= 3000));
     }
     match /config/agenda {
       allow read: if true;

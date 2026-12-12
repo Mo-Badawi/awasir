@@ -1,0 +1,337 @@
+{
+ "tagline": "Büyük Sahra’nın denizle buluştuğu yer, Ömer Muhtar’ın ülkesi",
+ "intro": [
+  "Libya büyük kısmı çöl olan geniş bir ülkedir ve Afrika’nın en uzun Akdeniz kıyısına sahiptir. Halkın çoğu Trablus, Bingazi ve Misrata gibi kıyı şehirlerinde yaşar; güneyde vahalar ve kayalık dağlar uzanır.",
+  "Libyalılar İslam’ı erken kabul etti; Kur’an’ı Nâfi‘ kanalıyla Kâlûn rivayetiyle okurlar; zaviyeler ve hafızlar çoktur. Misafirperverlikleri ve hiçbir sohbetin bitmeden içilmesi gereken üç bardak çaylarıyla bilinirler."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Bazin"
+  },
+  {
+   "k": "Kıyı şeridi",
+   "v": "Akdeniz’de yaklaşık 1.770 km"
+  },
+  {
+   "k": "İklim",
+   "v": "Kıyıda Akdeniz, içeride kuru çöl"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Tibesti’de Bikku Bitti, yaklaşık 2.267 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Trablus ve batı",
+   "desc": "Başkent ve eski şehri, batı kıyı kasabaları ve zeytinlikler."
+  },
+  {
+   "name": "Nefuse Dağları",
+   "desc": "Eski Amazigh köyleri ve tahkimli tahıl ambarları bulunan kayalık yaylalar."
+  },
+  {
+   "name": "Berka ve Yeşil Dağ",
+   "desc": "Bingazi, Beyza ve Derne; denizin üstünde ormanlık, yağışlı Yeşil Dağ."
+  },
+  {
+   "name": "Fizan",
+   "desc": "Çöl güneyi: Sebha, hurma vahaları ve kum tepeleri arasında tuzlu göller."
+  }
+ ],
+ "places": [
+  {
+   "name": "Eski Şehir",
+   "city": "Trablus",
+   "desc": "Dar sokaklar, çarşılar ve Osmanlı camileri; kapısında Roma dönemi Marcus Aurelius Takı."
+  },
+  {
+   "name": "Leptis Magna",
+   "city": "Hums",
+   "desc": "Tiyatrosu, çarşısı ve hamamlarıyla denizdeki en güzel Roma şehirlerinden biri."
+  },
+  {
+   "name": "Gadamis",
+   "city": "Batı çölü",
+   "desc": "“Çölün incisi”: bitişik beyaz evler ve yaz ortasında serin kalan üstü kapalı geçitler."
+  },
+  {
+   "name": "Şahhat (Kirene)",
+   "city": "Yeşil Dağ",
+   "desc": "Dağın kenarında denize bakan antik bir Yunan şehrinin kalıntıları."
+  }
+ ],
+ "people": [
+  {
+   "name": "Ömer Muhtar",
+   "years": "1858–1931",
+   "desc": "Zaviyelerde Kur’an hocasıyken yaklaşık yirmi yıl direnişe önderlik etti; “Şehitlerin Şeyhi” denildi.",
+   "initial": "Ö"
+  },
+  {
+   "name": "Ahmed Refik el-Mehdevî",
+   "years": "1898–1961",
+   "desc": "“Vatan şairi”; Libya sevgisini ve gurbetçilerin özlemini yazdı.",
+   "initial": "M"
+  },
+  {
+   "name": "İbrahim el-Kuni",
+   "years": "d. 1948",
+   "desc": "Gadamisli romancı; çöl ve Tuareg halkı üzerine onlarca roman yazdı.",
+   "initial": "K"
+  }
+ ],
+ "foodIntro": "Libya mutfağı Amazigh, Arap, Osmanlı ve İtalyan köklerini birleştirir; çoğu zaman harisa ve acı biberle baharatlanır.",
+ "food": [
+  {
+   "name": "Bazin",
+   "region": "Tüm Libya",
+   "desc": "Et yahnisi, patates ve yumurtayla çevrili piramit şeklinde arpa hamuru; elle yenir."
+  },
+  {
+   "name": "Kuskus",
+   "region": "Batı",
+   "when": "cuma günleri",
+   "desc": "Buharda pişmiş elle yuvarlanmış irmik; üstünde et, sebze, nohut ve tatlı soğan."
+  },
+  {
+   "name": "Libya çorbası",
+   "region": "Her ev",
+   "when": "Ramazan",
+   "desc": "Arpa şehriyeli, domatesli ve kuru naneli et çorbası; her iftarda bulunur."
+  },
+  {
+   "name": "Usban",
+   "region": "Tüm Libya",
+   "when": "Kurban Bayramı",
+   "desc": "Pirinç, et ve otlarla doldurulup et suyunda pişirilen bumbar."
+  },
+  {
+   "name": "Mbakbaka",
+   "region": "Trablus",
+   "desc": "Et suyunu çekene kadar acı etli sosta pişirilen makarna."
+  },
+  {
+   "name": "Yer fıstıklı çay",
+   "region": "Tüm Libya",
+   "desc": "Yüksekten dökülen köpüklü koyu çay; son bardağa yer fıstığı eklenir."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Üç bardak çay",
+   "body": "Çay bir oturumda üç kez sunulur, ilki koyu, sonuncusu hafiftir; bitmeden kalkmamak nezakettir."
+  },
+  {
+   "title": "Bir haftalık düğün",
+   "body": "Düğün günlerce sürer: kına gecesi, gelinlik gecesi ve sonra düğün günü; her gecenin kendi kıyafeti ve şarkıları vardır."
+  },
+  {
+   "title": "Cerd ve geleneksel kıyafet",
+   "body": "Erkekler özel günlerde vücuda sarılan beyaz yün cerd ve kırmızı takke giyer."
+  },
+  {
+   "title": "Kur’an hıfzı",
+   "body": "Köy ve şehir zaviyelerinde çocuklar Kur’an’ı küçük yaşta hatmeder, aile hatmi kutlar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Malûf",
+   "desc": "Trablus’ta Endülüs kökenli şarkılar; ud ve deflerle topluluklar icra eder."
+  },
+  {
+   "name": "Merskavi",
+   "desc": "Bingazi ve doğudan, kendine özgü ritmi ve aşk, hasret sözleriyle halk şarkısı."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Kâlûn rivayeti",
+   "place": "Tüm Libya",
+   "desc": "Libyalılar Kur’an’ı Medineli Nâfi‘den Kâlûn rivayetiyle okur; kendine has bir sesi vardır."
+  },
+  {
+   "name": "Fizan hurması",
+   "place": "Fizan",
+   "desc": "Vahalarda yüz binlerce hurma ağacı; en ünlüleri barnsi ve tasfert."
+  },
+  {
+   "name": "Terhune zeytinyağı",
+   "place": "Terhune ve Mesellata",
+   "desc": "Evlerin gurur duyduğu yağı veren asırlık zeytin ağaçları."
+  },
+  {
+   "name": "Çöl",
+   "place": "Akakus ve Ubari",
+   "desc": "Binlerce yıllık kaya resimleri ve kum tepeleri arasında mavi göller."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Libya Arapçası Mağrip lehçesidir; batıda Tunus’a, doğuda Bedevi Mısır lehçesine yakındır ve İtalyanca, Türkçe kelimeler içerir."
+  ],
+  "variants": [
+   {
+    "name": "Trablus ve batı",
+    "say": "شِن تبّي؟",
+    "lat": "shin tibbi?",
+    "desc": "“Şin” ne, “tibbi” istiyorsun demektir."
+   },
+   {
+    "name": "Bingazi ve doğu",
+    "say": "ݢالّي توّا نجي",
+    "lat": "galli tawwa nji",
+    "desc": "Kaf Bedeviler gibi “g”dir; Mısır’ın batı çölü ağzına daha yakındır."
+   }
+  ],
+  "funFact": "Libya’yı ziyaret eden en çok “bahi” kelimesini duyar: iyi ve tamam demektir, fasih “behiyy” (parlak) kökünden.",
+  "words": [
+   {
+    "w": "شِن",
+    "lat": "shin",
+    "m": "ne",
+    "ex": "شن قلت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "توّا",
+    "lat": "tawwa",
+    "m": "şimdi",
+    "ex": "توّا نجي",
+    "tag": "daily"
+   },
+   {
+    "w": "باهي",
+    "lat": "baahi",
+    "m": "iyi, tamam",
+    "ex": "باهي، نتلاقوا غدوة",
+    "tag": "daily"
+   },
+   {
+    "w": "نبّي",
+    "lat": "nibbi",
+    "m": "istiyorum",
+    "ex": "نبّي شاهي",
+    "tag": "daily"
+   },
+   {
+    "w": "هلبة",
+    "lat": "hilba",
+    "m": "çok",
+    "ex": "نحبّك هلبة",
+    "tag": "feelings"
+   },
+   {
+    "w": "علاش",
+    "lat": "‘alaash",
+    "m": "neden",
+    "ex": "علاش تأخرت؟",
+    "tag": "daily"
+   },
+   {
+    "w": "قدّاش",
+    "lat": "qaddaash",
+    "m": "ne kadar",
+    "ex": "قدّاش سومه؟",
+    "tag": "daily"
+   },
+   {
+    "w": "زعمة",
+    "lat": "za‘ma",
+    "m": "acaba, belki",
+    "ex": "زعمة يجي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سمح",
+    "lat": "samih",
+    "m": "güzel",
+    "ex": "الحوش سمح",
+    "tag": "feelings"
+   },
+   {
+    "w": "حوش",
+    "lat": "housh",
+    "m": "ev",
+    "ex": "تعال للحوش",
+    "tag": "tricky",
+    "note": "Doğu Arap ülkelerinde yalnızca avlu demektir"
+   },
+   {
+    "w": "شاهي",
+    "lat": "shaahi",
+    "m": "çay",
+    "ex": "كاس شاهي",
+    "tag": "food"
+   },
+   {
+    "w": "ميسالش",
+    "lat": "misalsh",
+    "m": "zararı yok",
+    "ex": "ميسالش، صارت",
+    "tag": "feelings"
+   },
+   {
+    "w": "خوي",
+    "lat": "khuy",
+    "m": "kardeşim",
+    "ex": "يا خوي اسمعني",
+    "tag": "family"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شن حالك؟",
+    "sayLat": "shin haalak?",
+    "reply": "باهي، الحمد لله",
+    "replyLat": "baahi, el-hamdu lillah",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhba",
+    "reply": "مرحبتين",
+    "replyLat": "marhabtein",
+    "when": "karşılama"
+   },
+   {
+    "say": "يعطيك الصحة",
+    "sayLat": "ya‘tik es-saha",
+    "reply": "وإياك",
+    "replyLat": "w-iyyaak",
+    "when": "emek ya da hizmet için teşekkür"
+   },
+   {
+    "say": "بالصحة والهناء",
+    "sayLat": "bis-saha wil-hna",
+    "reply": "الله يسلمك",
+    "replyLat": "allah ysallmak",
+    "when": "yemekten sonra ya da yeni bir şey giyince"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "اللي فات مات",
+    "lat": "elli faat maat",
+    "m": "geçen geçmiştir, üzülme"
+   },
+   {
+    "p": "ما يحسّ بالجمرة إلا اللي عافس عليها",
+    "lat": "ma yhiss bil-jamra illa elli ‘aafis ‘aleiha",
+    "m": "ateş düştüğü yeri yakar"
+   },
+   {
+    "p": "خوك خوك لا يغرّك صاحبك",
+    "lat": "khuk khuk la yghurrak saahbak",
+    "m": "kardeş kardeştir, arkadaşa aldanma"
+   },
+   {
+    "p": "اللي يحب الزين يصبر على تقلاقه",
+    "lat": "elli yhibb ez-zein yusbur ‘ala taglaaga",
+    "m": "güzeli seven cefasına katlanır"
+   }
+  ]
+ }
+}

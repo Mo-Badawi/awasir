@@ -1,0 +1,287 @@
+{
+ "tagline": "A small peninsula reaching into the sea, between desert heritage and modern life",
+ "intro": [
+  "Qatar is a peninsula jutting from eastern Arabia into the Gulf; its land is flat desert and dunes that meet the sea at Khor al-Udaid.",
+  "Its people lived from pearl diving, fishing and herding; Doha has since become a modern city of museums, libraries and stadiums, and hosted the 2022 World Cup, the first in an Arab country."
+ ],
+ "facts": [
+  {
+   "k": "National dish",
+   "v": "Machboos"
+  },
+  {
+   "k": "Emblem",
+   "v": "Two swords, a dhow and two palms on the emblem"
+  },
+  {
+   "k": "Climate",
+   "v": "Hot, humid desert summers; mild winters"
+  },
+  {
+   "k": "Landmark event",
+   "v": "First World Cup in an Arab country (2022)"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Doha",
+   "desc": "The capital on a crescent bay, with its corniche, towers and old souq."
+  },
+  {
+   "name": "The north",
+   "desc": "Old fishing villages, al-Zubarah and quiet beaches."
+  },
+  {
+   "name": "The south",
+   "desc": "Sand dunes and Khor al-Udaid, where the sand meets the sea."
+  }
+ ],
+ "places": [
+  {
+   "name": "Souq Waqif",
+   "city": "Doha",
+   "desc": "A heritage market of mud-walled alleys with spices, falcons and cafés."
+  },
+  {
+   "name": "Museum of Islamic Art",
+   "city": "Doha",
+   "desc": "A white building on the sea holding Islamic treasures from three continents."
+  },
+  {
+   "name": "Al-Zubarah Fort",
+   "city": "The north",
+   "desc": "A fort beside an old pearling town on the World Heritage list."
+  },
+  {
+   "name": "Khor al-Udaid",
+   "city": "The south",
+   "desc": "The “inland sea”, a bay ringed by dunes, among the Gulf’s finest sights."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammad ibn ‘Uthaymin",
+   "years": "1854–1944",
+   "desc": "A poet who lived in Qatar and Najd, one of the best-known classical Arabic poets of the peninsula in his day.",
+   "initial": "U"
+  },
+  {
+   "name": "Mutaz Barshim",
+   "years": "1991–",
+   "desc": "High-jump champion who shared the Tokyo Olympic gold in a gesture of sportsmanship people loved.",
+   "initial": "M"
+  }
+ ],
+ "foodIntro": "Qatari cooking is Gulf food: spiced rice, harees and sweets with dates and saffron.",
+ "food": [
+  {
+   "name": "Machboos",
+   "region": "Every home",
+   "desc": "Spiced rice with dried lime and meat, chicken or fish."
+  },
+  {
+   "name": "Harees",
+   "region": "Every home",
+   "when": "Ramadan and Eid",
+   "desc": "Wheat and meat cooked for hours and beaten smooth."
+  },
+  {
+   "name": "Thareed",
+   "region": "Every home",
+   "when": "Ramadan",
+   "desc": "Thin bread soaked in meat and vegetable broth."
+  },
+  {
+   "name": "Balaleet",
+   "region": "Every home",
+   "when": "breakfast",
+   "desc": "Sweet vermicelli with saffron and cardamom, topped with egg."
+  },
+  {
+   "name": "Luqaimat",
+   "region": "Every home",
+   "desc": "Fried dough balls drizzled with date syrup."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Falconry",
+   "body": "Raising falcons and hunting with them is an inherited passion, with a yearly festival and a falcon hospital."
+  },
+  {
+   "title": "The majlis",
+   "body": "The open guest room, where Arabic coffee and dates are served and news is shared."
+  },
+  {
+   "title": "Garangao",
+   "body": "On the night of mid-Ramadan children go house to house with bags, singing and collecting sweets."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Ardha",
+   "desc": "A group dance with swords and drums performed at Eid and on National Day."
+  },
+  {
+   "name": "Fijiri",
+   "desc": "Songs of sailors and pearl divers, with clapping and clay pots."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "The 2022 World Cup",
+   "place": "Doha",
+   "desc": "The first in an Arab country, with stadiums including one shaped like a tent."
+  },
+  {
+   "name": "Falcons",
+   "place": "Souq Waqif",
+   "desc": "A dedicated falcon market and a hospital that treats them."
+  },
+  {
+   "name": "The National Library",
+   "place": "Doha",
+   "desc": "A large library holding rare Arabic manuscripts and maps."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Qatari is a Gulf dialect close to Bahraini and Emirati, where jim is sometimes y and kaf ch."
+  ],
+  "variants": [
+   {
+    "name": "Town speech",
+    "say": "شلونك؟ شخبارك؟",
+    "lat": "shlonak? shakhbarak?",
+    "desc": "The usual question about health and news."
+   },
+   {
+    "name": "The desert",
+    "say": "وش لونك؟",
+    "lat": "wesh lonak?",
+    "desc": "“Wesh” means what, “lonak” your state."
+   }
+  ],
+  "funFact": "“Zein” in Qatar means both good and beautiful, and is said to agree: “zein, yseer”.",
+  "words": [
+   {
+    "w": "شلونك",
+    "lat": "shlonak",
+    "m": "how are you",
+    "ex": "شلونك اليوم؟",
+    "tag": "daily"
+   },
+   {
+    "w": "وايد",
+    "lat": "waayed",
+    "m": "a lot",
+    "ex": "حر وايد",
+    "tag": "daily"
+   },
+   {
+    "w": "الحين",
+    "lat": "al-heen",
+    "m": "now",
+    "ex": "تعال الحين",
+    "tag": "daily"
+   },
+   {
+    "w": "أبا",
+    "lat": "aba",
+    "m": "I want",
+    "ex": "أبا گهوة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "good",
+    "ex": "زين، يصير",
+    "tag": "daily"
+   },
+   {
+    "w": "شو",
+    "lat": "shu",
+    "m": "what",
+    "ex": "شو تبا؟",
+    "tag": "daily"
+   },
+   {
+    "w": "سيدا",
+    "lat": "seeda",
+    "m": "straight ahead",
+    "ex": "روح سيدا",
+    "tag": "daily"
+   },
+   {
+    "w": "گهوة",
+    "lat": "gahwa",
+    "m": "coffee",
+    "ex": "گهوة وتمر",
+    "tag": "food"
+   },
+   {
+    "w": "يدّي",
+    "lat": "yaddi",
+    "m": "grandpa",
+    "ex": "بيت يدّي",
+    "tag": "family"
+   },
+   {
+    "w": "فريج",
+    "lat": "frij",
+    "m": "neighbourhood",
+    "ex": "عيال الفريج",
+    "tag": "home"
+   },
+   {
+    "w": "ريّال",
+    "lat": "rayyal",
+    "m": "man",
+    "ex": "ريّال طيب",
+    "tag": "tricky",
+    "note": "not the currency: it is rajjal with jim turned to y"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "شلونك؟",
+    "sayLat": "shlonak?",
+    "reply": "بخير، الحمد لله",
+    "replyLat": "b-kheir, el-hamdilla",
+    "when": "asking how someone is"
+   },
+   {
+    "say": "حيّاك الله",
+    "sayLat": "hayyak allah",
+    "reply": "الله يحييك",
+    "replyLat": "allah yhayyik",
+    "when": "welcoming a guest"
+   },
+   {
+    "say": "مشكور",
+    "sayLat": "mashkour",
+    "reply": "العفو",
+    "replyLat": "el-‘afu",
+    "when": "thanks"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الجار قبل الدار",
+    "lat": "el-yaar gabl ed-daar",
+    "m": "choose the neighbour before the house"
+   },
+   {
+    "p": "اللي ما يطول العنب يقول عنه حامض",
+    "lat": "elli ma ytool el-‘enab ygool ‘anna hamedh",
+    "m": "who can’t reach the grapes calls them sour"
+   },
+   {
+    "p": "كل طير يطير بجناحه",
+    "lat": "kil teir yteer b-yanaaha",
+    "m": "every bird flies on its own wings"
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "tagline": "Sedir ağacının yurdu, denize inen yeşil dağlar",
+ "intro": [
+  "Lübnan, Akdeniz kıyısında iki sıradağ arasında uzanan ve ortasında Bekaa ovası bulunan küçük bir ülkedir. Aynı gün Beyrut’ta denize girip dağlarında karla oynayabilirsiniz.",
+  "Kıyı şehirleri dünyanın en eskilerindendir: Sur, Sayda, Biblos ve Trablus. Beyrut’ta Şam halkının imamı İmam Evzâî’nin makamı vardır. Lübnanlılar her kıtaya yayılmıştır ve mutfaklarını, köylerine duydukları özlemi yanlarında taşırlar."
+ ],
+ "facts": [
+  {
+   "k": "Millî yemek",
+   "v": "Tabule ve içli köfte"
+  },
+  {
+   "k": "Simge ağaç",
+   "v": "Bayrağın ortasındaki sedir"
+  },
+  {
+   "k": "İklim",
+   "v": "Akdeniz; dağlarda bol kar"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Kurnet es-Sevda, yaklaşık 3.088 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Beyrut",
+   "desc": "Denize uzanan bir burun üzerindeki başkent; uzun sahil yolu ve eski mahalleleri."
+  },
+  {
+   "name": "Lübnan Dağı",
+   "desc": "Yamaçlarda kırmızı kiremitli köyler, elma bahçeleri, bağlar ve kayak merkezleri."
+  },
+  {
+   "name": "Kuzey",
+   "desc": "Çarşıları ve tatlılarıyla Trablus, ormanlarıyla Akkar ve sedirleriyle Kadişa vadisi."
+  },
+  {
+   "name": "Güney",
+   "desc": "Denizde Sayda ve Sur; ardında zeytin ve tütün tepeleri."
+  },
+  {
+   "name": "Bekaa",
+   "desc": "İki sıradağ arasındaki bereketli ova; buğday ve sebze ambarı, Baalbek buradadır."
+  }
+ ],
+ "places": [
+  {
+   "name": "Baalbek",
+   "city": "Bekaa",
+   "desc": "Dev sütunlu Roma tapınakları; insanların kaldırdığı en büyük taşlardan bazıları."
+  },
+  {
+   "name": "Ceita Mağarası",
+   "city": "Kesrevan",
+   "desc": "Sarkıt ve dikitlerden oluşan, alt katı tekneyle geçilen bir nehir olan mağara."
+  },
+  {
+   "name": "Tanrı’nın Sedirleri",
+   "city": "Bşarri",
+   "desc": "Kadişa vadisinin üstünde yüzlerce yaşında sedirlerden oluşan koru."
+  },
+  {
+   "name": "Sayda Deniz Kalesi",
+   "city": "Sayda",
+   "desc": "Şehre taş bir yolla bağlanan adacık üzerindeki küçük kale; Haçlılar yaptı, Müslümanlar yeniledi."
+  }
+ ],
+ "people": [
+  {
+   "name": "İmam Evzâî",
+   "years": "h. 88–157",
+   "desc": "Zamanında Şam halkının imamı; Beyrut’ta sınır nöbetinde yaşadı ve orada defnedildi.",
+   "initial": "E"
+  },
+  {
+   "name": "Halil Cibran",
+   "years": "1883–1931",
+   "desc": "Bşarrili yazar ve ressam; Ermiş kitabı dünyada en çok çevrilen kitaplardandır.",
+   "initial": "C"
+  },
+  {
+   "name": "Feyruz",
+   "years": "d. 1934",
+   "desc": "Arap sabahlarının sesi; şarkıları Arap dünyasında her sabah evlerde ve arabalarda çalar.",
+   "initial": "F"
+  }
+ ],
+ "foodIntro": "Lübnan mutfağı mezeleriyle ünlüdür: masaya birlikte konan onlarca küçük taze tabak.",
+ "food": [
+  {
+   "name": "Tabule",
+   "region": "Tüm Lübnan",
+   "desc": "İnce kıyılmış maydanoz, domates, bulgur, limon ve zeytinyağı; marul yaprağıyla yenir."
+  },
+  {
+   "name": "Fattuş",
+   "region": "Tüm Lübnan",
+   "desc": "Kızarmış ekmek, nar ekşisi ve sumaklı sebze salatası."
+  },
+  {
+   "name": "Çiğ köfte (kibbe nayye)",
+   "region": "Dağ ve güney",
+   "when": "pazar öğle yemeği",
+   "desc": "Bulgurla dövülmüş taze et; zeytinyağı gezdirilir, nane ve soğanla yenir."
+  },
+  {
+   "name": "Zahterli manuşe",
+   "region": "Her fırın",
+   "when": "kahvaltı",
+   "desc": "Zahter ve zeytinyağı sürülmüş ince hamur; pişirilip katlanır, yolda yenir."
+  },
+  {
+   "name": "Sayyadiye",
+   "region": "Sayda ve Sur",
+   "desc": "Esmerleşene kadar kızartılmış soğanla pişen pirinç üzerinde balık."
+  },
+  {
+   "name": "Trablus tatlıları",
+   "region": "Trablus",
+   "desc": "Asırlık dükkânlardan künefe, peynir helvası ve mafruke."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Kışlık erzak",
+   "body": "Yaz sonunda aileler keşk ve incir kurutur, makdus ve turşu kurar, kış için yağ ve nar ekşisi doldurur."
+  },
+  {
+   "title": "Sabah kahvesi",
+   "body": "Komşu kadınların balkonda içtiği sabah kahvesi; gün başlamadan sohbet edilir."
+  },
+  {
+   "title": "Köye dönüş",
+   "body": "Yazın ve bayramlarda şehirliler ve gurbetçiler köylerine döner; evler ve meydanlar dolar."
+  },
+  {
+   "title": "Dabke",
+   "body": "Dansçıların el ele tutuşup davul ve mijviz eşliğinde ayaklarını yere vurduğu toplu dans."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Mijana ve ataba",
+   "desc": "“Ya mijana” diye başlayan, kısa dizelerin doğaçlandığı hüzünlü dağ şarkısı."
+  },
+  {
+   "name": "Zecel",
+   "desc": "İki ya da daha çok şair arasında halk diliyle şiir atışması; dinleyiciler eşlik eder."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Sedir",
+   "place": "Yüksek dağlar",
+   "desc": "Pek çok eski kitapta anılan, bayraktaki Lübnan simgesi her daim yeşil ağaç."
+  },
+  {
+   "name": "Meze",
+   "place": "Her ev ve lokanta",
+   "desc": "Humus, mütebbel, yaprak sarma, labne, içli köfte: ana yemekten önce dolu bir sofra."
+  },
+  {
+   "name": "Trablus sabunu",
+   "place": "Trablus, Sabun Hanı",
+   "desc": "Gül ve balla kokulandırılmış zeytinyağı sabunu; eski bir handa elle yapılır."
+  },
+  {
+   "name": "Elma ve kiraz",
+   "place": "Lübnan Dağı",
+   "desc": "Yaylalarda kırmızı ve sarı elma ile yaz kirazı veren bahçeler."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Lübnan lehçesi yumuşak bir Şam lehçesidir; a seslerini e’ye kaydırır ve şehirliler tek cümlede Fransızca ve İngilizce kelimeler karıştırır."
+  ],
+  "variants": [
+   {
+    "name": "Beyrut",
+    "say": "كيفك؟ شو عم تعمل؟",
+    "lat": "kifak? shu ‘am ta‘mel?",
+    "desc": "Kaf hemzeye döner, konuşma hızlı ve hafiftir."
+   },
+   {
+    "name": "Bazı dağ köyleri",
+    "say": "قلبي",
+    "lat": "qalbi",
+    "desc": "Kaf, Fasih Arapçadaki gibi tam söylenir."
+   }
+  ],
+  "funFact": "Lübnanlının sizi tek nefeste üç dilde selamladığı söylenir: “Hi, kifak, ça va?”",
+  "words": [
+   {
+    "w": "هيدا",
+    "lat": "hayda",
+    "m": "bu (eril)",
+    "ex": "هيدا بيتنا",
+    "tag": "daily"
+   },
+   {
+    "w": "مبلى",
+    "lat": "mbala",
+    "m": "evet (olumsuz soruya cevap)",
+    "ex": "ما رحت؟ مبلى رحت",
+    "tag": "daily"
+   },
+   {
+    "w": "شي",
+    "lat": "shi",
+    "m": "bir şey",
+    "ex": "بدك شي؟",
+    "tag": "daily"
+   },
+   {
+    "w": "قدّيش",
+    "lat": "addeish",
+    "m": "ne kadar",
+    "ex": "قدّيش حقّه؟",
+    "tag": "daily"
+   },
+   {
+    "w": "عجقة",
+    "lat": "‘aj’a",
+    "m": "trafik, kalabalık",
+    "ex": "في عجقة سير",
+    "tag": "daily"
+   },
+   {
+    "w": "ضيعة",
+    "lat": "day‘a",
+    "m": "köy",
+    "ex": "رايحين عالضيعة",
+    "tag": "home"
+   },
+   {
+    "w": "مونة",
+    "lat": "mouneh",
+    "m": "kışlık erzak",
+    "ex": "خلصت المونة",
+    "tag": "home"
+   },
+   {
+    "w": "منقوشة",
+    "lat": "man’ousheh",
+    "m": "zahterli pide",
+    "ex": "منقوشة وكاسة شاي",
+    "tag": "food"
+   },
+   {
+    "w": "بيّي",
+    "lat": "bayyi",
+    "m": "babam",
+    "ex": "بيّي بالشغل",
+    "tag": "family"
+   },
+   {
+    "w": "تيتا",
+    "lat": "teta",
+    "m": "nine",
+    "ex": "رحنا لعند تيتا",
+    "tag": "family"
+   },
+   {
+    "w": "خيّي",
+    "lat": "khayyi",
+    "m": "kardeşim",
+    "ex": "خيّي أكبر منّي",
+    "tag": "family"
+   },
+   {
+    "w": "نقّ",
+    "lat": "na’’",
+    "m": "söylenmek",
+    "ex": "بطّل نقّ!",
+    "tag": "feelings"
+   },
+   {
+    "w": "بتجنّن",
+    "lat": "bitjannen",
+    "m": "harika",
+    "ex": "الطبخة بتجنّن",
+    "tag": "tricky",
+    "note": "kelime anlamı “delirtir”, ama övgüdür"
+   },
+   {
+    "w": "ميرسي",
+    "lat": "merci",
+    "m": "teşekkürler (Fransızcadan)",
+    "ex": "ميرسي كتير",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "كيفك؟",
+    "sayLat": "kifak?",
+    "reply": "منيح، إنت كيفك؟",
+    "replyLat": "mnih, enta kifak?",
+    "when": "hatır sormak"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhaba",
+    "reply": "أهلين",
+    "replyLat": "ahlein",
+    "when": "selamlaşma"
+   },
+   {
+    "say": "تفضّل",
+    "sayLat": "tfaddal",
+    "reply": "يسلمو",
+    "replyLat": "yislamu",
+    "when": "bir şey ikram ederken"
+   },
+   {
+    "say": "صحتين",
+    "sayLat": "sahtein",
+    "reply": "على قلبك",
+    "replyLat": "‘a albak",
+    "when": "yemekten sonra"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "كل ديك على مزبلته صيّاح",
+    "lat": "kull dik ‘a mazbaleto sayyah",
+    "m": "her horoz kendi çöplüğünde öter"
+   },
+   {
+    "p": "إجا يكحّلها عماها",
+    "lat": "eja ykahhela ‘amaha",
+    "m": "sürmeyi çekeyim derken gözünü çıkardı"
+   },
+   {
+    "p": "القرد بعين إمّو غزال",
+    "lat": "el-ird b‘ein immo ghazal",
+    "m": "kuzgunun yavrusu anasına anka görünür"
+   },
+   {
+    "p": "اللي بيجرّب المجرّب عقلو مخرّب",
+    "lat": "elli bijarreb el-mjarrab ‘a’lo mkharrab",
+    "m": "denenmişi deneyen pişman olur"
+   },
+   {
+    "p": "يللي بياخد إمّي بقلّو يا عمّي",
+    "lat": "yalli byekhod immi b’ello ya ‘ammi",
+    "m": "annemi kim alırsa ona amca derim: rüzgâra göre dönen"
+   }
+  ]
+ }
+}

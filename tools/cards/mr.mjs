@@ -1,0 +1,91 @@
+import { L } from './_l.mjs';
+export default {
+  tagline: L('بلاد المليون شاعر، وأرض المحاظر وخيام الصحراء', 'Land of a million poets, of mahadra schools and desert tents', 'Bir milyon şairin ülkesi; mahdaraların ve çöl çadırlarının yurdu'),
+  intro: [
+    L('موريتانيا بلد واسع في غرب إفريقيا على المحيط الأطلسي، أكثر أرضها صحراء وكثبان، وفي جنوبها ضفة نهر السنغال الخضراء. وعاصمتها نواكشوط مدينة حديثة على الساحل.',
+      'Mauritania is a vast country in West Africa on the Atlantic, mostly desert and dunes, with the green banks of the Senegal River in the south. Its capital, Nouakchott, is a young city on the coast.',
+      'Moritanya, Atlas Okyanusu kıyısında, Batı Afrika’da geniş bir ülkedir; çoğu çöl ve kumuldur, güneyinde Senegal Nehri’nin yeşil kıyıları vardır. Başkenti Nouakchott kıyıda genç bir şehirdir.'),
+    L('اشتهر أهلها «الشناقطة» بالعلم: في المحاظر يحفظ الطلاب القرآن والمتون على ظهر الجمل وتحت الخيمة، وفي شنقيط ووادان مكتبات مخطوطات عمرها قرون. ويقال إن في كل خيمة شاعرًا.',
+      'Its people, the Shinqitis, are famous for learning: in the mahadra, students memorise the Qur’an and classical texts under the tent and on camelback, and Chinguetti and Ouadane hold centuries-old manuscript libraries. They say every tent has a poet.',
+      'Halkı “Şinkîtîler” ilimleriyle ünlüdür: mahdaralarda öğrenciler çadır altında ve deve sırtında Kur’an’ı ve klasik metinleri ezberler; Şinkît ve Vadan’da asırlık yazma kütüphaneleri vardır. Her çadırda bir şair olduğu söylenir.'),
+  ],
+  facts: [
+    { k: L('الطبق الشعبي', 'Popular dish', 'Halk yemeği'), v: L('الأرز بالسمك (مارو والحوت)', 'Rice with fish (maro w-el-hout)', 'Balıklı pilav (maro vel-hut)') },
+    { k: L('المشروب الوطني', 'National drink', 'Millî içecek'), v: L('أتاي بكؤوسه الثلاثة', 'Atay tea in three glasses', 'Üç bardak atay çayı') },
+    { k: L('المناخ', 'Climate', 'İklim'), v: L('صحراوي حار جاف، ومطر صيفي في الجنوب', 'Hot dry desert, with summer rain in the south', 'Sıcak kuru çöl; güneyde yaz yağışları') },
+    { k: L('أعلى قمة', 'Highest peak', 'En yüksek zirve'), v: L('كدية الجل، نحو ٩١٥ مترًا', 'Kediet ej Jill, about 915 m', 'Kediet ec-Cil, yaklaşık 915 m') },
+  ],
+  regions: [
+    { name: L('نواكشوط', 'Nouakchott', 'Nouakchott'), desc: L('العاصمة على الأطلسي، وسوق السمك على الشاطئ حيث تعود القوارب الملوّنة.', 'The capital on the Atlantic, with its beach fish market where colourful boats come in.', 'Atlas kıyısındaki başkent; renkli teknelerin döndüğü sahil balık pazarı.') },
+    { name: L('آدرار', 'Adrar', 'Adrar'), desc: L('هضاب ونخيل، وفيها شنقيط ووادان وأطار، وموسم «القيطنة» لجني التمر.', 'Plateaus and palms, with Chinguetti, Ouadane and Atar, and the guetna date-harvest season.', 'Yaylalar ve hurmalıklar; Şinkît, Vadan ve Atar, hurma hasadı mevsimi “gaytana”.') },
+    { name: L('الضفة', 'The river valley', 'Nehir vadisi'), desc: L('ضفة نهر السنغال: زراعة الأرز والخضار، وتنوّع في الشعوب واللغات.', 'The Senegal River bank: rice and vegetable farming, and a mix of peoples and languages.', 'Senegal Nehri kıyısı: pirinç ve sebze tarımı, halkların ve dillerin çeşitliliği.') },
+    { name: L('نواذيبو والساحل', 'Nouadhibou and the coast', 'Nouadhibou ve kıyı'), desc: L('ميناء الصيد الكبير، وحوض آرغين حيث تشتو ملايين الطيور.', 'The great fishing port, and Banc d’Arguin, where millions of birds winter.', 'Büyük balıkçı limanı ve milyonlarca kuşun kışladığı Arguin Bankı.') },
+  ],
+  places: [
+    { name: L('مكتبات شنقيط', 'The libraries of Chinguetti', 'Şinkît kütüphaneleri'), city: L('آدرار', 'Adrar', 'Adrar'), desc: L('بيوت حجرية تحفظ العائلات فيها مخطوطات في الفقه والفلك والطب منذ قرون.', 'Stone houses where families have kept manuscripts on law, astronomy and medicine for centuries.', 'Ailelerin yüzyıllardır fıkıh, astronomi ve tıp yazmalarını sakladığı taş evler.') },
+    { name: L('وادان', 'Ouadane', 'Vadan'), city: L('آدرار', 'Adrar', 'Adrar'), desc: L('مدينة قوافل قديمة على جرف صخري، بيوتها من الحجر.', 'An old caravan town of stone houses on a rocky cliff.', 'Kayalık bir yamaçta taş evli eski kervan şehri.') },
+    { name: L('قلب الريشات', 'The Richat Structure', 'Rişat Yapısı'), city: L('قرب وادان', 'Near Ouadane', 'Vadan yakını'), desc: L('دوائر صخرية هائلة يبلغ قطرها نحو أربعين كيلومترًا، تُسمّى «عين الصحراء».', 'Huge rock rings about forty kilometres across, called “the Eye of the Sahara”.', 'Yaklaşık kırk kilometre çapında dev kaya halkaları; “Sahra’nın Gözü” denir.') },
+    { name: L('حوض آرغين', 'Banc d’Arguin', 'Arguin Bankı'), city: L('الساحل', 'The coast', 'Kıyı'), desc: L('محمية بحرية بين الصحراء والمحيط، يصطاد فيها أهلها بالشباك مع الدلافين.', 'A marine reserve between desert and ocean, where local fishermen net fish alongside dolphins.', 'Çöl ile okyanus arasında deniz koruma alanı; yerli balıkçılar yunuslarla birlikte ağ atar.') },
+  ],
+  people: [
+    { name: L('محمد الأمين الشنقيطي', 'Muhammad al-Amin al-Shinqiti', 'Muhammed el-Emîn eş-Şinkîtî'), years: L('١٣٢٥–١٣٩٣ هـ', '1325–1393 AH', 'h. 1325–1393'), desc: L('عالم من المحاظر درّس في المسجد النبوي، وصاحب تفسير «أضواء البيان».', 'A scholar of the mahadra who taught in the Prophet’s Mosque and wrote the commentary Adwa’ al-Bayan.', 'Mescid-i Nebevî’de ders veren mahdara âlimi; Edvâü’l-Beyân tefsirinin yazarı.'), initial: L('ش', 'S', 'Ş') },
+    { name: L('سيدي عبد الله بن الحاج إبراهيم', 'Sidi ‘Abdullah ibn al-Hajj Ibrahim', 'Sîdî Abdullah bin el-Hâc İbrâhim'), years: L('القرن الثاني عشر الهجري', '12th century AH', 'h. 12. yüzyıl'), desc: L('عالم من تيشيت، نظم «مراقي السعود» في أصول الفقه، وما زالت تُحفظ في المحاظر.', 'A scholar from Tichitt who versified Maraqi al-Su‘ud on legal theory, still memorised in the mahadras.', 'Tişitli âlim; fıkıh usulünde Merâkı’s-Su‘ûd’u nazmetti, hâlâ mahdaralarda ezberlenir.'), initial: L('ع', 'A', 'A') },
+  ],
+  foodIntro: L('الطعام الموريتاني بسيط من البادية والبحر: لحم ولبن وتمر، وأرز بالسمك على الساحل.', 'Mauritanian food is simple, from desert and sea: meat, milk and dates, and rice with fish on the coast.', 'Moritanya yemekleri çölden ve denizden gelen sadeliktedir: et, süt ve hurma; kıyıda balıklı pilav.'),
+  food: [
+    { name: L('مارو والحوت', 'Maro w-el-hout', 'Maro vel-hut'), region: L('الساحل والمدن', 'The coast and towns', 'Kıyı ve şehirler'), desc: L('أرز مطبوخ في مرق السمك والخضار والطماطم، يؤكل من صحن كبير.', 'Rice cooked in a broth of fish, vegetables and tomato, eaten from a large platter.', 'Balık, sebze ve domates suyunda pişen pilav; büyük bir tepsiden yenir.') },
+    { name: L('لَعيش', 'Le‘ish', 'Leiş'), region: L('البادية', 'The desert', 'Çöl'), desc: L('عصيدة من دقيق الدخن أو القمح تؤكل باللبن أو المرق.', 'A porridge of millet or wheat flour eaten with milk or stew.', 'Süt ya da yahniyle yenen darı veya buğday unu lapası.') },
+    { name: L('المشوي', 'Mechoui', 'Meşvi'), region: L('كل البلاد', 'Everywhere', 'Her yer'), when: L('الأعياد والضيوف', 'feasts and guests', 'bayramlar ve misafirler'), desc: L('خروف كامل يُشوى على الجمر ببطء ويؤكل باليد.', 'A whole lamb slowly roasted over embers and eaten by hand.', 'Közde ağır ağır pişirilen bütün kuzu; elle yenir.') },
+    { name: L('الزريك', 'Zrig', 'Zrig'), region: L('البادية', 'The desert', 'Çöl'), when: L('الحرّ', 'hot days', 'sıcak günler'), desc: L('لبن مخلوط بالماء والسكر، يُشرب باردًا في حرّ النهار.', 'Milk mixed with water and sugar, drunk cool in the heat of the day.', 'Su ve şekerle karıştırılmış süt; gündüz sıcağında serin içilir.') },
+    { name: L('تمر آدرار', 'Adrar dates', 'Adrar hurması'), region: L('آدرار', 'Adrar', 'Adrar'), when: L('موسم القيطنة', 'the guetna season', 'gaytana mevsimi'), desc: L('تمر طري يُجنى في الصيف، وتخرج العائلات إلى النخيل لتعيش أسابيع بين أشجاره.', 'Soft dates picked in summer, when families move to the palm groves for weeks.', 'Yazın toplanan yumuşak hurma; aileler haftalarca hurmalıklarda yaşamaya gider.') },
+  ],
+  traditions: [
+    { title: L('الأتاي والجيمات الثلاث', 'Atay and the three Js', 'Atay ve üç C'), body: L('يُصنع الشاي على مهل في ثلاث كؤوس، ويقولون إن له ثلاث جيمات: الجماعة، والجرّ (التأني)، والجمر.', 'Tea is made slowly in three glasses; they say it needs three J’s: jama‘a (company), jarr (taking your time) and jamr (embers).', 'Çay üç bardakta ağır ağır yapılır; üç “cim” gerektirdiği söylenir: cemaat (topluluk), cerr (acele etmemek) ve cemr (kor).') },
+    { title: L('المحظرة', 'The mahadra', 'Mahdara'), body: L('مدرسة تقليدية بلا جدران، يحفظ فيها الطالب القرآن وألفية ابن مالك ومتون الفقه على لوح خشبي.', 'A traditional school without walls, where students memorise the Qur’an, Ibn Malik’s Alfiyya and legal texts on a wooden board.', 'Duvarsız geleneksel okul; öğrenci tahta levhada Kur’an’ı, İbn Mâlik’in Elfiyye’sini ve fıkıh metinlerini ezberler.') },
+    { title: L('الدرّاعة والملحفة', 'The daraa and the melhfa', 'Derraa ve milhafa'), body: L('يلبس الرجال الدرّاعة الزرقاء أو البيضاء الواسعة، وتلتحف النساء بالملحفة الملوّنة.', 'Men wear the wide blue or white daraa, and women wrap themselves in the colourful melhfa.', 'Erkekler geniş mavi ya da beyaz derraa giyer, kadınlar renkli milhafaya bürünür.') },
+    { title: L('القيطنة', 'The guetna', 'Gaytana'), body: L('في الصيف تنتقل العائلات إلى واحات آدرار لجني التمر، فتمتلئ بالسمر والشعر والأقارب.', 'In summer families move to the Adrar oases for the date harvest, full of evening talk, poetry and relatives.', 'Yazın aileler hurma hasadı için Adrar vahalarına taşınır; geceler sohbet, şiir ve akrabalarla dolar.') },
+  ],
+  songs: [
+    { name: L('أَزْوان', 'Azawan', 'Azavan'), desc: L('الموسيقى الحسانية، يعزفها «إيگاون» على التيدينيت والآردين بمقامات خاصة.', 'Hassaniya music, played by the iggawen on the tidinit lute and ardin harp in special modes.', 'Hassaniye müziği; iggaven tidinit lavtası ve ardin arpıyla özel makamlarda çalar.') },
+    { name: L('لِغْنَ', 'Leghna', 'Leğna'), desc: L('الشعر الحساني المغنّى، ويتسابق فيه الشعراء ارتجالًا.', 'Sung Hassaniya poetry, in which poets compete in improvisation.', 'Şairlerin doğaçlama yarıştığı ezgili Hassaniye şiiri.') },
+  ],
+  famousFor: [
+    { name: L('الشعر', 'Poetry', 'Şiir'), place: L('كل البلاد', 'Everywhere', 'Her yer'), desc: L('بالفصحى والحسانية، حتى سُمّيت «بلاد المليون شاعر».', 'In Standard Arabic and Hassaniya, so much that it is called “land of a million poets”.', 'Fasih Arapça ve Hassaniye ile; öyle ki “bir milyon şairin ülkesi” denir.') },
+    { name: L('حفظ المتون', 'Memorising texts', 'Metin ezberi'), place: L('المحاظر', 'The mahadras', 'Mahdaralar'), desc: L('يحفظ الطالب آلاف الأبيات في النحو والفقه قبل أن يكبر.', 'Students memorise thousands of verses of grammar and law while still young.', 'Öğrenci daha küçükken dilbilgisi ve fıkıhtan binlerce beyit ezberler.') },
+    { name: L('المخطوطات', 'Manuscripts', 'Yazmalar'), place: L('شنقيط وتيشيت وولاتة', 'Chinguetti, Tichitt and Oualata', 'Şinkît, Tişit ve Velata'), desc: L('آلاف الكتب القديمة تحفظها العائلات في صناديق خشبية.', 'Thousands of old books kept by families in wooden chests.', 'Ailelerin ahşap sandıklarda sakladığı binlerce eski kitap.') },
+    { name: L('الإبل', 'Camels', 'Develer'), place: L('البادية', 'The desert', 'Çöl'), desc: L('رفيقة البدوي في الترحال، ولبنها غذاء أساسي.', 'The nomad’s companion on the move; its milk is a staple food.', 'Göçebenin yol arkadaşı; sütü temel gıdadır.') },
+  ],
+  dialect: {
+    intro: [L('الحسّانية لهجة عربية بدوية قريبة جدًّا من الفصحى، فيها كلمات أمازيغية وإفريقية. ويتكلم كثير من الموريتانيين أيضًا البولارية والسونينكية والولفية.',
+      'Hassaniya is a Bedouin Arabic dialect very close to Standard Arabic, with Amazigh and African words. Many Mauritanians also speak Pulaar, Soninke and Wolof.',
+      'Hassaniye, fasih Arapçaya çok yakın, Amazigh ve Afrika kelimeleri barındıran Bedevi bir Arap lehçesidir. Birçok Moritanyalı Pular, Soninke ve Volof da konuşur.')],
+    variants: [
+      { name: L('الحسّانية', 'Hassaniya', 'Hassaniye'), say: 'اشحالك؟ ماني إلا لاباس', lat: 'eshhalak? mani illa labas', desc: L('السؤال عن الحال، والجواب: لست إلا بخير.', 'How are you? and the reply: I am nothing but well.', 'Nasılsın? Cevap: iyiden başka bir şey değilim.') },
+      { name: L('الضفة', 'The river valley', 'Nehir vadisi'), say: 'السلام عليكم', lat: 'as-salamu ‘alaykum', desc: L('تجتمع العربية فيها مع البولارية والسونينكية والولفية.', 'Arabic mixes here with Pulaar, Soninke and Wolof.', 'Arapça burada Pular, Soninke ve Volof ile bir arada konuşulur.') },
+    ],
+    funFact: L('في المحاظر يحفظ الصغار «ألفية ابن مالك» في النحو، وهي ألف بيت تقريبًا!', 'In the mahadras children memorise Ibn Malik’s Alfiyya on grammar, about a thousand lines of verse!', 'Mahdaralarda çocuklar İbn Mâlik’in dilbilgisi üzerine yaklaşık bin beyitlik Elfiyye’sini ezberler!'),
+    words: [
+      { w: 'اشحالك', lat: 'eshhalak', m: L('كيف حالك', 'how are you', 'nasılsın'), ex: 'اشحالك واشحال أهلك؟', tag: 'daily' },
+      { w: 'لاباس', lat: 'labas', m: L('بخير', 'fine', 'iyi'), ex: 'ماني إلا لاباس', tag: 'daily' },
+      { w: 'أتاي', lat: 'atay', m: L('الشاي', 'tea', 'çay'), ex: 'نشربو أتاي', tag: 'food' },
+      { w: 'مارو', lat: 'maro', m: L('أرز', 'rice', 'pirinç'), ex: 'مارو والحوت', tag: 'food' },
+      { w: 'الحوت', lat: 'el-hout', m: L('السمك', 'fish', 'balık'), ex: 'الحوت اليوم طري', tag: 'tricky', note: L('في الفصحى الحوت هو الحيوان البحري الضخم، وهنا كل سمك', 'in Standard Arabic it means whale; here any fish', 'Fasihte balina demektir; burada her balık') },
+      { w: 'لخيمة', lat: 'lekhayma', m: L('الخيمة، البيت', 'tent, home', 'çadır, ev'), ex: 'تعال للخيمة', tag: 'home' },
+      { w: 'الدرّاعة', lat: 'ed-darra‘a', m: L('ثوب الرجال الواسع', 'men’s wide robe', 'erkeklerin geniş cüppesi'), ex: 'لبس دراعته الزرقاء', tag: 'daily' },
+      { w: 'الملحفة', lat: 'el-melhfa', m: L('رداء النساء', 'women’s wrap', 'kadın örtüsü'), ex: 'ملحفة ملوّنة', tag: 'daily' },
+      { w: 'المحظرة', lat: 'el-mahdhra', m: L('المدرسة التقليدية', 'traditional school', 'geleneksel okul'), ex: 'قرا في المحظرة', tag: 'daily' },
+      { w: 'زين', lat: 'zein', m: L('جيد، جميل', 'good, nice', 'iyi, güzel'), ex: 'الكلام زين', tag: 'daily' },
+      { w: 'گال', lat: 'gaal', m: L('قال', 'said', 'dedi'), ex: 'گال لي يجي', tag: 'daily' },
+    ],
+    phrases: [
+      { say: 'السلام عليكم، اشحالك؟', sayLat: 'salamu ‘alaykum, eshhalak?', reply: 'لاباس، ماني إلا لاباس', replyLat: 'labas, mani illa labas', when: L('التحية والسؤال عن الحال', 'greeting and asking how someone is', 'selam ve hatır sorma') },
+      { say: 'مرحبا', sayLat: 'marhba', reply: 'مرحبا بيك', replyLat: 'marhba bik', when: L('الترحيب', 'welcome', 'karşılama') },
+      { say: 'اشحال الأهل؟', sayLat: 'eshhal el-ahl?', reply: 'لاباس، الحمد لله', replyLat: 'labas, el-hamdulillah', when: L('السؤال عن العائلة، ويطول السلام أسئلةً', 'asking after the family; greetings go on with many questions', 'aileyi sormak; selamlaşma uzun sorularla sürer') },
+    ],
+    proverbs: [
+      { p: 'الكأس الأول مرّ كالحياة، والثاني حلو كالحب، والثالث لطيف كالموت', lat: 'el-kass el-awwal murr kal-haya, wath-thani hlu kal-hubb, wath-thalith latif kal-mawt', m: L('قول يتردد في الصحراء عن كؤوس الشاي الثلاثة', 'a desert saying about the three glasses of tea', 'üç bardak çay hakkında çölde söylenen söz') },
+      { p: 'من جدّ وجد', lat: 'man jadda wajad', m: L('يردّده طلاب المحاظر: من اجتهد نال', 'repeated by mahadra students: whoever strives, attains', 'mahdara öğrencilerinin sözü: çalışan bulur') },
+      { p: 'العلم في الصدور لا في السطور', lat: 'el-‘ilm fis-sudur la fis-sutur', m: L('العلم ما حُفظ في القلب', 'knowledge lives in hearts, not on lines of text', 'ilim satırlarda değil göğüslerdedir') },
+    ],
+  },
+};

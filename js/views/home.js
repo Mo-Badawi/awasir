@@ -7,15 +7,20 @@ import { t, pick, lang } from '../lib/i18n.js';
 import { play } from '../lib/sound.js';
 import { tourOnce } from '../lib/tour.js';
 import { REFERENCE_TZ } from '../config.js';
+import { platformName } from '../lib/platform.js';
 
 export async function render(el) {
   const user = auth.current();
-  const [next, index, words] = await Promise.all([
-    data.getNextMeeting(), data.getCountryIndex(), data.getWords(lang()),
-  ]);
-  const featured = index.find(c => c.ready);
-  const pool = words.filter(w => !w.mine);
-  const wotw = pool.length ? pool[weekNo() % pool.length] : null;
+  const [next, index] = await Promise.all([data.getNextMeeting(), data.getCountryIndex()]);
+  // بلد الشهر يتبدّل كل شهر بين البطاقات الجاهزة، وكلمة الأسبوع من بطاقة بلد يتبدّل كل أسبوع،
+  // فلا نحمّل إلا بطاقة واحدة بدل القاموس كله
+  const ready = index.filter(c => c.ready);
+  const now = new Date();
+  const featured = ready.length ? ready[(now.getFullYear() * 12 + now.getMonth()) % ready.length] : null;
+  const wc = ready.length ? ready[(weekNo() * 7) % ready.length] : null;
+  const card = wc ? await data.getCountry(wc.code, lang()).catch(() => null) : null;
+  const pool = (card?.dialect?.words || []).map(w => ({ ...w, country: wc.code }));
+  const wotw = pool.length ? pool[Math.floor(weekNo() / ready.length) % pool.length] : null;
   const countryName = code => pick(index.find(c => c.code === code)?.name);
 
   el.innerHTML = `
@@ -55,6 +60,7 @@ export async function render(el) {
     const tm = until(next.start);
     const box = $('#count', el);
     if (!box) return;
+    if (Date.parse(next.start) <= Date.now()) { box.innerHTML = `<p class="live">● ${esc(t('liveNow'))}</p>`; return; }
     box.innerHTML = [['d', 'days'], ['h', 'hours'], ['m', 'minutes'], ['s', 'seconds']]
       .map(([k, l]) => `<div><b>${num(tm[k])}</b><span>${esc(t(l))}</span></div>`).join('');
   };
@@ -65,6 +71,7 @@ export async function render(el) {
   const btn = $('#rsvp', el);
   let going = await data.getRsvp(next.id, user?.uid);
   const paint = () => {
+    if (!btn.isConnected) return; // انتقل المستخدم إلى صفحة أخرى
     btn.textContent = going ? t('attendingYes') : t('attending');
     btn.className = going ? 'btn block' : 'btn gold block';
     btn.setAttribute('aria-pressed', going);
@@ -101,7 +108,7 @@ function meetingCard(m) {
     <p class="muted small" style="margin:0">${esc(t('yourTime', { tz: tzName(m.start) }))}${sameTz ? '' : ` · ${esc(t('refTime', { time: fmtTime(m.start, REFERENCE_TZ.zone), city: t('istanbul') }))}`}</p>
     <div class="count" id="count" aria-live="off"></div>
     <button class="btn gold block" id="rsvp" aria-pressed="false">${esc(t('attending'))}</button>
-    ${/^https:\/\/[^\s"'<>]+$/i.test(m.link || '') ? `<a class="btn line block" style="margin-top:8px" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(t('joinLink'))} ↗</a>` : ''}
+    ${/^https:\/\/[^\s"'<>]+$/i.test(m.link || '') ? `<a class="btn line block" style="margin-top:8px" href="${esc(m.link)}" target="_blank" rel="noopener">${esc(platformName(m) ? t('joinVia', { p: platformName(m) }) : t('joinLink'))} ↗</a>` : ''}
     <p class="hint" id="attendees" style="text-align:center"></p>
     <a href="#meetings" class="small">${esc(t('programLink'))}</a>
   </div>`;

@@ -11,9 +11,12 @@ export async function resolve(outlet, fallback) {
     if (typeof cleanup === 'function') cleanup();
     cleanup = null;
     const view = await r.load();
-    outlet.innerHTML = '';
+    // حاوية جديدة لكل صفحة: الصفحة السابقة إن تأخرت بياناتها تجد حاويتها منفصلة (isConnected = false) فلا تكتب فوق اللاحقة
+    const host = document.createElement('div');
+    host.style.display = 'contents';
+    outlet.replaceChildren(host);
     window.scrollTo(0, 0);
-    cleanup = await view.render(outlet, m.slice(1));
+    cleanup = await view.render(host, m.slice(1));
     return hash;
   }
   location.hash = fallback();

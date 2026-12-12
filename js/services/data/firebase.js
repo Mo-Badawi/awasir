@@ -3,6 +3,7 @@
 //   meetings/{id}               { ym, title{ar,en,tr}, desc, start, durationMin, status, link, summary, countries[], joined[], agenda?[] }
 //   meetings/{id}/rsvps/{uid}   { going, country, at }  ← العدد بتجميع count()، والبلدان المشاركة من going=true
 //   config/agenda               { list[] }  ← سير اللقاء المعتاد
+//   attendance/{meetingId}      { present: {uid: true|false}, at }  ← يأخذه المشرف: true حضر، false سجّل ولم يحضر
 //   words/{id}                  { w, m, ex, lat, country, by, uid, at }
 //   users/{uid}                 { name, country, photo, role, guest, at }
 // المحتوى الثابت (الخريطة وبطاقات البلدان والمساعدة) يبقى ملفات في data/ كما في المزوّد المحلي.
@@ -14,6 +15,15 @@ const byWhen = (a, b) => (a.start || a.ym || '').localeCompare(b.start || b.ym |
 // Firestore يرفض القيم undefined: نحذفها قبل الحفظ
 const clean = o => JSON.parse(JSON.stringify(o));
 const rsvpRef = (meetingId, uid) => F.doc(db, 'meetings', meetingId, 'rsvps', uid);
+// أسماء الأعضاء وبلدانهم مرة واحدة لكل عرض، فقائمة الحضور قد تضم المئات
+let peopleCache = null;
+const people = async () => {
+  if (!peopleCache || peopleCache.t < Date.now() - 6e4) {
+    const s = await F.getDocs(F.query(F.collection(db, 'users'), F.limit(2000)));
+    peopleCache = { t: Date.now(), map: Object.fromEntries(s.docs.map(d => [d.id, d.data()])) };
+  }
+  return peopleCache.map;
+};
 const going = meetingId => F.query(F.collection(db, 'meetings', meetingId, 'rsvps'), F.where('going', '==', true));
 
 export const data = {
@@ -64,7 +74,10 @@ export const data = {
     await F.setDoc(F.doc(db, 'meetings', id), out);
     return out;
   },
-  async deleteMeeting(id) { await F.deleteDoc(F.doc(db, 'meetings', id)); },
+  async deleteMeeting(id) {
+    await F.deleteDoc(F.doc(db, 'meetings', id));
+    await F.deleteDoc(F.doc(db, 'attendance', id)).catch(() => {});
+  },
   async saveAgenda(list) { await F.setDoc(F.doc(db, 'config', 'agenda'), { list: clean(list) }); },
 
   async getRsvp(meetingId, uid = me()) {
@@ -84,6 +97,26 @@ export const data = {
   async getAttendeeCountries(meetingId) {
     const s = await F.getDocs(going(meetingId));
     return [...new Set(s.docs.map(d => d.data().country).filter(Boolean))];
+  },
+
+  /** من سجّلوا «سأحضر» بأسمائهم وبلدانهم (للمشرف). */
+  async getAttendees(meetingId) {
+    const [s, users] = await Promise.all([F.getDocs(going(meetingId)), people()]);
+    return s.docs.map(d => ({ uid: d.id, name: users[d.id]?.name || '', country: d.data().country || users[d.id]?.country || '' }));
+  },
+  /** سجل الحضور والغياب لِلقاء، أو null إن لم يُؤخذ بعد. */
+  async getAttendance(meetingId) {
+    const s = await F.getDoc(F.doc(db, 'attendance', meetingId));
+    return s.exists() ? (s.data().present || {}) : null;
+  },
+  /** للمشرف: present = {uid: true|false}. */
+  async saveAttendance(meetingId, present) {
+    await F.setDoc(F.doc(db, 'attendance', meetingId), { present, at: F.serverTimestamp() });
+  },
+  /** كل سجلات الحضور: {meetingId: {uid: bool}}، ومنها يُحسب تقييم كل عضو. */
+  async getAllAttendance() {
+    const s = await F.getDocs(F.collection(db, 'attendance'));
+    return Object.fromEntries(s.docs.map(d => [d.id, d.data().present || {}]));
   },
 
   /** خريطة الأعضاء: عدد الأعضاء من كل بلد. */

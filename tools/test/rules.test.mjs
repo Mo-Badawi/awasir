@@ -67,6 +67,7 @@ test('الحضور: كلٌّ يسجّل حضوره هو فقط', async () => {
   await assertFails(setDoc(doc(as('ali'), 'meetings/m1/rsvps/admin1'), { going: true, country: 'TN' }));
   await assertFails(setDoc(doc(as('ali'), 'meetings/m1/rsvps/ali'), { going: 'yes', country: 'TN' }));
   await assertFails(setDoc(doc(as(null), 'meetings/m1/rsvps/x'), { going: true, country: 'TN' }));
+  await assertFails(setDoc(doc(as('ali'), 'meetings/nope/rsvps/ali'), { going: true, country: 'TN', at: serverTimestamp() }));
 });
 
 test('القاموس: الكلمة باسم صاحبها، ويحذفها هو أو مشرف، ولا تعديل', async () => {
@@ -78,6 +79,16 @@ test('القاموس: الكلمة باسم صاحبها، ويحذفها هو �
   await assertFails(deleteDoc(doc(as('zaid'), 'words/w1')));
   await assertSucceeds(deleteDoc(doc(as('admin1'), 'words/w1')));
   await assertFails(getDoc(doc(as(null), 'words/w1')));
+});
+
+test('سجل الحضور والغياب: يكتبه المشرف ويقرؤه الأعضاء', async () => {
+  await assertSucceeds(setDoc(doc(as('admin1'), 'attendance/m1'), { present: { ali: true, zaid: false }, at: serverTimestamp() }));
+  await assertSucceeds(getDoc(doc(as('ali'), 'attendance/m1')));
+  await assertFails(getDoc(doc(as(null), 'attendance/m1')));
+  await assertFails(setDoc(doc(as('ali'), 'attendance/m1'), { present: { ali: true } }));
+  await assertFails(setDoc(doc(as('admin1'), 'attendance/m1'), { present: 'all', at: serverTimestamp() }));
+  await assertFails(setDoc(doc(as('admin1'), 'attendance/m1'), { present: {}, note: 'x' }));
+  await assertSucceeds(deleteDoc(doc(as('admin1'), 'attendance/m1')));
 });
 
 test('كل ما عدا ذلك مغلق', async () => {

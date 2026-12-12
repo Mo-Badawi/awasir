@@ -1,0 +1,300 @@
+{
+ "tagline": "Bir milyon şairin ülkesi; mahdaraların ve çöl çadırlarının yurdu",
+ "intro": [
+  "Moritanya, Atlas Okyanusu kıyısında, Batı Afrika’da geniş bir ülkedir; çoğu çöl ve kumuldur, güneyinde Senegal Nehri’nin yeşil kıyıları vardır. Başkenti Nouakchott kıyıda genç bir şehirdir.",
+  "Halkı “Şinkîtîler” ilimleriyle ünlüdür: mahdaralarda öğrenciler çadır altında ve deve sırtında Kur’an’ı ve klasik metinleri ezberler; Şinkît ve Vadan’da asırlık yazma kütüphaneleri vardır. Her çadırda bir şair olduğu söylenir."
+ ],
+ "facts": [
+  {
+   "k": "Halk yemeği",
+   "v": "Balıklı pilav (maro vel-hut)"
+  },
+  {
+   "k": "Millî içecek",
+   "v": "Üç bardak atay çayı"
+  },
+  {
+   "k": "İklim",
+   "v": "Sıcak kuru çöl; güneyde yaz yağışları"
+  },
+  {
+   "k": "En yüksek zirve",
+   "v": "Kediet ec-Cil, yaklaşık 915 m"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Nouakchott",
+   "desc": "Atlas kıyısındaki başkent; renkli teknelerin döndüğü sahil balık pazarı."
+  },
+  {
+   "name": "Adrar",
+   "desc": "Yaylalar ve hurmalıklar; Şinkît, Vadan ve Atar, hurma hasadı mevsimi “gaytana”."
+  },
+  {
+   "name": "Nehir vadisi",
+   "desc": "Senegal Nehri kıyısı: pirinç ve sebze tarımı, halkların ve dillerin çeşitliliği."
+  },
+  {
+   "name": "Nouadhibou ve kıyı",
+   "desc": "Büyük balıkçı limanı ve milyonlarca kuşun kışladığı Arguin Bankı."
+  }
+ ],
+ "places": [
+  {
+   "name": "Şinkît kütüphaneleri",
+   "city": "Adrar",
+   "desc": "Ailelerin yüzyıllardır fıkıh, astronomi ve tıp yazmalarını sakladığı taş evler."
+  },
+  {
+   "name": "Vadan",
+   "city": "Adrar",
+   "desc": "Kayalık bir yamaçta taş evli eski kervan şehri."
+  },
+  {
+   "name": "Rişat Yapısı",
+   "city": "Vadan yakını",
+   "desc": "Yaklaşık kırk kilometre çapında dev kaya halkaları; “Sahra’nın Gözü” denir."
+  },
+  {
+   "name": "Arguin Bankı",
+   "city": "Kıyı",
+   "desc": "Çöl ile okyanus arasında deniz koruma alanı; yerli balıkçılar yunuslarla birlikte ağ atar."
+  }
+ ],
+ "people": [
+  {
+   "name": "Muhammed el-Emîn eş-Şinkîtî",
+   "years": "h. 1325–1393",
+   "desc": "Mescid-i Nebevî’de ders veren mahdara âlimi; Edvâü’l-Beyân tefsirinin yazarı.",
+   "initial": "Ş"
+  },
+  {
+   "name": "Sîdî Abdullah bin el-Hâc İbrâhim",
+   "years": "h. 12. yüzyıl",
+   "desc": "Tişitli âlim; fıkıh usulünde Merâkı’s-Su‘ûd’u nazmetti, hâlâ mahdaralarda ezberlenir.",
+   "initial": "A"
+  }
+ ],
+ "foodIntro": "Moritanya yemekleri çölden ve denizden gelen sadeliktedir: et, süt ve hurma; kıyıda balıklı pilav.",
+ "food": [
+  {
+   "name": "Maro vel-hut",
+   "region": "Kıyı ve şehirler",
+   "desc": "Balık, sebze ve domates suyunda pişen pilav; büyük bir tepsiden yenir."
+  },
+  {
+   "name": "Leiş",
+   "region": "Çöl",
+   "desc": "Süt ya da yahniyle yenen darı veya buğday unu lapası."
+  },
+  {
+   "name": "Meşvi",
+   "region": "Her yer",
+   "when": "bayramlar ve misafirler",
+   "desc": "Közde ağır ağır pişirilen bütün kuzu; elle yenir."
+  },
+  {
+   "name": "Zrig",
+   "region": "Çöl",
+   "when": "sıcak günler",
+   "desc": "Su ve şekerle karıştırılmış süt; gündüz sıcağında serin içilir."
+  },
+  {
+   "name": "Adrar hurması",
+   "region": "Adrar",
+   "when": "gaytana mevsimi",
+   "desc": "Yazın toplanan yumuşak hurma; aileler haftalarca hurmalıklarda yaşamaya gider."
+  }
+ ],
+ "traditions": [
+  {
+   "title": "Atay ve üç C",
+   "body": "Çay üç bardakta ağır ağır yapılır; üç “cim” gerektirdiği söylenir: cemaat (topluluk), cerr (acele etmemek) ve cemr (kor)."
+  },
+  {
+   "title": "Mahdara",
+   "body": "Duvarsız geleneksel okul; öğrenci tahta levhada Kur’an’ı, İbn Mâlik’in Elfiyye’sini ve fıkıh metinlerini ezberler."
+  },
+  {
+   "title": "Derraa ve milhafa",
+   "body": "Erkekler geniş mavi ya da beyaz derraa giyer, kadınlar renkli milhafaya bürünür."
+  },
+  {
+   "title": "Gaytana",
+   "body": "Yazın aileler hurma hasadı için Adrar vahalarına taşınır; geceler sohbet, şiir ve akrabalarla dolar."
+  }
+ ],
+ "songs": [
+  {
+   "name": "Azavan",
+   "desc": "Hassaniye müziği; iggaven tidinit lavtası ve ardin arpıyla özel makamlarda çalar."
+  },
+  {
+   "name": "Leğna",
+   "desc": "Şairlerin doğaçlama yarıştığı ezgili Hassaniye şiiri."
+  }
+ ],
+ "famousFor": [
+  {
+   "name": "Şiir",
+   "place": "Her yer",
+   "desc": "Fasih Arapça ve Hassaniye ile; öyle ki “bir milyon şairin ülkesi” denir."
+  },
+  {
+   "name": "Metin ezberi",
+   "place": "Mahdaralar",
+   "desc": "Öğrenci daha küçükken dilbilgisi ve fıkıhtan binlerce beyit ezberler."
+  },
+  {
+   "name": "Yazmalar",
+   "place": "Şinkît, Tişit ve Velata",
+   "desc": "Ailelerin ahşap sandıklarda sakladığı binlerce eski kitap."
+  },
+  {
+   "name": "Develer",
+   "place": "Çöl",
+   "desc": "Göçebenin yol arkadaşı; sütü temel gıdadır."
+  }
+ ],
+ "dialect": {
+  "intro": [
+   "Hassaniye, fasih Arapçaya çok yakın, Amazigh ve Afrika kelimeleri barındıran Bedevi bir Arap lehçesidir. Birçok Moritanyalı Pular, Soninke ve Volof da konuşur."
+  ],
+  "variants": [
+   {
+    "name": "Hassaniye",
+    "say": "اشحالك؟ ماني إلا لاباس",
+    "lat": "eshhalak? mani illa labas",
+    "desc": "Nasılsın? Cevap: iyiden başka bir şey değilim."
+   },
+   {
+    "name": "Nehir vadisi",
+    "say": "السلام عليكم",
+    "lat": "as-salamu ‘alaykum",
+    "desc": "Arapça burada Pular, Soninke ve Volof ile bir arada konuşulur."
+   }
+  ],
+  "funFact": "Mahdaralarda çocuklar İbn Mâlik’in dilbilgisi üzerine yaklaşık bin beyitlik Elfiyye’sini ezberler!",
+  "words": [
+   {
+    "w": "اشحالك",
+    "lat": "eshhalak",
+    "m": "nasılsın",
+    "ex": "اشحالك واشحال أهلك؟",
+    "tag": "daily"
+   },
+   {
+    "w": "لاباس",
+    "lat": "labas",
+    "m": "iyi",
+    "ex": "ماني إلا لاباس",
+    "tag": "daily"
+   },
+   {
+    "w": "أتاي",
+    "lat": "atay",
+    "m": "çay",
+    "ex": "نشربو أتاي",
+    "tag": "food"
+   },
+   {
+    "w": "مارو",
+    "lat": "maro",
+    "m": "pirinç",
+    "ex": "مارو والحوت",
+    "tag": "food"
+   },
+   {
+    "w": "الحوت",
+    "lat": "el-hout",
+    "m": "balık",
+    "ex": "الحوت اليوم طري",
+    "tag": "tricky",
+    "note": "Fasihte balina demektir; burada her balık"
+   },
+   {
+    "w": "لخيمة",
+    "lat": "lekhayma",
+    "m": "çadır, ev",
+    "ex": "تعال للخيمة",
+    "tag": "home"
+   },
+   {
+    "w": "الدرّاعة",
+    "lat": "ed-darra‘a",
+    "m": "erkeklerin geniş cüppesi",
+    "ex": "لبس دراعته الزرقاء",
+    "tag": "daily"
+   },
+   {
+    "w": "الملحفة",
+    "lat": "el-melhfa",
+    "m": "kadın örtüsü",
+    "ex": "ملحفة ملوّنة",
+    "tag": "daily"
+   },
+   {
+    "w": "المحظرة",
+    "lat": "el-mahdhra",
+    "m": "geleneksel okul",
+    "ex": "قرا في المحظرة",
+    "tag": "daily"
+   },
+   {
+    "w": "زين",
+    "lat": "zein",
+    "m": "iyi, güzel",
+    "ex": "الكلام زين",
+    "tag": "daily"
+   },
+   {
+    "w": "گال",
+    "lat": "gaal",
+    "m": "dedi",
+    "ex": "گال لي يجي",
+    "tag": "daily"
+   }
+  ],
+  "phrases": [
+   {
+    "say": "السلام عليكم، اشحالك؟",
+    "sayLat": "salamu ‘alaykum, eshhalak?",
+    "reply": "لاباس، ماني إلا لاباس",
+    "replyLat": "labas, mani illa labas",
+    "when": "selam ve hatır sorma"
+   },
+   {
+    "say": "مرحبا",
+    "sayLat": "marhba",
+    "reply": "مرحبا بيك",
+    "replyLat": "marhba bik",
+    "when": "karşılama"
+   },
+   {
+    "say": "اشحال الأهل؟",
+    "sayLat": "eshhal el-ahl?",
+    "reply": "لاباس، الحمد لله",
+    "replyLat": "labas, el-hamdulillah",
+    "when": "aileyi sormak; selamlaşma uzun sorularla sürer"
+   }
+  ],
+  "proverbs": [
+   {
+    "p": "الكأس الأول مرّ كالحياة، والثاني حلو كالحب، والثالث لطيف كالموت",
+    "lat": "el-kass el-awwal murr kal-haya, wath-thani hlu kal-hubb, wath-thalith latif kal-mawt",
+    "m": "üç bardak çay hakkında çölde söylenen söz"
+   },
+   {
+    "p": "من جدّ وجد",
+    "lat": "man jadda wajad",
+    "m": "mahdara öğrencilerinin sözü: çalışan bulur"
+   },
+   {
+    "p": "العلم في الصدور لا في السطور",
+    "lat": "el-‘ilm fis-sudur la fis-sutur",
+    "m": "ilim satırlarda değil göğüslerdedir"
+   }
+  ]
+ }
+}
