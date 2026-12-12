@@ -1,0 +1,41 @@
+# ينشر قواعد Firestore تلقائيًا كلما تغيّر firestore.rules على الفرع main.
+# يحتاج سرًّا في المستودع باسم FIREBASE_SERVICE_ACCOUNT: مفتاح JSON لحساب خدمة بدور «Firebase Rules Admin»
+# (الخطوات في docs/firebase-setup.md). دون السر يتخطى النشر بملاحظة ولا يفشل.
+name: Deploy Firestore rules
+on:
+  push:
+    branches: [main]
+    paths: [firestore.rules, firebase.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: firestore-rules
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for the key
+        id: key
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$SA" ]; then
+            echo "::notice::FIREBASE_SERVICE_ACCOUNT is not set; publish the rules from the Firebase console instead."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.key.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Deploy rules
+        if: steps.key.outputs.ok == 'true'
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          printf '%s' "$SA" > "$RUNNER_TEMP/sa.json"
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json"
+          npx -y firebase-tools@15 deploy --only firestore:rules --project awasir-416fc --non-interactive
+          rm -f "$RUNNER_TEMP/sa.json"
