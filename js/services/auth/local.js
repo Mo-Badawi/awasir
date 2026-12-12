@@ -17,7 +17,11 @@ export const auth = {
   supportsAccounts: false,
 
   /** @returns {{uid:string,name:string,country:string,email:string,guest:boolean,role?:'admin'|'member'}|null} */
-  current() { return store.get(KEY); },
+  current() {
+    const s = store.get(KEY);
+    return s && { ...s, incomplete: !s.name || !/^[A-Z]{2}$/.test(s.country || '') || !s.email };
+  },
+  takeNotice: () => '',
 
   /** هل المستخدم الحالي مشرف؟ */
   isAdmin() { return this.current()?.role === 'admin'; },
@@ -39,15 +43,19 @@ export const auth = {
 
   onChange(fn) { listeners.add(fn); return () => listeners.delete(fn); },
 
-  async continueAsGuest() {
-    const s = { uid: uid(), name: '', country: '', email: '', guest: true };
+  async signUp({ name, email, country, password }) {
+    if (!name?.trim()) throw new AuthError('name-required', 'اكتب اسمك.');
+    if (!/^[A-Z]{2}$/.test(country || '')) throw new AuthError('country-required');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email?.trim() || '')) throw new AuthError('bad-email');
+    if (!password) throw new AuthError('password-required');
+    const s = { uid: this.current()?.uid || uid(), name: name.trim(), email: email.trim(), country, guest: false, localOnly: true, role: this.current()?.role };
     store.set(KEY, s); emit(); return s;
   },
 
-  async signUp({ name, email, country }) {
-    if (!name?.trim()) throw new AuthError('name-required', 'اكتب اسمك.');
-    const s = { uid: this.current()?.uid || uid(), name: name.trim(), email: (email || '').trim(), country: country || '', guest: false, localOnly: true };
-    store.set(KEY, s); emit(); return s;
+  async completeProfile({ name, country }) {
+    if (!name?.trim()) throw new AuthError('name-required');
+    if (!/^[A-Z]{2}$/.test(country || '')) throw new AuthError('country-required');
+    return this.updateProfile({ name: name.trim(), country });
   },
 
   async signIn() {
@@ -56,6 +64,8 @@ export const auth = {
 
   async updateProfile(patch) {
     const s = { ...this.current(), ...patch };
+    if (!s.name?.trim()) throw new AuthError('name-required');
+    if (!/^[A-Z]{2}$/.test(s.country || '')) throw new AuthError('country-required');
     store.set(KEY, s); emit(); return s;
   },
 

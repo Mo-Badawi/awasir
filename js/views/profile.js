@@ -55,6 +55,8 @@ export async function render(el) {
         <label class="switch"><input type="checkbox" id="snd" ${s.sound ? 'checked' : ''} aria-label="${esc(t('sounds'))}"><span></span></label></div>
       <div class="srow" id="volrow" ${s.sound ? '' : 'hidden'}><label class="lbl" for="vol" style="margin:0">${esc(t('volume'))}</label>
         <input type="range" id="vol" min="0" max="1" step="0.05" value="${s.volume}"></div>
+      ${auth.isAdmin?.() && auth.listUsers ? `<div class="srow"><span class="lbl">${esc(t('usersMenu'))}<span class="sub">${esc(t('usersMenuSub'))}</span></span>
+        <a class="btn" href="#users" id="usersbtn">${esc(t('open'))}</a></div>` : ''}
     </div>
 
     ${auth.isAdmin?.() ? `
@@ -121,7 +123,8 @@ export async function render(el) {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(e.target));
     const name = f.name.trim();
-    await auth.updateProfile({ name, country: f.country, guest: u.guest && !name });
+    try { await auth.updateProfile({ name, country: f.country }); }
+    catch (err) { play('error'); toast(t(err.code === 'country-required' ? 'countryRequired' : err.code === 'name-required' ? 'nameRequired' : 'genericError')); return; }
     play('success');
     toast(t('saved'));
     render(el);

@@ -17,9 +17,12 @@ route(/^meetings$/, () => import('./views/meetings.js'));
 route(/^profile$/, () => import('./views/profile.js'));
 route(/^help$/, () => import('./views/help.js'));
 route(/^members$/, () => import('./views/members.js'));
+route(/^users$/, () => import('./views/users.js'));
 
 const outlet = $('#view');
-const home = () => (auth.current() ? 'home' : 'welcome');
+// الحساب الكامل وحده يدخل؛ الناقص يُكمل في شاشة الترحيب
+const ready = () => !!auth.current() && !auth.current().incomplete;
+const home = () => (ready() ? 'home' : 'welcome');
 
 function paintUser(u) {
   const me = $('#me-link');
@@ -35,6 +38,8 @@ async function go() {
   const h = location.hash.slice(1);
   const open = /^(country-|map|help)/.test(h);
   if (!auth.current() && h && h !== 'welcome' && !open) { location.hash = 'welcome'; return; }
+  if (auth.current()?.incomplete && h !== 'welcome' && h !== 'help') { location.hash = 'welcome'; return; }
+  if (h === 'welcome' && ready()) { location.hash = 'home'; return; }
   const name = await resolve(outlet, home);
   document.body.classList.toggle('bare', name === 'welcome');
   const top = (name || '').split('-')[0];

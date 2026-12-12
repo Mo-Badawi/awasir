@@ -1,6 +1,7 @@
 rules_version = '2';
-// قواعد حماية بيانات أواصر. كل من يستخدم التطبيق مسجَّل الدخول (ولو ضيفًا بدخول مجهول).
+// قواعد حماية بيانات أواصر. لا عضوية دون حساب بالبريد وكلمة المرور، والملف الكامل (الاسم والبلد) شرط.
 // المشرف: من كان role في وثيقته 'admin'. أول مشرف يُعيَّن يدويًا من لوحة Firebase (انظر docs/firebase-setup.md).
+// المشرف العام: صاحب config/super، يطالب به مشرف مرة واحدة فقط، وله الإدارة الكاملة للمستخدمين.
 // الاختبارات: tools/test/rules.test.mjs
 service cloud.firestore {
   match /databases/{db}/documents {
@@ -9,25 +10,57 @@ service cloud.firestore {
     function isAdmin() {
       return signedIn() && get(/databases/$(db)/documents/users/$(me())).data.get('role', 'member') == 'admin';
     }
+    // حساب حقيقي بالبريد (لا دخول مجهول)
+    function realUser() { return signedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous'; }
+    function superPath() { return /databases/$(db)/documents/config/super; }
+    function isSuper() { return signedIn() && exists(superPath()) && get(superPath()).data.uid == me(); }
+    function removed(uid) { return exists(/databases/$(db)/documents/removed/$(uid)); }
     function str(v, max) { return v is string && v.size() <= max; }
     function optStr(d, k, max) { return !(k in d) || str(d[k], max); }
     function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
 
-    // الملفات الشخصية: يقرؤها الأعضاء (الاسم والبلد والصورة، بلا بريد)، ويعدّل كلٌّ ملفه عدا الدور،
-    // ولا يغيّر الدورَ إلا مشرف، ولا شيء غيره.
+    // الملفات الشخصية: يقرؤها الأعضاء (الاسم والبلد والصورة، بلا بريد). الاسم والبلد إلزاميان.
+    // يعدّل كلٌّ ملفه عدا الدور، والمشرف يغيّر الدور وحده، والمشرف العام يعدّل كل شيء ويحذف.
     match /users/{uid} {
       function validUser(d) {
         return d.keys().hasOnly(['name', 'country', 'photo', 'guest', 'role', 'at'])
-          && str(d.name, 60) && str(d.country, 2) && optStr(d, 'photo', 150000)
-          && (!('guest' in d) || d.guest is bool) && d.role in ['admin', 'member'];
+          && str(d.name, 60) && d.name.size() > 0 && d.country is string && d.country.size() == 2
+          && optStr(d, 'photo', 150000)
+          && (!('guest' in d) || d.guest == false) && d.role in ['admin', 'member'];
       }
       allow read: if signedIn();
-      allow create: if signedIn() && me() == uid && validUser(request.resource.data) && request.resource.data.role == 'member';
+      allow create: if realUser() && me() == uid && !removed(uid)
+        && validUser(request.resource.data) && request.resource.data.role == 'member';
       allow update: if signedIn() && validUser(request.resource.data) && (
-        (me() == uid && !changed().hasAny(['role', 'at'])) ||
-        (isAdmin() && changed().hasOnly(['role']))
+        (realUser() && me() == uid && !removed(uid) && !changed().hasAny(['role', 'at'])) ||
+        (isAdmin() && changed().hasOnly(['role'])) ||
+        (isSuper() && !changed().hasAny(['at']))
       );
-      allow delete: if false;
+      allow delete: if isSuper();
+    }
+
+    // فهرس البريد: مفتاح الوثيقة هو البريد بحروف صغيرة، فلا يتكرر بريد. يكتبه صاحب الحساب لبريده هو فقط،
+    // ولا يقرؤه إلا صاحبه والمشرف العام (البريد لا يُنشر للأعضاء).
+    match /emails/{email} {
+      allow read: if signedIn() && (isSuper() || resource == null || resource.data.uid == me());
+      allow create, update: if realUser() && email == request.auth.token.email.lower()
+        && request.resource.data.keys().hasOnly(['uid', 'at']) && request.resource.data.uid == me()
+        && (resource == null || resource.data.uid == me());
+      allow delete: if isSuper();
+    }
+
+    // الحسابات التي حذفها المشرف العام: لا يعود صاحبها إلى إنشاء ملف
+    match /removed/{uid} {
+      allow read: if signedIn() && (me() == uid || isSuper());
+      allow create, update: if isSuper() && request.resource.data.keys().hasOnly(['at', 'by']);
+      allow delete: if isSuper();
+    }
+
+    // المشرف العام: يطالب به مشرف مرة واحدة، ولا يُغيَّر بعدها إلا من لوحة Firebase
+    match /config/super {
+      allow read: if signedIn();
+      allow create: if isAdmin() && request.resource.data.keys().hasOnly(['uid', 'at']) && request.resource.data.uid == me();
+      allow update, delete: if false;
     }
 
     // اللقاءات وسير اللقاء: يقرؤها الجميع، ويكتبها المشرفون فقط
@@ -39,10 +72,11 @@ service cloud.firestore {
       // الحضور: كلٌّ يسجّل حضوره هو فقط، ويقرأ الأعضاء الحضور (للعدد والبلدان المشاركة)
       match /rsvps/{uid} {
         allow read: if signedIn();
-        allow write: if signedIn() && me() == uid
+        allow write: if realUser() && me() == uid
           && exists(/databases/$(db)/documents/meetings/$(id))
           && request.resource.data.keys().hasOnly(['going', 'country', 'at'])
           && request.resource.data.going is bool && str(request.resource.data.country, 2);
+        allow delete: if isSuper();
       }
     }
     // الحضور والغياب: يأخذه المشرف بعد اللقاء، ويقرؤه الأعضاء (منه يُحسب تقييم كل عضو)
@@ -60,7 +94,7 @@ service cloud.firestore {
     // قاموس اللهجات: يضيف كل عضو كلماته باسمه، ويحذفها هو أو مشرف، ولا تعديل
     match /words/{id} {
       allow read: if signedIn();
-      allow create: if signedIn() && request.resource.data.uid == me()
+      allow create: if realUser() && request.resource.data.uid == me()
         && request.resource.data.keys().hasOnly(['w', 'm', 'ex', 'lat', 'country', 'by', 'uid', 'at'])
         && str(request.resource.data.w, 40) && request.resource.data.w.size() > 0
         && str(request.resource.data.m, 80) && request.resource.data.m.size() > 0
