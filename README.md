@@ -13,7 +13,7 @@ python3 -m http.server 8080
 (فتح `index.html` مباشرة من القرص لا يعمل، لأن المتصفح يمنع تحميل الوحدات والملفات عبر `file://`.)
 
 ## النشر على GitHub Pages
-من إعدادات المستودع: **Settings ← Pages ← Deploy from a branch ← main / (root)**.
+من إعدادات المستودع: **Settings ← Pages ← Source ← GitHub Actions**. بعدها يُنشر الموقع تلقائيًا مع كل دفع إلى الفرع `main` (الملف `.github/workflows/pages.yml`).
 
 قبل كل نشر: `node tools/release.mjs` ليرفع رقم الإصدار، فلا تعرض المتصفحات نسخة قديمة.
 
